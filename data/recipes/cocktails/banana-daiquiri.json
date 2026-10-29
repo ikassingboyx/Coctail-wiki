@@ -1,0 +1,42 @@
+{
+  "id": "d6fd1330-df30-5337-b965-d0e42a0dbdfa",
+  "name": "Banana Daiquiri",
+  "slug": "banana-daiquiri",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Coupe",
+  "garnish": "Banana slice",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Banana Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Ripe Banana",
+      "amount": "1/2"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of ice.",
+    "Blend until smooth.",
+    "Pour into a chilled coupe.",
+    "Garnish with banana slice."
+  ],
+  "tags": [
+    "frozen",
+    "fruity",
+    "rum"
+  ]
+}

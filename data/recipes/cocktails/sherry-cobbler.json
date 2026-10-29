@@ -1,0 +1,43 @@
+{
+  "id": "6b2efb58-ea4d-522c-92f7-2132d2b6e3ca",
+  "name": "Sherry Cobbler",
+  "slug": "sherry-cobbler",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange and lemon wheels, berries",
+  "ingredients": [
+    {
+      "name": "Amontillado Sherry",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Palo Cortado Sherry",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Wheel",
+      "amount": "1"
+    },
+    {
+      "name": "Lemon Wheel",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Lightly press the citrus wheels with the syrup in a shaker.",
+    "Add sherry and ice, shake briefly.",
+    "Pour unstrained into a glass and top with crushed ice.",
+    "Garnish with orange and lemon wheels, berries."
+  ],
+  "tags": [
+    "low-abv",
+    "refreshing",
+    "wine",
+    "iba"
+  ]
+}

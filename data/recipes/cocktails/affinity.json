@@ -1,0 +1,38 @@
+{
+  "id": "d4ef1db8-de22-5850-b5af-79dccd8f493b",
+  "name": "Affinity",
+  "slug": "affinity",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "vintage",
+    "stirred",
+    "whisky"
+  ]
+}

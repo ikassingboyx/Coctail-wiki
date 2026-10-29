@@ -1,0 +1,47 @@
+{
+  "id": "e8d7e775-84b1-5726-8773-418ca2927d93",
+  "name": "Cantarito",
+  "slug": "cantarito",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Clay cup or Highball",
+  "garnish": "Citrus wedges",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Grapefruit Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Salt",
+      "amount": "Pinch"
+    },
+    {
+      "name": "Grapefruit Soda",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a clay cup or highball with ice.",
+    "Add the spirit(s) and any juice or syrup.",
+    "Top with grapefruit soda and stir gently.",
+    "Garnish with citrus wedges."
+  ],
+  "tags": [
+    "refreshing",
+    "citrus",
+    "mexican",
+    "tequila"
+  ]
+}

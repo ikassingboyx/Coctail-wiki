@@ -1,0 +1,37 @@
+{
+  "id": "00b31b47-6c62-5e2c-a576-a23feb475b07",
+  "name": "Negroni",
+  "slug": "negroni",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a chilled old fashioned glass with ice.",
+    "Pour in gin, Campari and vermouth.",
+    "Stir gently until chilled.",
+    "Garnish with a half orange slice."
+  ],
+  "tags": [
+    "classic",
+    "bitter",
+    "aperitif",
+    "equal-parts",
+    "gin",
+    "iba"
+  ]
+}

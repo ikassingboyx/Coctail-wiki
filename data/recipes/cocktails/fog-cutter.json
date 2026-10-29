@@ -1,0 +1,50 @@
+{
+  "id": "6b0f6b47-39fa-572c-b8b4-952cf567901c",
+  "name": "Fog Cutter",
+  "slug": "fog-cutter",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Collins",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Brandy",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Amontillado Sherry",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Shake everything except sherry with ice.",
+    "Pour into a collins glass with crushed ice.",
+    "Float the sherry on top.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "tiki",
+    "strong",
+    "rum"
+  ]
+}

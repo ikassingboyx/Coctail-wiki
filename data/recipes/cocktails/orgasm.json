@@ -1,0 +1,36 @@
+{
+  "id": "f28140bd-a1ae-54ec-8c49-7e993f1f0a21",
+  "name": "Orgasm",
+  "slug": "orgasm",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Amaretto",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Cream",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Add all ingredients and stir."
+  ],
+  "tags": [
+    "creamy",
+    "dessert",
+    "sweet"
+  ]
+}

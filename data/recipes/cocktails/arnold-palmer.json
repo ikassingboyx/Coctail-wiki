@@ -1,0 +1,29 @@
+{
+  "id": "b34bef3a-b67f-597d-94d1-7d5940484394",
+  "name": "Arnold Palmer",
+  "slug": "arnold-palmer",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Unsweetened Iced Tea",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lemonade",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a glass with ice.",
+    "Add iced tea and lemonade and stir.",
+    "Garnish with lemon wheel."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "refreshing"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "fad83db9-06f5-5376-a2ad-97038ed6ad98",
+  "name": "Woo Woo",
+  "slug": "woo-woo",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Peach Schnapps",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a highball over fresh ice.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "fruity",
+    "party",
+    "vodka"
+  ]
+}

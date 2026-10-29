@@ -1,0 +1,34 @@
+{
+  "id": "314f8b5a-63d7-59ae-8201-a63d9eef5833",
+  "name": "Derby",
+  "slug": "derby",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Peach Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "2 leaves"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with mint leaf."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "gin"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "3d80fb87-5c91-5354-8ce7-7ab8fdf69bc0",
+  "name": "Pussyfoot",
+  "slug": "pussyfoot",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Egg Yolk",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "fruity"
+  ]
+}

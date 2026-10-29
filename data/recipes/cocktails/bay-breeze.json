@@ -1,0 +1,33 @@
+{
+  "id": "9228c35d-4bb5-51b1-be8c-2d48a0787b1b",
+  "name": "Bay Breeze",
+  "slug": "bay-breeze",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add all ingredients and stir.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "fruity",
+    "refreshing",
+    "vodka"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "40f916bd-fbda-5321-8888-d4953814716a",
+  "name": "Pimm's Cup",
+  "slug": "pimm-s-cup",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Cucumber, strawberry, orange and mint",
+  "ingredients": [
+    {
+      "name": "Pimm's No. 1",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lemonade (British, sparkling)",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add Pimm's and the fruit garnishes.",
+    "Top with lemonade and stir gently."
+  ],
+  "tags": [
+    "refreshing",
+    "low-abv",
+    "summer"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ae761ed7-8167-5bd2-98d6-0d3e827fd24a",
+  "name": "Mezcal Margarita",
+  "slug": "mezcal-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Rocks glass",
+  "garnish": "Chili-salt rim",
+  "ingredients": [
+    {
+      "name": "Mezcal",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Agave Syrup",
+      "amount": "5 ml"
+    }
+  ],
+  "steps": [
+    "Rim a rocks glass with chili salt and fill with ice.",
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into the glass.",
+    "Garnish with chili-salt rim."
+  ],
+  "tags": [
+    "smoky",
+    "sour",
+    "mezcal"
+  ]
+}

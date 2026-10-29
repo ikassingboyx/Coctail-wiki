@@ -1,0 +1,39 @@
+{
+  "id": "f66fd690-156b-5344-8cdc-1427663faca5",
+  "name": "Casino",
+  "slug": "casino",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Rocks glass",
+  "garnish": "Lemon zest and maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well.",
+    "Strain into a chilled rocks glass over fresh ice.",
+    "Garnish with lemon zest and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "citrus",
+    "gin",
+    "iba"
+  ]
+}

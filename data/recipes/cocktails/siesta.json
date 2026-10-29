@@ -1,0 +1,42 @@
+{
+  "id": "8fb8ce57-9d1e-51f0-8060-6a8194273832",
+  "name": "Siesta",
+  "slug": "siesta",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grapefruit zest",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with grapefruit zest."
+  ],
+  "tags": [
+    "bittersweet",
+    "citrus",
+    "tequila"
+  ]
+}

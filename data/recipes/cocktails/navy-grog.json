@@ -1,0 +1,49 @@
+{
+  "id": "95aa9356-0c1e-5864-9158-890a8a812540",
+  "name": "Navy Grog",
+  "slug": "navy-grog",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Demerara Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Shake everything except soda with ice.",
+    "Strain over crushed ice and top with soda.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "tiki",
+    "strong",
+    "rum"
+  ]
+}

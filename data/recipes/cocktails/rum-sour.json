@@ -1,0 +1,38 @@
+{
+  "id": "4fc989bc-1b2d-59f6-85f3-f49d12c1437c",
+  "name": "Rum Sour",
+  "slug": "rum-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker and dry-shake without ice to build foam.",
+    "Add ice and shake hard again.",
+    "Strain into a chilled old fashioned glass over ice.",
+    "Garnish with lime wheel."
+  ],
+  "tags": [
+    "sour",
+    "foamy",
+    "rum"
+  ]
+}

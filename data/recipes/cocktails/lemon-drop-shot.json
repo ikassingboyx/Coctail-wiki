@@ -1,0 +1,33 @@
+{
+  "id": "1d43c5fe-1f85-5872-b235-d2c61aa5ebc2",
+  "name": "Lemon Drop Shot",
+  "slug": "lemon-drop-shot",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Shot glass",
+  "garnish": "Sugared lemon wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Shake with ice.",
+    "Strain into a sugar-rimmed shot glass.",
+    "Garnish with sugared lemon wedge."
+  ],
+  "tags": [
+    "shot",
+    "sour",
+    "vodka"
+  ]
+}

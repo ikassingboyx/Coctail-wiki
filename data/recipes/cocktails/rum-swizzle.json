@@ -1,0 +1,46 @@
+{
+  "id": "f1559e81-916a-55d3-867d-582038833316",
+  "name": "Rum Swizzle",
+  "slug": "rum-swizzle",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Gold Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add everything except bitters to a glass with crushed ice.",
+    "Swizzle until frosted.",
+    "Top with more ice and dash bitters on top.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "tiki",
+    "refreshing",
+    "rum"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "a6883ffd-653d-5af8-82e3-67b064d71973",
+  "name": "Brown Derby",
+  "slug": "brown-derby",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grapefruit zest",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with grapefruit zest."
+  ],
+  "tags": [
+    "citrus",
+    "honey",
+    "whiskey"
+  ]
+}

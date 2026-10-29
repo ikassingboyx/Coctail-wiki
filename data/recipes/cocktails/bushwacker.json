@@ -1,0 +1,42 @@
+{
+  "id": "0cbbfcfc-6ba8-53d1-a14c-3c524cb744dc",
+  "name": "Bushwacker",
+  "slug": "bushwacker",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Hurricane",
+  "garnish": "Chocolate syrup drizzle",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dark Crème de Cacao",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Whole Milk",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of ice.",
+    "Blend until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with chocolate syrup drizzle."
+  ],
+  "tags": [
+    "frozen",
+    "dessert",
+    "rum"
+  ]
+}

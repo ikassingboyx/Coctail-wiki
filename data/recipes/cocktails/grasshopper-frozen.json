@@ -1,0 +1,34 @@
+{
+  "id": "1e161ddc-85a2-5e85-9ae0-60ac31922c8e",
+  "name": "Grasshopper (Frozen)",
+  "slug": "grasshopper-frozen",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Hurricane",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Green Crème de Menthe",
+      "amount": "30 ml"
+    },
+    {
+      "name": "White Crème de Cacao",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Vanilla Ice Cream",
+      "amount": "2 scoops"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of ice.",
+    "Blend until smooth.",
+    "Pour into a chilled glass.",
+    "Garnish with mint leaf."
+  ],
+  "tags": [
+    "frozen",
+    "dessert",
+    "minty"
+  ]
+}

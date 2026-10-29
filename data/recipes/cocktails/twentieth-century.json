@@ -1,0 +1,38 @@
+{
+  "id": "4837ba64-8f08-508b-9929-9f972ca7d27b",
+  "name": "Twentieth Century",
+  "slug": "twentieth-century",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "White Crème de Cacao",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "vintage",
+    "citrus",
+    "gin"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "008cd055-af69-5dff-8a3b-b058db5328db",
+  "name": "Black Velvet",
+  "slug": "black-velvet",
+  "difficulty": "easy",
+  "preparationMethod": "layer",
+  "glassware": "Champagne flute",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Stout",
+      "amount": "75 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "75 ml"
+    }
+  ],
+  "steps": [
+    "Half-fill a flute with chilled Champagne.",
+    "Slowly pour stout over the back of a spoon to layer."
+  ],
+  "tags": [
+    "sparkling",
+    "beer",
+    "layered"
+  ]
+}

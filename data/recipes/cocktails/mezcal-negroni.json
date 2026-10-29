@@ -1,0 +1,33 @@
+{
+  "id": "e092fd56-5272-5ece-ab3c-b22899aca2dc",
+  "name": "Mezcal Negroni",
+  "slug": "mezcal-negroni",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Mezcal",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a glass with ice.",
+    "Add all ingredients and stir until chilled.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "smoky",
+    "bitter",
+    "mezcal"
+  ]
+}

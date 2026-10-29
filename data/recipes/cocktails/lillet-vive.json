@@ -1,0 +1,29 @@
+{
+  "id": "5d49817c-4776-5329-950c-5c2e426ccd2c",
+  "name": "Lillet Vive",
+  "slug": "lillet-vive",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Cucumber, strawberry and mint",
+  "ingredients": [
+    {
+      "name": "Lillet Blanc",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Tonic Water",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice and fruit.",
+    "Add Lillet, top with tonic and stir.",
+    "Garnish with cucumber, strawberry and mint."
+  ],
+  "tags": [
+    "low-abv",
+    "refreshing",
+    "aperitif"
+  ]
+}

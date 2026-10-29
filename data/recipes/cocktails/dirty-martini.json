@@ -1,0 +1,34 @@
+{
+  "id": "82f64a55-2a9f-5112-8152-cdfb971672cc",
+  "name": "Dirty Martini",
+  "slug": "dirty-martini",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Martini glass",
+  "garnish": "Green olives",
+  "ingredients": [
+    {
+      "name": "Vodka or Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Olive Brine",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled martini glass.",
+    "Garnish with green olives."
+  ],
+  "tags": [
+    "savory",
+    "stirred",
+    "strong"
+  ]
+}

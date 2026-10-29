@@ -1,0 +1,33 @@
+{
+  "id": "477b03c0-2f1f-5402-a504-ca61d984da4f",
+  "name": "Snowball",
+  "slug": "snowball",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Advocaat",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Lemonade (sparkling)",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice and add advocaat and lime juice.",
+    "Top with lemonade and stir.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "creamy",
+    "holiday",
+    "retro"
+  ]
+}

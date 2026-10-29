@@ -1,0 +1,29 @@
+{
+  "id": "6acbff40-d4e8-55bb-9bcf-ecbc3d164ef4",
+  "name": "Carajillo",
+  "slug": "carajillo",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Coffee beans",
+  "ingredients": [
+    {
+      "name": "Licor 43",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Fresh Espresso",
+      "amount": "1 shot"
+    }
+  ],
+  "steps": [
+    "Shake both ingredients hard with ice.",
+    "Strain over fresh ice.",
+    "Garnish with coffee beans."
+  ],
+  "tags": [
+    "coffee",
+    "sweet",
+    "after-dinner"
+  ]
+}

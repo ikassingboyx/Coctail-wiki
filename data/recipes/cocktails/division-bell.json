@@ -1,0 +1,38 @@
+{
+  "id": "d0eec85f-356a-5d82-9b4d-009e4f447af4",
+  "name": "Division Bell",
+  "slug": "division-bell",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grapefruit zest",
+  "ingredients": [
+    {
+      "name": "Mezcal",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with grapefruit zest."
+  ],
+  "tags": [
+    "smoky",
+    "bittersweet",
+    "mezcal"
+  ]
+}

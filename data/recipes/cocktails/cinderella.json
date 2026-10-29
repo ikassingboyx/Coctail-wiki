@@ -1,0 +1,41 @@
+{
+  "id": "29971518-4517-5fe5-b96a-ec3cd0a9c977",
+  "name": "Cinderella",
+  "slug": "cinderella",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Shake juices and grenadine with ice.",
+    "Strain into a highball over ice and top with soda.",
+    "Garnish with pineapple wedge."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "fruity"
+  ]
+}

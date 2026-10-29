@@ -1,0 +1,36 @@
+{
+  "id": "ef2b4bb4-9dfa-568c-9a67-becc72e8a343",
+  "name": "Manhattan",
+  "slug": "manhattan",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled and diluted, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a cherry."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "strong",
+    "whiskey",
+    "iba"
+  ]
+}

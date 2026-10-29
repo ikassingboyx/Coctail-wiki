@@ -1,0 +1,36 @@
+{
+  "id": "51c772e4-d7f2-5392-989c-df91494abab5",
+  "name": "Daiquiri",
+  "slug": "daiquiri",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Superfine Sugar",
+      "amount": "2 bar spoons"
+    }
+  ],
+  "steps": [
+    "Stir sugar into the lime juice in a shaker until dissolved.",
+    "Add rum and ice, then shake hard.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "sour",
+    "refreshing",
+    "rum",
+    "iba"
+  ]
+}

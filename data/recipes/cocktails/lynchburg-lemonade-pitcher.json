@@ -1,0 +1,37 @@
+{
+  "id": "1b683ab9-369c-5f2c-b7f6-364a11585297",
+  "name": "Lynchburg Lemonade (Pitcher)",
+  "slug": "lynchburg-lemonade-pitcher",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Pitcher",
+  "garnish": "Lemon wheels",
+  "ingredients": [
+    {
+      "name": "Tennessee Whiskey",
+      "amount": "200 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "600 ml"
+    }
+  ],
+  "steps": [
+    "Combine whiskey, triple sec and lemon in a pitcher.",
+    "Add ice, top with soda and stir (serves about 6).",
+    "Garnish with lemon wheels."
+  ],
+  "tags": [
+    "batch",
+    "party",
+    "whiskey"
+  ]
+}

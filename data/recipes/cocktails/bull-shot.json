@@ -1,0 +1,45 @@
+{
+  "id": "02a0c024-be40-5589-a95a-cb85f9e16403",
+  "name": "Bull Shot",
+  "slug": "bull-shot",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Cold Beef Bouillon",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Celery Salt",
+      "amount": "Pinch"
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "Pinch"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a old fashioned glass over fresh ice."
+  ],
+  "tags": [
+    "savory",
+    "brunch",
+    "vodka"
+  ]
+}

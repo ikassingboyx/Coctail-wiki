@@ -1,0 +1,33 @@
+{
+  "id": "a500bf62-eb5a-510e-8b10-1c782bfafecc",
+  "name": "Corpse Reviver #1",
+  "slug": "corpse-reviver-1",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Calvados",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "vintage",
+    "stirred",
+    "cognac"
+  ]
+}

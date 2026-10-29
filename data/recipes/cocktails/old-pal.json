@@ -1,0 +1,35 @@
+{
+  "id": "ce88b82f-9a02-5b3f-bd44-3f5a8800c8a4",
+  "name": "Old Pal",
+  "slug": "old-pal",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "vintage",
+    "bitter",
+    "equal-parts",
+    "whiskey"
+  ]
+}

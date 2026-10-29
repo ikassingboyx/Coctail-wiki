@@ -1,0 +1,33 @@
+{
+  "id": "c1d04017-ba25-54c1-af42-d41486fafd0f",
+  "name": "Espresso Tonic (Spiked)",
+  "slug": "espresso-tonic-spiked",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Tonic Water",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Fresh Espresso",
+      "amount": "1 shot"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice, add gin and tonic.",
+    "Slowly pour espresso on top to layer.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "coffee",
+    "layered",
+    "gin"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2878f77e-d498-5dca-8051-46ab5394d0a5",
+  "name": "Americano",
+  "slug": "americano",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in Campari and vermouth.",
+    "Add a splash of soda and stir gently.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "bitter",
+    "aperitif",
+    "classic",
+    "low-abv",
+    "iba"
+  ]
+}

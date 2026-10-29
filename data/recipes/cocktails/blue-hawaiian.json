@@ -1,0 +1,39 @@
+{
+  "id": "461ab407-dfa8-50c3-a0cd-db5189eb9904",
+  "name": "Blue Hawaiian",
+  "slug": "blue-hawaiian",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge and cherry",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Blue Curaçao",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a hurricane glass over fresh ice.",
+    "Garnish with pineapple wedge and cherry."
+  ],
+  "tags": [
+    "tropical",
+    "colorful",
+    "creamy",
+    "rum"
+  ]
+}

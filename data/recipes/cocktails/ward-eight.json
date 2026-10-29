@@ -1,0 +1,38 @@
+{
+  "id": "672f8181-0fda-575f-8395-fb899c5b9f91",
+  "name": "Ward Eight",
+  "slug": "ward-eight",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with cherry."
+  ],
+  "tags": [
+    "vintage",
+    "sour",
+    "whiskey"
+  ]
+}

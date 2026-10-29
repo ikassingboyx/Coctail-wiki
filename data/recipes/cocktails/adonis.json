@@ -1,0 +1,35 @@
+{
+  "id": "191b1db1-ee51-5e9a-bc46-204056020be8",
+  "name": "Adonis",
+  "slug": "adonis",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Fino Sherry",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "vintage",
+    "low-abv",
+    "stirred",
+    "sherry"
+  ]
+}

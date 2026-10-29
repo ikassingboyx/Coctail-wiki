@@ -1,0 +1,39 @@
+{
+  "id": "5e1e15c8-a279-55f2-b631-cd980f0da1d6",
+  "name": "Bamboo",
+  "slug": "bamboo",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Dry Sherry",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "vintage",
+    "low-abv",
+    "dry",
+    "sherry"
+  ]
+}

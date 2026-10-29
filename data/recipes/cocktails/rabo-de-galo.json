@@ -1,0 +1,39 @@
+{
+  "id": "d4708611-fdbd-5552-b761-1713f905f266",
+  "name": "Rabo de Galo",
+  "slug": "rabo-de-galo",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Cachaça",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Cynar",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Stir all ingredients with ice in a mixing glass.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "bitter",
+    "stirred",
+    "brazilian",
+    "cachaca",
+    "iba"
+  ]
+}

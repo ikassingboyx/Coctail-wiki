@@ -1,0 +1,29 @@
+{
+  "id": "64f993a2-f5db-5441-b2ef-54f849ed51ed",
+  "name": "Gin and It",
+  "slug": "gin-and-it",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Cocktail glass",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "45 ml"
+    }
+  ],
+  "steps": [
+    "Pour gin and vermouth into a glass.",
+    "Stir briefly (traditionally served without ice).",
+    "Garnish with cherry."
+  ],
+  "tags": [
+    "vintage",
+    "simple",
+    "gin"
+  ]
+}

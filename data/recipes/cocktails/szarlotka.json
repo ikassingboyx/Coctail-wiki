@@ -1,0 +1,30 @@
+{
+  "id": "fc304c01-83b4-5b33-82bd-2c5ff380daa2",
+  "name": "Szarlotka",
+  "slug": "szarlotka",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Apple slice and cinnamon",
+  "ingredients": [
+    {
+      "name": "Żubrówka Bison Grass Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cloudy Apple Juice",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add vodka and apple juice and stir.",
+    "Garnish with apple slice and cinnamon."
+  ],
+  "tags": [
+    "simple",
+    "polish",
+    "fruity",
+    "vodka"
+  ]
+}

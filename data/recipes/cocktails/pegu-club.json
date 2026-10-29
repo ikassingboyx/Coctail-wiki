@@ -1,0 +1,42 @@
+{
+  "id": "ba35898d-ca23-53c9-b4d0-e5b2442e7d6e",
+  "name": "Pegu Club",
+  "slug": "pegu-club",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "citrus",
+    "gin"
+  ]
+}

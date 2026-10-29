@@ -1,0 +1,33 @@
+{
+  "id": "c6b0dee4-dab1-573a-81a3-a73c7b9a1ef3",
+  "name": "Safe Sex on the Beach",
+  "slug": "safe-sex-on-the-beach",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Peach Nectar",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add all juices and stir.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "fruity"
+  ]
+}

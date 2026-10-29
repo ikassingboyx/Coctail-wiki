@@ -1,0 +1,34 @@
+{
+  "id": "e2979d51-38ae-5fbd-9873-516faeb9be3e",
+  "name": "Ginger Lemonade Fizz",
+  "slug": "ginger-lemonade-fizz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Ginger Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add lemon juice and ginger syrup.",
+    "Top with soda and stir.",
+    "Garnish with lemon wheel."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "spicy"
+  ]
+}

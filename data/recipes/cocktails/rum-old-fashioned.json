@@ -1,0 +1,36 @@
+{
+  "id": "cb6dd9f4-8ef5-5ee3-98b4-aaabde84785b",
+  "name": "Rum Old Fashioned",
+  "slug": "rum-old-fashioned",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain over a large ice cube and garnish."
+  ],
+  "tags": [
+    "stirred",
+    "strong",
+    "rum"
+  ]
+}

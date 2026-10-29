@@ -1,0 +1,38 @@
+{
+  "id": "781a60e4-ed7d-51a8-97c4-62cd0a66093f",
+  "name": "Jasmine",
+  "slug": "jasmine",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "bittersweet",
+    "citrus",
+    "gin"
+  ]
+}

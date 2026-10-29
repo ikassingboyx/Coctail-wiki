@@ -1,0 +1,43 @@
+{
+  "id": "7ef5d9a7-574e-5332-ac92-5eb0a076d64e",
+  "name": "Nojito Strawberry",
+  "slug": "nojito-strawberry",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Highball",
+  "garnish": "Strawberry and mint",
+  "ingredients": [
+    {
+      "name": "Fresh Strawberries",
+      "amount": "3"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Muddle strawberries, mint, lime and syrup in the glass.",
+    "Fill with crushed ice.",
+    "Top with soda and stir gently.",
+    "Garnish with strawberry and mint."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "fruity",
+    "minty"
+  ]
+}

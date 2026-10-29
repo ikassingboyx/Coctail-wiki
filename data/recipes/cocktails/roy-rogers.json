@@ -1,0 +1,28 @@
+{
+  "id": "96096420-be4c-5a7b-abfb-35411423d22d",
+  "name": "Roy Rogers",
+  "slug": "roy-rogers",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Cola",
+      "amount": "150 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice and add cola.",
+    "Drizzle in grenadine and garnish with a cherry."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "kids"
+  ]
+}

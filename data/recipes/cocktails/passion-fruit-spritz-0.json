@@ -1,0 +1,38 @@
+{
+  "id": "ca38c3e8-7759-548e-9d31-09b22f348de2",
+  "name": "Passion Fruit Spritz (0%)",
+  "slug": "passion-fruit-spritz-0",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Half passion fruit",
+  "ingredients": [
+    {
+      "name": "Passion Fruit Purée",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Alcohol-free Sparkling Wine",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add purée, lime and syrup, then top with sparkling.",
+    "Stir gently.",
+    "Garnish with half passion fruit."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "sparkling"
+  ]
+}

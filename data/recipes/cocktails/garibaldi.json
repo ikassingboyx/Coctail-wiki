@@ -1,0 +1,31 @@
+{
+  "id": "461198c7-b31b-5ab7-9160-c683371499ed",
+  "name": "Garibaldi",
+  "slug": "garibaldi",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange wedge",
+  "ingredients": [
+    {
+      "name": "Campari",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Fresh Orange Juice (fluffy)",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice and add Campari.",
+    "Whip fresh orange juice (e.g. in a blender) until airy.",
+    "Pour it over the Campari and stir gently.",
+    "Garnish with orange wedge."
+  ],
+  "tags": [
+    "bitter",
+    "aperitif",
+    "brunch",
+    "iba"
+  ]
+}

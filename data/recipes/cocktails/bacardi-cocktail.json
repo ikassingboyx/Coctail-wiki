@@ -1,0 +1,33 @@
+{
+  "id": "286feef5-6419-5e69-be77-bdbce42418c8",
+  "name": "Bacardi Cocktail",
+  "slug": "bacardi-cocktail",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "sour",
+    "rum"
+  ]
+}

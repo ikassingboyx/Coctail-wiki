@@ -1,0 +1,39 @@
+{
+  "id": "86f5ab3d-3a9b-55c9-9db5-f51c6807acd6",
+  "name": "Bijou",
+  "slug": "bijou",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Green Chartreuse",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with cherry."
+  ],
+  "tags": [
+    "herbal",
+    "stirred",
+    "equal-parts",
+    "gin"
+  ]
+}

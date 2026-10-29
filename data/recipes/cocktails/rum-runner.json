@@ -1,0 +1,50 @@
+{
+  "id": "3c3d8214-06f2-56a3-b891-8a81b1541e1c",
+  "name": "Rum Runner",
+  "slug": "rum-runner",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Orange slice and cherry",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dark Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Banana Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Blackberry Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a hurricane glass over fresh ice.",
+    "Garnish with orange slice and cherry."
+  ],
+  "tags": [
+    "tropical",
+    "fruity",
+    "rum"
+  ]
+}

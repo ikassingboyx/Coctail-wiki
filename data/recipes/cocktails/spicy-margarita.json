@@ -1,0 +1,42 @@
+{
+  "id": "7e4d6cce-7e57-527d-b42c-8cbb4fc674de",
+  "name": "Spicy Margarita",
+  "slug": "spicy-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Rocks glass",
+  "garnish": "Jalapeño slice and lime",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Agave Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Jalapeño",
+      "amount": "2 slices"
+    }
+  ],
+  "steps": [
+    "Muddle jalapeño in a shaker.",
+    "Add the rest and ice, shake hard.",
+    "Double-strain into a rocks glass over ice.",
+    "Garnish with jalapeño slice and lime."
+  ],
+  "tags": [
+    "spicy",
+    "sour",
+    "tequila"
+  ]
+}

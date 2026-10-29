@@ -1,0 +1,39 @@
+{
+  "id": "70eba1b2-350f-5ffe-86bd-5c5bc505cf59",
+  "name": "Hot Toddy",
+  "slug": "hot-toddy",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Heatproof mug",
+  "garnish": "Lemon wheel studded with cloves",
+  "ingredients": [
+    {
+      "name": "Whisky",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Honey",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Hot Water",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Warm the mug with hot water and discard.",
+    "Add honey and lemon juice, then the whisky.",
+    "Top with hot water and stir until the honey dissolves.",
+    "Garnish with lemon wheel studded with cloves."
+  ],
+  "tags": [
+    "hot",
+    "winter",
+    "honey",
+    "whisky"
+  ]
+}

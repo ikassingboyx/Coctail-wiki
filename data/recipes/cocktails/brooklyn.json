@@ -1,0 +1,38 @@
+{
+  "id": "3289ce53-b281-5bf4-a373-37fa3dea6060",
+  "name": "Brooklyn",
+  "slug": "brooklyn",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Amer Picon or Amaro",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with cherry."
+  ],
+  "tags": [
+    "vintage",
+    "stirred",
+    "whiskey"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "28440313-c2f1-575b-ab75-73eca981c5f2",
+  "name": "El Diablo",
+  "slug": "el-diablo",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Reposado",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Crème de Cassis",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Shake tequila, cassis and lime with ice.",
+    "Strain into an ice-filled highball and top with ginger beer.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "spicy",
+    "berry",
+    "tequila"
+  ]
+}

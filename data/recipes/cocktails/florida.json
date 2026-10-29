@@ -1,0 +1,41 @@
+{
+  "id": "65f5c25e-f583-5c39-b4bf-18cdff3b38db",
+  "name": "Florida",
+  "slug": "florida",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Shake juices and syrup with ice.",
+    "Strain into an ice-filled highball and top with soda.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "citrus"
+  ]
+}

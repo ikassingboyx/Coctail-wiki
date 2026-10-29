@@ -1,0 +1,34 @@
+{
+  "id": "19f2193c-a3e0-57a3-a181-698a89958d21",
+  "name": "Wściekły Pies (Mad Dog)",
+  "slug": "wsciekly-pies-mad-dog",
+  "difficulty": "easy",
+  "preparationMethod": "layer",
+  "glassware": "Shot glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Raspberry Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "2–3 drops"
+    }
+  ],
+  "steps": [
+    "Pour raspberry syrup into a shot glass.",
+    "Slowly layer vodka on top.",
+    "Add a few drops of Tabasco so they sink through."
+  ],
+  "tags": [
+    "shot",
+    "layered",
+    "polish",
+    "vodka"
+  ]
+}

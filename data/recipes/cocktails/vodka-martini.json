@@ -1,0 +1,31 @@
+{
+  "id": "21de3b25-ff67-5ea1-992d-7114a8c784e5",
+  "name": "Vodka Martini",
+  "slug": "vodka-martini",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Martini glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled martini glass.",
+    "Garnish with lemon twist."
+  ],
+  "tags": [
+    "dry",
+    "stirred",
+    "strong",
+    "vodka"
+  ]
+}

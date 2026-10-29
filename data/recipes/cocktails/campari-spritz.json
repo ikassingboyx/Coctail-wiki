@@ -1,0 +1,34 @@
+{
+  "id": "8372864a-4059-516b-97df-a42e03a398e7",
+  "name": "Campari Spritz",
+  "slug": "campari-spritz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Prosecco",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add Prosecco, Campari and a splash of soda.",
+    "Stir gently.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "bitter",
+    "sparkling",
+    "aperitif"
+  ]
+}

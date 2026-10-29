@@ -1,0 +1,31 @@
+{
+  "id": "f8ce744a-51df-54e9-a82f-6431005ce836",
+  "name": "Gibson",
+  "slug": "gibson",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Martini glass",
+  "garnish": "Cocktail onions",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled martini glass.",
+    "Garnish with cocktail onions."
+  ],
+  "tags": [
+    "dry",
+    "stirred",
+    "savory",
+    "gin"
+  ]
+}

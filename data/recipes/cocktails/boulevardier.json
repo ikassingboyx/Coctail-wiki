@@ -1,0 +1,36 @@
+{
+  "id": "8067a068-ec80-5529-81a1-a88788bb2c02",
+  "name": "Boulevardier",
+  "slug": "boulevardier",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Bourbon or Rye Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled and diluted, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Express an orange zest over the drink and garnish."
+  ],
+  "tags": [
+    "classic",
+    "bitter",
+    "stirred",
+    "whiskey",
+    "iba"
+  ]
+}

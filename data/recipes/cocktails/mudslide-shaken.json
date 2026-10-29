@@ -1,0 +1,34 @@
+{
+  "id": "487a0919-c386-5e41-bede-0910e941a92a",
+  "name": "Mudslide (Shaken)",
+  "slug": "mudslide-shaken",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Grated chocolate",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a old fashioned glass over fresh ice.",
+    "Garnish with grated chocolate."
+  ],
+  "tags": [
+    "creamy",
+    "coffee",
+    "dessert"
+  ]
+}

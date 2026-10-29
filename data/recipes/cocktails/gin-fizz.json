@@ -1,0 +1,40 @@
+{
+  "id": "cb8dfca0-882c-5395-b6b0-a6a92dff7281",
+  "name": "Gin Fizz",
+  "slug": "gin-fizz",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Tall tumbler (no ice)",
+  "garnish": "Lemon slice",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Shake gin, lemon juice and syrup hard with ice.",
+    "Strain into a chilled tall glass without ice.",
+    "Top with a splash of soda water.",
+    "Garnish with lemon slice."
+  ],
+  "tags": [
+    "classic",
+    "sparkling",
+    "sour",
+    "gin",
+    "iba"
+  ]
+}

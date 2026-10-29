@@ -1,0 +1,44 @@
+{
+  "id": "02208dcf-e061-5554-b64d-5e0bc08476a9",
+  "name": "Mojito",
+  "slug": "mojito",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Highball",
+  "garnish": "Mint sprig and lime wedge",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "6 sprigs"
+    },
+    {
+      "name": "White Cane Sugar",
+      "amount": "2 tsp"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Lightly press mint with sugar and lime juice in the glass.",
+    "Add a splash of soda and fill with crushed ice.",
+    "Pour in the rum, top with soda and stir gently.",
+    "Garnish with mint sprig and lime wedge."
+  ],
+  "tags": [
+    "refreshing",
+    "classic",
+    "minty",
+    "rum",
+    "iba"
+  ]
+}

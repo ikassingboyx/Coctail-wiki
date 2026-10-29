@@ -1,0 +1,39 @@
+{
+  "id": "c8d98db8-758b-52c3-a6e9-125e4494b184",
+  "name": "Mary Pickford",
+  "slug": "mary-pickford",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a cherry."
+  ],
+  "tags": [
+    "classic",
+    "fruity",
+    "rum",
+    "iba"
+  ]
+}

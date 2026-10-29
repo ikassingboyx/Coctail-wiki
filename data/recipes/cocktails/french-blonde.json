@@ -1,0 +1,42 @@
+{
+  "id": "1c59bf8b-a6e4-5e81-aa7c-48f7dc6a3537",
+  "name": "French Blonde",
+  "slug": "french-blonde",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grapefruit zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "45 ml"
+    },
+    {
+      "name": "St-Germain",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with grapefruit zest."
+  ],
+  "tags": [
+    "floral",
+    "citrus",
+    "gin"
+  ]
+}

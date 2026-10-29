@@ -1,0 +1,41 @@
+{
+  "id": "83bb2d59-ccfd-5abf-9191-fe585e3721cd",
+  "name": "Midori Sour",
+  "slug": "midori-sour",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon wheel and cherry",
+  "ingredients": [
+    {
+      "name": "Midori",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Shake everything except soda with ice.",
+    "Strain over ice and top with a splash of soda.",
+    "Garnish with lemon wheel and cherry."
+  ],
+  "tags": [
+    "sweet",
+    "sour",
+    "melon"
+  ]
+}

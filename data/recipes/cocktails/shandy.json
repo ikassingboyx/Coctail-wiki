@@ -1,0 +1,29 @@
+{
+  "id": "5b0e0233-9eab-5995-aabe-aaa741d671d7",
+  "name": "Shandy",
+  "slug": "shandy",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Pint glass",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Lager",
+      "amount": "250 ml"
+    },
+    {
+      "name": "Lemonade (sparkling)",
+      "amount": "250 ml"
+    }
+  ],
+  "steps": [
+    "Pour lager into a chilled glass.",
+    "Top with lemonade.",
+    "Garnish with lemon wheel."
+  ],
+  "tags": [
+    "beer",
+    "low-abv",
+    "refreshing"
+  ]
+}

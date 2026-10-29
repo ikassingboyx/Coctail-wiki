@@ -1,0 +1,38 @@
+{
+  "id": "9c305df4-59d1-5e9e-b6aa-980933e8c696",
+  "name": "Gin Sour",
+  "slug": "gin-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker and dry-shake without ice to build foam.",
+    "Add ice and shake hard again.",
+    "Strain into a chilled old fashioned glass over ice.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "sour",
+    "foamy",
+    "gin"
+  ]
+}

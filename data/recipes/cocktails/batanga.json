@@ -1,0 +1,33 @@
+{
+  "id": "dd808c44-b2f4-5beb-a5fa-c799c04d1b8b",
+  "name": "Batanga",
+  "slug": "batanga",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Salt rim and lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Rim a highball with salt and fill with ice.",
+    "Add tequila and lime, top with cola and stir.",
+    "Garnish with salt rim and lime wedge."
+  ],
+  "tags": [
+    "highball",
+    "simple",
+    "tequila"
+  ]
+}

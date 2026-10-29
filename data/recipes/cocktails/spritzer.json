@@ -1,0 +1,28 @@
+{
+  "id": "fb89bb62-4fda-5a42-8b96-bb2fb545aa48",
+  "name": "Spritzer",
+  "slug": "spritzer",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Dry White Wine",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add wine and top with soda."
+  ],
+  "tags": [
+    "low-abv",
+    "simple",
+    "wine"
+  ]
+}

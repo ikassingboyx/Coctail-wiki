@@ -1,0 +1,40 @@
+{
+  "id": "44d28eba-e872-5c1a-b312-b98286ae2143",
+  "name": "John Collins",
+  "slug": "john-collins",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Collins",
+  "garnish": "Lemon slice and maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a collins glass with ice.",
+    "Add gin, lemon juice and syrup.",
+    "Top with soda water and stir gently.",
+    "Garnish with a lemon slice and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "refreshing",
+    "sparkling",
+    "gin",
+    "iba"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "84a2228b-c168-50f1-b7ec-988f45e697bc",
+  "name": "Alaska",
+  "slug": "alaska",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "vintage",
+    "herbal",
+    "gin"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "b2102d46-cecc-53e2-ba35-439b686eb25c",
+  "name": "Whiskey Smash",
+  "slug": "whiskey-smash",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon",
+      "amount": "1/2 (in wedges)"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "6 leaves"
+    }
+  ],
+  "steps": [
+    "Muddle lemon wedges with syrup and mint in a shaker.",
+    "Add bourbon and ice, shake.",
+    "Double-strain over crushed ice.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "refreshing",
+    "minty",
+    "whiskey"
+  ]
+}

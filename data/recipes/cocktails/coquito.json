@@ -1,0 +1,46 @@
+{
+  "id": "61ab4c99-fd04-516d-b7f5-56412daf11c9",
+  "name": "Coquito",
+  "slug": "coquito",
+  "difficulty": "medium",
+  "preparationMethod": "blend",
+  "glassware": "Small glass",
+  "garnish": "Ground cinnamon",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Evaporated Milk",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweetened Condensed Milk",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Vanilla Extract",
+      "amount": "2 drops"
+    },
+    {
+      "name": "Ground Cinnamon",
+      "amount": "Pinch"
+    }
+  ],
+  "steps": [
+    "Blend all ingredients until smooth.",
+    "Chill well in the fridge.",
+    "Shake before serving cold and dust with cinnamon.",
+    "Garnish with ground cinnamon."
+  ],
+  "tags": [
+    "creamy",
+    "holiday",
+    "rum"
+  ]
+}

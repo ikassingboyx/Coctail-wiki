@@ -1,0 +1,48 @@
+{
+  "id": "58e7b03c-8c20-5af6-93fd-07d6c23e335b",
+  "name": "Missionary's Downfall",
+  "slug": "missionary-s-downfall",
+  "difficulty": "medium",
+  "preparationMethod": "blend",
+  "glassware": "Coupe",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Peach Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "10 leaves"
+    },
+    {
+      "name": "Fresh Pineapple",
+      "amount": "4 chunks"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a scoop of crushed ice.",
+    "Blend briefly until smooth.",
+    "Pour into a chilled glass.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "tiki",
+    "frozen",
+    "minty",
+    "rum",
+    "iba"
+  ]
+}

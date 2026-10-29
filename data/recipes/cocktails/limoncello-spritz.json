@@ -1,0 +1,34 @@
+{
+  "id": "6aeb62a0-a6a2-5706-b1d1-ca24050ba6c1",
+  "name": "Limoncello Spritz",
+  "slug": "limoncello-spritz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Lemon slice and mint",
+  "ingredients": [
+    {
+      "name": "Prosecco",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Limoncello",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add limoncello, Prosecco and soda.",
+    "Stir gently.",
+    "Garnish with lemon slice and mint."
+  ],
+  "tags": [
+    "sparkling",
+    "citrus",
+    "summer"
+  ]
+}

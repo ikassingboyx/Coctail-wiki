@@ -1,0 +1,42 @@
+{
+  "id": "1c051690-84e6-5fbe-9068-cb57ef524838",
+  "name": "Cucumber Cooler",
+  "slug": "cucumber-cooler",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Highball",
+  "garnish": "Cucumber ribbon",
+  "ingredients": [
+    {
+      "name": "Cucumber",
+      "amount": "4 slices"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "5 leaves"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Muddle cucumber, mint, lime and syrup.",
+    "Fill with ice and top with soda.",
+    "Stir gently.",
+    "Garnish with cucumber ribbon."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "refreshing"
+  ]
+}

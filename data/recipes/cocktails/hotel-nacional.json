@@ -1,0 +1,42 @@
+{
+  "id": "1005ea7c-2e66-5b50-8eea-e9cacaecb515",
+  "name": "Hotel Nacional",
+  "slug": "hotel-nacional",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with lime wheel."
+  ],
+  "tags": [
+    "fruity",
+    "cuban",
+    "rum"
+  ]
+}

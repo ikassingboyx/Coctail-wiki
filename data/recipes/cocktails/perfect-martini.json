@@ -1,0 +1,34 @@
+{
+  "id": "8f61e032-e502-55fc-b01f-886e71740f4b",
+  "name": "Perfect Martini",
+  "slug": "perfect-martini",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Martini glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled martini glass.",
+    "Garnish with lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "gin"
+  ]
+}

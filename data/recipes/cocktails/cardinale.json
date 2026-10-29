@@ -1,0 +1,36 @@
+{
+  "id": "48e0ecf4-bc39-54c1-b229-15a461b354ae",
+  "name": "Cardinale",
+  "slug": "cardinale",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "bitter",
+    "dry",
+    "negroni-family",
+    "gin",
+    "iba"
+  ]
+}

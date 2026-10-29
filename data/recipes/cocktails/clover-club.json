@@ -1,0 +1,40 @@
+{
+  "id": "c3258f07-2549-5f6f-9837-36953939252c",
+  "name": "Clover Club",
+  "slug": "clover-club",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Fresh raspberries",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Raspberry Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "Few drops"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry-shake to build foam.",
+    "Add ice and shake hard again.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with raspberries."
+  ],
+  "tags": [
+    "classic",
+    "fruity",
+    "foamy",
+    "gin",
+    "iba"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "7d57bc19-1345-5cf2-ad80-01cbe3af385d",
+  "name": "Aviation",
+  "slug": "aviation",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Crème de Violette",
+      "amount": "1 bar spoon"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "floral",
+    "sour",
+    "gin",
+    "iba"
+  ]
+}

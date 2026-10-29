@@ -1,0 +1,33 @@
+{
+  "id": "8789101e-ac28-53fb-b992-35281a45888d",
+  "name": "Bicicletta",
+  "slug": "bicicletta",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Campari",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dry White Wine",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add Campari and wine, top with soda.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "bitter",
+    "low-abv",
+    "aperitif"
+  ]
+}

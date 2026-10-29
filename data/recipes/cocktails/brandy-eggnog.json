@@ -1,0 +1,43 @@
+{
+  "id": "aa289e60-b8a4-5883-bdda-baaa8d2229c0",
+  "name": "Brandy Eggnog",
+  "slug": "brandy-eggnog",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Wine glass",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Whole Milk",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Cream",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Egg Yolk",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled wine glass.",
+    "Dust with nutmeg."
+  ],
+  "tags": [
+    "creamy",
+    "winter",
+    "holiday",
+    "brandy"
+  ]
+}

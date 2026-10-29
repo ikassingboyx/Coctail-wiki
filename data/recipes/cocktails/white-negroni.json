@@ -1,0 +1,33 @@
+{
+  "id": "d127494e-c703-5259-aba1-d4f800eae9b9",
+  "name": "White Negroni",
+  "slug": "white-negroni",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Suze",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a large cube.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "bitter",
+    "stirred",
+    "gin"
+  ]
+}

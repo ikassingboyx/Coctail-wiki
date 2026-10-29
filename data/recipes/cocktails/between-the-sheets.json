@@ -1,0 +1,40 @@
+{
+  "id": "9ecd19c1-948d-5637-9280-69b80b9e16b7",
+  "name": "Between the Sheets",
+  "slug": "between-the-sheets",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "citrus",
+    "strong",
+    "rum",
+    "cognac",
+    "iba"
+  ]
+}

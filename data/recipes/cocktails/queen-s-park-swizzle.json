@@ -1,0 +1,42 @@
+{
+  "id": "248a330b-9f9b-51c0-a84f-0293cd3a525d",
+  "name": "Queen's Park Swizzle",
+  "slug": "queen-s-park-swizzle",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Demerara Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "4 dashes"
+    }
+  ],
+  "steps": [
+    "Lightly press mint in the glass and add rum, lime and syrup.",
+    "Fill with crushed ice and swizzle.",
+    "Top with ice and float the bitters on top.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "minty",
+    "layered",
+    "rum"
+  ]
+}

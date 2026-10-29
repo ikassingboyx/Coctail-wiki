@@ -1,0 +1,36 @@
+{
+  "id": "0c80be12-a97b-5f1a-886d-a32d3b54164e",
+  "name": "Green Tea Shot",
+  "slug": "green-tea-shot",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Shot glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Peach Schnapps",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sweet & Sour Mix",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Shake whiskey, schnapps and sour mix with ice.",
+    "Strain into shot glasses and top with a splash of soda."
+  ],
+  "tags": [
+    "shot",
+    "party",
+    "whiskey"
+  ]
+}

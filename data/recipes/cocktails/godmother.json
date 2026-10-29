@@ -1,0 +1,28 @@
+{
+  "id": "afced346-a66d-5465-b142-76eb1eed3311",
+  "name": "Godmother",
+  "slug": "godmother",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Add vodka and amaretto and stir."
+  ],
+  "tags": [
+    "digestif",
+    "nutty",
+    "vodka"
+  ]
+}

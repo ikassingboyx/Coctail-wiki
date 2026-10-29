@@ -1,0 +1,38 @@
+{
+  "id": "3b283f9a-154f-5067-8b67-89edc8d928f6",
+  "name": "Strawberry Margarita",
+  "slug": "strawberry-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Margarita glass",
+  "garnish": "Strawberry",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Strawberry Purée",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled margarita glass.",
+    "Garnish with strawberry."
+  ],
+  "tags": [
+    "fruity",
+    "sour",
+    "tequila"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "40db53e3-2bc8-5c58-b2df-7cb2e2dcae03",
+  "name": "Last Word",
+  "slug": "last-word",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Green Chartreuse",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "herbal",
+    "equal-parts",
+    "gin",
+    "iba"
+  ]
+}

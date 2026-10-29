@@ -1,0 +1,43 @@
+{
+  "id": "6e8e8ea4-5be8-5894-96c1-6eab09a67e72",
+  "name": "Don's Special Daiquiri",
+  "slug": "don-s-special-daiquiri",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Gold Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "White Cuban-style Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Passion Fruit Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with lime wheel."
+  ],
+  "tags": [
+    "tiki",
+    "sour",
+    "rum",
+    "iba"
+  ]
+}

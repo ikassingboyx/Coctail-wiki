@@ -1,0 +1,47 @@
+{
+  "id": "bef6894b-dac2-53d6-ac55-b68a1fc6f59c",
+  "name": "Grzaniec z Piwa (Mulled Beer)",
+  "slug": "grzaniec-z-piwa-mulled-beer",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Heatproof mug",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Dark Beer",
+      "amount": "500 ml"
+    },
+    {
+      "name": "Honey",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Cloves",
+      "amount": "3"
+    },
+    {
+      "name": "Cinnamon Stick",
+      "amount": "1"
+    },
+    {
+      "name": "Orange Peel",
+      "amount": "1 strip"
+    },
+    {
+      "name": "Fresh Ginger",
+      "amount": "2 slices"
+    }
+  ],
+  "steps": [
+    "Warm beer with honey and spices over low heat without boiling.",
+    "Steep for 5–10 minutes.",
+    "Strain into mugs (serves 2).",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "hot",
+    "winter",
+    "polish",
+    "beer"
+  ]
+}

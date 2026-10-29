@@ -1,0 +1,60 @@
+{
+  "id": "7d9fe9a2-c529-5163-8c47-10154bdf4ff4",
+  "name": "IBA Tiki",
+  "slug": "iba-tiki",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Tiki mug",
+  "garnish": "Citrus slice and dehydrated pineapple",
+  "ingredients": [
+    {
+      "name": "Aged White Rum (Havana Club Profundo)",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Smoky Aged Rum (Havana Club Smoky)",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Frangelico",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "5 drops"
+    },
+    {
+      "name": "Passion Fruit Purée",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Ginger",
+      "amount": "1 slice"
+    }
+  ],
+  "steps": [
+    "Muddle the ginger slice in a shaker.",
+    "Add the remaining ingredients and shake hard with ice.",
+    "Strain into a tiki mug filled with pebbled ice.",
+    "Garnish with citrus slice and dehydrated pineapple."
+  ],
+  "tags": [
+    "tiki",
+    "tropical",
+    "nutty",
+    "rum",
+    "iba"
+  ]
+}

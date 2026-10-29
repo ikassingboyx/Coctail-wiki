@@ -1,0 +1,43 @@
+{
+  "id": "d8533b87-4e89-5c8a-9bff-cb559d263d85",
+  "name": "Gin Gin Mule",
+  "slug": "gin-gin-mule",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Fresh Mint",
+      "amount": "6 leaves"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Muddle mint with syrup and lime juice.",
+    "Add gin and ice, shake.",
+    "Strain into a highball over ice and top with ginger beer.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "refreshing",
+    "minty",
+    "spicy",
+    "gin"
+  ]
+}

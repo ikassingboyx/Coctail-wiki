@@ -1,0 +1,51 @@
+{
+  "id": "83b44714-6ad3-5761-8e18-53b91630f15d",
+  "name": "Sangria",
+  "slug": "sangria",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass or Pitcher",
+  "garnish": "Fruit pieces",
+  "ingredients": [
+    {
+      "name": "Dry Red Wine",
+      "amount": "750 ml"
+    },
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange, Lemon and Apple",
+      "amount": "1 each (chopped)"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "200 ml"
+    }
+  ],
+  "steps": [
+    "Combine wine, brandy, triple sec, juice, syrup and fruit in a pitcher.",
+    "Refrigerate at least 2 hours.",
+    "Add soda and ice just before serving (serves about 6).",
+    "Garnish with fruit pieces."
+  ],
+  "tags": [
+    "batch",
+    "fruity",
+    "party",
+    "wine"
+  ]
+}

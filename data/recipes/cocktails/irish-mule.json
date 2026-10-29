@@ -1,0 +1,34 @@
+{
+  "id": "a48de6fd-4e20-5e7c-a064-73d5ff745fd5",
+  "name": "Irish Mule",
+  "slug": "irish-mule",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Copper mug",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a copper mug with ice.",
+    "Add the spirit(s) and any juice or syrup.",
+    "Top with ginger beer and stir gently.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "highball",
+    "spicy",
+    "whiskey"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "3e95a6b5-121d-5583-bda3-95b01a00422e",
+  "name": "El Presidente",
+  "slug": "el-presidente",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Blanc Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "1 bar spoon"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "stirred",
+    "cuban",
+    "rum"
+  ]
+}

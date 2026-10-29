@@ -1,0 +1,40 @@
+{
+  "id": "44d00040-68e8-5769-a8d0-9bbf2d02421f",
+  "name": "Chartreuse Swizzle",
+  "slug": "chartreuse-swizzle",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Mint sprig and grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Green Chartreuse",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a highball glass and fill with crushed ice.",
+    "Swizzle with a bar spoon or swizzle stick until the glass frosts.",
+    "Top with more crushed ice.",
+    "Garnish with mint sprig and grated nutmeg."
+  ],
+  "tags": [
+    "herbal",
+    "tiki",
+    "refreshing",
+    "chartreuse",
+    "iba"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "eab60560-a5cf-5f09-8247-2275316c50e4",
+  "name": "Earl Grey MarTEAni",
+  "slug": "earl-grey-marteani",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Earl Grey–infused Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker and dry-shake without ice to build foam.",
+    "Add ice and shake hard again.",
+    "Strain into a chilled coupe.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "tea",
+    "foamy",
+    "gin"
+  ]
+}

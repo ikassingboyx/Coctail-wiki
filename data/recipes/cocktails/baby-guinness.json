@@ -1,0 +1,28 @@
+{
+  "id": "6d112d40-e68e-5b7a-9f69-c4f55b764711",
+  "name": "Baby Guinness",
+  "slug": "baby-guinness",
+  "difficulty": "medium",
+  "preparationMethod": "layer",
+  "glassware": "Shot glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Coffee Liqueur",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Pour coffee liqueur into a shot glass.",
+    "Gently layer Irish cream on top over the back of a spoon."
+  ],
+  "tags": [
+    "shot",
+    "layered",
+    "coffee"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "b2dcadb3-59ab-5d9e-98cf-8a2229f16fba",
+  "name": "Negroni Sbagliato",
+  "slug": "negroni-sbagliato",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a glass with ice and add Campari and vermouth.",
+    "Top with Prosecco and stir gently.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "bitter",
+    "sparkling",
+    "aperitif"
+  ]
+}

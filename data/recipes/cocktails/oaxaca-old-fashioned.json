@@ -1,0 +1,38 @@
+{
+  "id": "23618389-1363-5b90-94e7-328b73d36dd9",
+  "name": "Oaxaca Old Fashioned",
+  "slug": "oaxaca-old-fashioned",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Flamed orange zest",
+  "ingredients": [
+    {
+      "name": "Reposado Tequila",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Mezcal",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Agave Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain over a large cube.",
+    "Flame an orange zest over the top."
+  ],
+  "tags": [
+    "smoky",
+    "stirred",
+    "tequila",
+    "mezcal"
+  ]
+}

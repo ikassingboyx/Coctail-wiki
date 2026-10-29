@@ -1,0 +1,29 @@
+{
+  "id": "ca7f73e9-bfd4-53ab-8f9c-e2ac7342ac82",
+  "name": "Kir Impérial",
+  "slug": "kir-imperial",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": "Raspberry",
+  "ingredients": [
+    {
+      "name": "Champagne",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Raspberry Liqueur",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Pour raspberry liqueur into a flute.",
+    "Top slowly with Champagne.",
+    "Garnish with raspberry."
+  ],
+  "tags": [
+    "sparkling",
+    "berry",
+    "champagne"
+  ]
+}

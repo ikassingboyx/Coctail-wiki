@@ -1,0 +1,47 @@
+{
+  "id": "796c0332-5c25-5023-b8e7-ed467048b9c4",
+  "name": "Brandy Crusta",
+  "slug": "brandy-crusta",
+  "difficulty": "hard",
+  "preparationMethod": "stir",
+  "glassware": "Small wine glass",
+  "garnish": "Sugar rim and long lemon peel",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "52.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "1 bar spoon"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "1 bar spoon"
+    },
+    {
+      "name": "Aromatic Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Prepare the glass: rub the rim with lemon, dip in sugar and line the inside with a long spiral of lemon peel.",
+    "Stir all ingredients with ice in a mixing glass.",
+    "Strain into the prepared glass.",
+    "Garnish with sugar rim and long lemon peel."
+  ],
+  "tags": [
+    "classic",
+    "citrus",
+    "brandy",
+    "iba"
+  ]
+}

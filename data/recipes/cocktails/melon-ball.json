@@ -1,0 +1,33 @@
+{
+  "id": "44ad9c2d-8f05-5c94-8cbf-24b5e253568b",
+  "name": "Melon Ball",
+  "slug": "melon-ball",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Melon ball",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Midori",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add all ingredients and stir.",
+    "Garnish with melon ball."
+  ],
+  "tags": [
+    "fruity",
+    "retro",
+    "vodka"
+  ]
+}

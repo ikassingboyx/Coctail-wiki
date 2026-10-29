@@ -1,0 +1,38 @@
+{
+  "id": "6d2c65b4-23a3-54ac-8de2-bf9f454c1d40",
+  "name": "Toronto",
+  "slug": "toronto",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fernet-Branca",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "bitter",
+    "stirred",
+    "whiskey"
+  ]
+}

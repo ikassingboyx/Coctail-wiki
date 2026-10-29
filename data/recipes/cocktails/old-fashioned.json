@@ -1,0 +1,40 @@
+{
+  "id": "39a9b7be-b987-5f23-acd1-a592d3f66ed3",
+  "name": "Old Fashioned",
+  "slug": "old-fashioned",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange zest and cherry",
+  "ingredients": [
+    {
+      "name": "Bourbon or Rye Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sugar Cube",
+      "amount": "1"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "Few dashes"
+    },
+    {
+      "name": "Water",
+      "amount": "Few dashes"
+    }
+  ],
+  "steps": [
+    "Soak a sugar cube with bitters in an old fashioned glass and add a few dashes of water.",
+    "Muddle until the sugar dissolves.",
+    "Fill with ice, add the whiskey and stir gently.",
+    "Garnish with an orange zest and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "strong",
+    "whiskey",
+    "iba"
+  ]
+}

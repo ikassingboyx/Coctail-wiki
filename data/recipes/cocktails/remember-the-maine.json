@@ -1,0 +1,39 @@
+{
+  "id": "974723cb-ca86-5d35-b555-20211dc0fda5",
+  "name": "Remember the Maine",
+  "slug": "remember-the-maine",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cherry Heering",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with cherry."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "whiskey",
+    "iba"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "be685d88-f691-5e97-a16f-0996f17877a8",
+  "name": "Vampiro",
+  "slug": "vampiro",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Sangrita or Tomato Juice",
+      "amount": "70 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Honey",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Hot Sauce",
+      "amount": "Few drops"
+    },
+    {
+      "name": "Salt",
+      "amount": "Pinch"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a highball over fresh ice.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "savory",
+    "spicy",
+    "mexican",
+    "tequila"
+  ]
+}

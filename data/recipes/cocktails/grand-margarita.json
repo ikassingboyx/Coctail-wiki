@@ -1,0 +1,36 @@
+{
+  "id": "bd0de7a7-9c4d-54f4-a8ed-e5afaca339e8",
+  "name": "Grand Margarita",
+  "slug": "grand-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Margarita glass",
+  "garnish": "Salt rim and lime wheel",
+  "ingredients": [
+    {
+      "name": "Tequila (100% agave)",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Grand Marnier",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Rim the glass with salt (optional).",
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into the glass.",
+    "Garnish with salt rim and lime wheel."
+  ],
+  "tags": [
+    "sour",
+    "citrus",
+    "tequila",
+    "iba"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "aee14a7b-875f-58dc-8b51-5a48467479c4",
+  "name": "Cape Codder",
+  "slug": "cape-codder",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add vodka and cranberry and stir.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "simple",
+    "fruity",
+    "vodka"
+  ]
+}

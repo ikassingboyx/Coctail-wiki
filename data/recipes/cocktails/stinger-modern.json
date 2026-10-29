@@ -1,0 +1,29 @@
+{
+  "id": "1de00c1d-3c00-5f41-a4cd-e7d41bf9d450",
+  "name": "Stinger (Modern)",
+  "slug": "stinger-modern",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "60 ml"
+    },
+    {
+      "name": "White Crème de Menthe",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Shake with ice.",
+    "Strain over crushed ice.",
+    "Garnish with mint sprig."
+  ],
+  "tags": [
+    "digestif",
+    "minty",
+    "cognac"
+  ]
+}

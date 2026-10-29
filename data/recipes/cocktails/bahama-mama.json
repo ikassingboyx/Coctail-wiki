@@ -1,0 +1,46 @@
+{
+  "id": "f2b43c9d-3e83-5e15-877b-f25c7e3f48ec",
+  "name": "Bahama Mama",
+  "slug": "bahama-mama",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dark Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coconut Rum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Pineapple Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a hurricane glass over fresh ice.",
+    "Garnish with pineapple wedge."
+  ],
+  "tags": [
+    "tropical",
+    "sweet",
+    "rum"
+  ]
+}

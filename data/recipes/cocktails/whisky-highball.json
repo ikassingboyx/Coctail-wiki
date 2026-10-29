@@ -1,0 +1,31 @@
+{
+  "id": "a99fa108-b390-513a-bca5-d9a4fcd1bc10",
+  "name": "Whisky Highball",
+  "slug": "whisky-highball",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Japanese or Scotch Whisky",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "135 ml"
+    }
+  ],
+  "steps": [
+    "Fill a chilled highball with ice and add whisky.",
+    "Stir briefly, top with very cold soda.",
+    "Give one gentle stir.",
+    "Garnish with lemon zest."
+  ],
+  "tags": [
+    "highball",
+    "simple",
+    "refreshing",
+    "whisky"
+  ]
+}

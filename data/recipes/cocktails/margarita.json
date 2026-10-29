@@ -1,0 +1,35 @@
+{
+  "id": "e81fb24d-ae78-4c0c-8d80-7f6bd7c150d6",
+  "name": "Margarita",
+  "slug": "margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Margarita glass",
+  "garnish": "Salt rim and lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila (100% agave)",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Rim half of a chilled glass with salt.",
+    "Shake all ingredients hard with ice.",
+    "Strain into the glass and garnish with lime."
+  ],
+  "tags": [
+    "sour",
+    "citrus",
+    "classic",
+    "tequila",
+    "iba"
+  ]
+}

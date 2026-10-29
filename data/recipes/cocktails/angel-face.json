@@ -1,0 +1,35 @@
+{
+  "id": "a4937c38-4de7-5b90-ac60-3f03a9297855",
+  "name": "Angel Face",
+  "slug": "angel-face",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Calvados",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "strong",
+    "fruity",
+    "gin",
+    "iba"
+  ]
+}

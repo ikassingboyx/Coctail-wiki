@@ -1,0 +1,38 @@
+{
+  "id": "e0bff76c-a6e0-513a-8b5b-e3865486c90d",
+  "name": "Blood and Sand",
+  "slug": "blood-and-sand",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cherry Heering",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "equal-parts",
+    "fruity",
+    "whisky"
+  ]
+}

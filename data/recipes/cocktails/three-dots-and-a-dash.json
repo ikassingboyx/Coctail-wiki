@@ -1,0 +1,54 @@
+{
+  "id": "684795e3-1405-54ad-bdd5-5c54ccea88bc",
+  "name": "Three Dots and a Dash",
+  "slug": "three-dots-and-a-dash",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Tiki glass",
+  "garnish": "Three cherries and a pineapple spear",
+  "ingredients": [
+    {
+      "name": "Martinique Rhum Agricole",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Blended Aged Rum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Allspice Dram",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a tiki glass filled with crushed ice.",
+    "Garnish with three cherries and a pineapple spear."
+  ],
+  "tags": [
+    "tiki",
+    "spiced",
+    "rum",
+    "iba"
+  ]
+}

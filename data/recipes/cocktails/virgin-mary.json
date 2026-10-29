@@ -1,0 +1,45 @@
+{
+  "id": "f0fe44c8-6f45-56d9-8bfb-04ff852bc5a9",
+  "name": "Virgin Mary",
+  "slug": "virgin-mary",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Highball",
+  "garnish": "Celery stalk and lemon wedge",
+  "ingredients": [
+    {
+      "name": "Tomato Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Fresh Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "To taste"
+    },
+    {
+      "name": "Celery Salt",
+      "amount": "Pinch"
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "To taste"
+    }
+  ],
+  "steps": [
+    "Stir all ingredients with ice in a mixing glass.",
+    "Strain into a highball over fresh ice.",
+    "Garnish with celery stalk and lemon wedge."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "savory"
+  ]
+}

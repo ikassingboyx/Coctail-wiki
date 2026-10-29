@@ -1,0 +1,51 @@
+{
+  "id": "934c8912-acb5-5822-847a-2a8dc96675f9",
+  "name": "Mulled Wine",
+  "slug": "mulled-wine",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Heatproof mug",
+  "garnish": "Orange slice and cinnamon stick",
+  "ingredients": [
+    {
+      "name": "Dry Red Wine",
+      "amount": "750 ml"
+    },
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange",
+      "amount": "1 (sliced)"
+    },
+    {
+      "name": "Honey or Sugar",
+      "amount": "60 g"
+    },
+    {
+      "name": "Cinnamon Sticks",
+      "amount": "2"
+    },
+    {
+      "name": "Cloves",
+      "amount": "4"
+    },
+    {
+      "name": "Star Anise",
+      "amount": "2"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a pot.",
+    "Heat gently for 15–20 minutes without boiling.",
+    "Ladle into mugs (serves about 5).",
+    "Garnish with orange slice and cinnamon stick."
+  ],
+  "tags": [
+    "hot",
+    "winter",
+    "batch",
+    "wine"
+  ]
+}

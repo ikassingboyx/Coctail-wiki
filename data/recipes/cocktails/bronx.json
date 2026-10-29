@@ -1,0 +1,38 @@
+{
+  "id": "41b94f57-af51-51ba-ace4-0f82969192ec",
+  "name": "Bronx",
+  "slug": "bronx",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10–15 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with orange zest."
+  ],
+  "tags": [
+    "vintage",
+    "citrus",
+    "gin"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "734866b8-c29a-5d9f-9cd5-4c6721f34cb9",
+  "name": "Fuzzy Navel",
+  "slug": "fuzzy-navel",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Peach Schnapps",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball with ice.",
+    "Add schnapps and orange juice and stir.",
+    "Garnish with orange slice."
+  ],
+  "tags": [
+    "fruity",
+    "sweet",
+    "simple"
+  ]
+}

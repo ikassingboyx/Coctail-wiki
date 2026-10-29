@@ -1,0 +1,39 @@
+{
+  "id": "88701fc7-7994-5309-9306-ebd310a9d555",
+  "name": "Martinez",
+  "slug": "martinez",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "London Dry Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "1 bar spoon"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until well chilled and diluted, about 20–30 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lemon zest."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "gin",
+    "iba"
+  ]
+}
