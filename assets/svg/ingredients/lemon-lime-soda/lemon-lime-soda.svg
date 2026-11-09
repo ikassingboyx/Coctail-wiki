@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lemon-Lime Soda">
+  <title>Lemon-Lime Soda</title>
+  <defs>
+    <clipPath id="lemon-lime-soda-clip">
+      <path d="M44 30 C44 26 48 24 50 22 H78 C80 24 84 26 84 30 V112 C84 116 80 118 78 120 H50 C48 118 44 116 44 112 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Green aluminium soda can -->
+  <path d="M44 30 C44 26 48 24 50 22 H78 C80 24 84 26 84 30 V112 C84 116 80 118 78 120 H50 C48 118 44 116 44 112 Z" fill="#4CAF50"/>
+  <g clip-path="url(#lemon-lime-soda-clip)">
+    <rect x="0" y="124" width="128" height="0" fill="#4CAF50"/>
+    <rect x="0" y="124" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <path d="M44 92 C56 86 72 98 84 90 V124 H44 Z" fill="#F2E35A"/>
+    <rect x="49" y="34" width="4" height="74" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M44 30 C44 26 48 24 50 22 H78 C80 24 84 26 84 30 V112 C84 116 80 118 78 120 H50 C48 118 44 116 44 112 Z" fill="none" stroke="#2E7D32" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lid, pull tab and bottom rim -->
+  <rect x="50" y="17" width="28" height="6" rx="2" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2"/>
+  <rect x="58" y="13" width="10" height="5" rx="2" fill="none" stroke="#8A99A8" stroke-width="1.8"/>
+  <path d="M46 116 H82" stroke="#C9D3DC" stroke-width="3"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="60.55" width="40" height="22.90" rx="3" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="64" y="70.65" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.00" fill="#1F2933" textLength="34" lengthAdjust="spacingAndGlyphs">Lemon-Lime</text>
+  <text x="64" y="77.55" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.00" fill="#1F2933">Soda</text>
+</svg>

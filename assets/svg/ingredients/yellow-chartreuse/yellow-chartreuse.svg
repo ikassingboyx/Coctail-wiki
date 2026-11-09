@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Yellow Chartreuse">
+  <title>Yellow Chartreuse</title>
+  <defs>
+    <clipPath id="yellow-chartreuse-clip">
+      <path d="M58 22 H70 V30 C82 30 88 38 88 50 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V50 C40 38 46 30 58 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Chartreuse bottle: straight body, domed shoulders, short neck, oval label -->
+  <path d="M58 22 H70 V30 C82 30 88 38 88 50 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V50 C40 38 46 30 58 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#yellow-chartreuse-clip)">
+    <rect x="0" y="40" width="128" height="84" fill="#E8D24A"/>
+    <rect x="0" y="40" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="48" width="4.5" height="62" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 22 H70 V30 C82 30 88 38 88 50 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V50 C40 38 46 30 58 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Yellow cap with neck seal -->
+  <rect x="56" y="10" width="16" height="14" rx="2.5" fill="#E2B93B" stroke="#9A7A14" stroke-width="2.5"/>
+  <rect x="57" y="23" width="14" height="4" fill="#E8D5A8" stroke="#8C7D58" stroke-width="1"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="69.96" width="44" height="24.09" rx="10" fill="#F4ECD8" stroke="#9A7A14" stroke-width="1.5"/>
+  <text x="64" y="80.53" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#1F2933">Yellow</text>
+  <text x="64" y="88.06" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#1F2933">Chartreuse</text>
+</svg>

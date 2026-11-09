@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Jalapeño">
+  <title>Jalapeño</title>
+  <!-- Whole jalapeño -->
+  <path d="M26 34 C42 28 62 38 78 58 C94 78 102 98 100 110 C98 114 92 112 88 106 C74 88 48 66 30 54 C20 48 18 38 26 34 Z" fill="#3E8E3A" stroke="#24661A" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M34 42 C50 46 66 60 80 78" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M30 32 C24 30 20 34 20 40 C24 42 28 40 30 36 Z" fill="#2E6B30" stroke="#1C431E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M22 34 C18 28 18 20 24 14" fill="none" stroke="#5B7A2A" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Jalapeño rings -->
+  <g transform="translate(92 34)">
+    <circle r="14" fill="#3E8E3A" stroke="#24661A" stroke-width="2.5"/>
+    <circle r="10.5" fill="#D8EBB8"/>
+    <g fill="#F4F0D0" stroke="#B8C98A" stroke-width="0.8">
+      <circle cx="6.00" cy="0.00" r="1.6"/>
+      <circle cx="1.85" cy="5.71" r="1.6"/>
+      <circle cx="-4.85" cy="3.53" r="1.6"/>
+      <circle cx="-4.85" cy="-3.53" r="1.6"/>
+      <circle cx="1.85" cy="-5.71" r="1.6"/>
+    </g>
+  </g>
+  <g transform="translate(110 64) scale(0.8)">
+    <circle r="14" fill="#3E8E3A" stroke="#24661A" stroke-width="2.5"/>
+    <circle r="10.5" fill="#D8EBB8"/>
+    <g fill="#F4F0D0" stroke="#B8C98A" stroke-width="0.8">
+      <circle cx="6.00" cy="0.00" r="1.6"/>
+      <circle cx="1.85" cy="5.71" r="1.6"/>
+      <circle cx="-4.85" cy="3.53" r="1.6"/>
+      <circle cx="-4.85" cy="-3.53" r="1.6"/>
+      <circle cx="1.85" cy="-5.71" r="1.6"/>
+    </g>
+  </g>
+</svg>

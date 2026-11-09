@@ -20,7 +20,7 @@
       "amount": "30 ml"
     },
     {
-      "name": "Fresh Orange Juice",
+      "name": "Orange Juice",
       "amount": "120 ml"
     },
     {
@@ -28,8 +28,16 @@
       "amount": "30 ml"
     },
     {
-      "name": "Orange, Lemon and Apple",
-      "amount": "1 each (chopped)"
+      "name": "Orange",
+      "amount": "1 (chopped)"
+    },
+    {
+      "name": "Lemon",
+      "amount": "1 (chopped)"
+    },
+    {
+      "name": "Apple",
+      "amount": "1 (chopped)"
     },
     {
       "name": "Soda Water",

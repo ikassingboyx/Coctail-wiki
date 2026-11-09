@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Olive Brine">
+  <title>Olive Brine</title>
+  <defs>
+    <clipPath id="olive-brine-clip">
+      <rect x="36" y="40" width="56" height="80" rx="8"/>
+    </clipPath>
+  </defs>
+  <!-- Glass jar of olives in brine -->
+  <rect x="36" y="40" width="56" height="80" rx="8" fill="#EEF7FB"/>
+  <g clip-path="url(#olive-brine-clip)">
+    <rect x="30" y="50" width="68" height="74" fill="#DDE3B0"/>
+    <rect x="30" y="50" width="68" height="2.5" fill="#FFFFFF" opacity="0.5"/>
+    <ellipse cx="48" cy="62" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(23 48 62)"/>
+    <circle cx="51" cy="62" r="2" fill="#C0392B"/>
+    <ellipse cx="66" cy="58" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(-5 66 58)"/>
+    <circle cx="69" cy="58" r="2" fill="#C0392B"/>
+    <ellipse cx="82" cy="64" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(13 82 64)"/>
+    <circle cx="85" cy="64" r="2" fill="#C0392B"/>
+    <ellipse cx="52" cy="110" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(-1 52 110)"/>
+    <circle cx="55" cy="110" r="2" fill="#C0392B"/>
+    <ellipse cx="70" cy="112" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(-23 70 112)"/>
+    <circle cx="73" cy="112" r="2" fill="#C0392B"/>
+    <ellipse cx="84" cy="106" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(19 84 106)"/>
+    <circle cx="87" cy="106" r="2" fill="#C0392B"/>
+    <ellipse cx="44" cy="98" rx="7" ry="5.5" fill="#7D9B3A" stroke="#4E6B1E" stroke-width="1.5" transform="rotate(-19 44 98)"/>
+    <circle cx="47" cy="98" r="2" fill="#C0392B"/>
+    <rect x="41" y="54" width="4.5" height="58" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <rect x="36" y="40" width="56" height="80" rx="8" fill="none" stroke="#6E98AE" stroke-width="3"/>
+  <!-- Screw lid -->
+  <rect x="34" y="26" width="60" height="16" rx="3" fill="#5E7A2A" stroke="#3E5218" stroke-width="3"/>
+  <path d="M40 30 V38 M46 30 V38 M52 30 V38 M58 30 V38 M64 30 V38 M70 30 V38 M76 30 V38 M82 30 V38 M88 30 V38" stroke="#3E5218" stroke-width="1"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="68.25" width="44" height="31.50" rx="3" fill="#FFFFFF" stroke="#4E6B1E" stroke-width="1.5"/>
+  <text x="64" y="81.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Olive</text>
+  <text x="64" y="93.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Brine</text>
+</svg>

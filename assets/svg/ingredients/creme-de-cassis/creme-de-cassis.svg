@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Crème de Cassis">
+  <title>Crème de Cassis</title>
+  <defs>
+    <clipPath id="creme-de-cassis-clip">
+      <path d="M58 10 H70 V28 C70 48 88 50 88 66 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V66 C40 50 58 48 58 28 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Burgundy bottle with long sloping shoulders and purple wax -->
+  <path d="M58 10 H70 V28 C70 48 88 50 88 66 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V66 C40 50 58 48 58 28 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#creme-de-cassis-clip)">
+    <rect x="0" y="54" width="128" height="70" fill="#3A0A2E"/>
+    <rect x="0" y="54" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="62" width="4.5" height="50" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 10 H70 V28 C70 48 88 50 88 66 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V66 C40 50 58 48 58 28 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Purple wax dip -->
+  <path d="M56 2 H72 V20 C72 23 70 24 69 21 V18 C68 20 66 26 64 23 V18 C63 20 58 22 56 19 Z" fill="#5B1A57" stroke="#3A0A38" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="76.20" width="44" height="27.61" rx="3" fill="#F4ECD8" stroke="#3A0A2E" stroke-width="1.5"/>
+  <text x="64" y="88.16" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.19" fill="#1F2933">Crème de</text>
+  <text x="64" y="97.58" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.19" fill="#1F2933">Cassis</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Whisky">
+  <title>Whisky</title>
+  <defs>
+    <clipPath id="whisky-clip">
+      <path d="M57 26 H71 V40 H88 C90 40 92 42 92 44 V116 C92 118.5 90.5 120 88 120 H40 C37.5 120 36 118.5 36 116 V44 C36 42 38 40 40 40 H57 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Square whisky bottle with flat horizontal shoulders and short neck -->
+  <path d="M57 26 H71 V40 H88 C90 40 92 42 92 44 V116 C92 118.5 90.5 120 88 120 H40 C37.5 120 36 118.5 36 116 V44 C36 42 38 40 40 40 H57 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#whisky-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#C27A2C"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="54" width="5" height="56" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M57 26 H71 V40 H88 C90 40 92 42 92 44 V116 C92 118.5 90.5 120 88 120 H40 C37.5 120 36 118.5 36 116 V44 C36 42 38 40 40 40 H57 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="55" y="14" width="18" height="13" rx="2.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="74.00" width="44" height="20.00" rx="3" fill="#F4ECD8" stroke="#7A4A16" stroke-width="1.5"/>
+  <text x="64" y="87.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Whisky</text>
+</svg>

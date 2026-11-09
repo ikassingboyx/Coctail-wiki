@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Celery Salt">
+  <title>Celery Salt</title>
+  <defs>
+    <clipPath id="celery-salt-clip">
+      <rect x="38" y="40" width="52" height="80" rx="6"/>
+    </clipPath>
+  </defs>
+  <!-- Glass spice jar -->
+  <rect x="38" y="40" width="52" height="80" rx="6" fill="#EEF7FB"/>
+  <g clip-path="url(#celery-salt-clip)">
+    <rect x="38" y="54" width="52" height="66" fill="#D8CDA6"/>
+    <g fill="#7E9A4A">
+    <circle cx="46" cy="62" r="0.9"/>
+    <circle cx="58" cy="70" r="0.9"/>
+    <circle cx="72" cy="60" r="0.9"/>
+    <circle cx="82" cy="74" r="0.9"/>
+    <circle cx="50" cy="100" r="0.9"/>
+    <circle cx="66" cy="108" r="0.9"/>
+    <circle cx="80" cy="98" r="0.9"/>
+    <circle cx="54" cy="84" r="0.9"/>
+    <circle cx="76" cy="112" r="0.9"/>
+    <circle cx="62" cy="92" r="0.9"/>
+    </g>
+    <rect x="43" y="58" width="4.5" height="56" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <rect x="38" y="40" width="52" height="80" rx="6" fill="none" stroke="#6E98AE" stroke-width="3"/>
+  <!-- Shaker lid -->
+  <rect x="36" y="24" width="56" height="18" rx="3" fill="#5E8A2A" stroke="#3E5E1A" stroke-width="3"/>
+  <ellipse cx="64" cy="24" rx="26" ry="3" fill="#7CA640" stroke="#3E5E1A" stroke-width="2"/>
+  <g fill="#3E5E1A"><circle cx="56" cy="24" r="1.2"/><circle cx="64" cy="24" r="1.2"/><circle cx="72" cy="24" r="1.2"/></g>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.25" width="44" height="31.50" rx="3" fill="#FFFFFF" stroke="#5E8A2A" stroke-width="1.5"/>
+  <text x="64" y="83.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Celery</text>
+  <text x="64" y="95.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Salt</text>
+</svg>

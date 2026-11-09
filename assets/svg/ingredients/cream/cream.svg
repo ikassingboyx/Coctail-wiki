@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cream">
+  <title>Cream</title>
+  <!-- Gable-top carton: side panel, front, gable and fin -->
+  <path d="M88 44 L100 36 V114 L88 120 Z" fill="#DCE6EE" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76 26 L88 22 L100 36 L88 44 Z" fill="#C9D6E2" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="40" y="44" width="48" height="76" fill="#FFFFFF" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 44 L52 26 H76 L88 44 Z" fill="#F2F6F9" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="52" y="18" width="24" height="8" fill="#F2F6F9" stroke="#6E98AE" stroke-width="2.5"/>
+  <rect x="41.5" y="104" width="45" height="14.5" fill="#4A8FD0"/>
+  <rect x="44" y="48" width="4" height="54" rx="2" fill="#DCE6EE"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="70.00" width="40" height="20.00" rx="3" fill="#FFFFFF" stroke="#4A8FD0" stroke-width="1.5"/>
+  <text x="64" y="83.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Cream</text>
+</svg>

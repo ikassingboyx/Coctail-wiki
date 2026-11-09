@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Crème de Violette">
+  <title>Crème de Violette</title>
+  <defs>
+    <clipPath id="creme-de-violette-clip">
+      <path d="M58 12 H70 V34 C70 40 84 42 84 50 V104 C84 108 90 110 90 116 V120 H38 V116 C38 110 44 108 44 104 V50 C44 42 58 40 58 34 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Slim bottle on a flared foot -->
+  <path d="M58 12 H70 V34 C70 40 84 42 84 50 V104 C84 108 90 110 90 116 V120 H38 V116 C38 110 44 108 44 104 V50 C44 42 58 40 58 34 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#creme-de-violette-clip)">
+    <rect x="0" y="46" width="128" height="78" fill="#6F5BA7"/>
+    <rect x="0" y="46" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="54" width="4" height="48" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 12 H70 V34 C70 40 84 42 84 50 V104 C84 108 90 110 90 116 V120 H38 V116 C38 110 44 108 44 104 V50 C44 42 58 40 58 34 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="2" width="16" height="12" rx="2.5" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="66.05" width="36" height="23.90" rx="3" fill="#FFFFFF" stroke="#4E3D85" stroke-width="1.5"/>
+  <text x="64" y="76.55" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Crème de</text>
+  <text x="64" y="83.98" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Violette</text>
+</svg>

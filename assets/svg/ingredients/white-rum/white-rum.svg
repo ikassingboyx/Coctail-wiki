@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="White Rum">
+  <title>White Rum</title>
+  <defs>
+    <clipPath id="white-rum-clip">
+      <path d="M58 16 H70 V32 C70 42 88 42 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 42 58 42 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall white-rum bottle with ribbed shoulders and black cap -->
+  <path d="M58 16 H70 V32 C70 42 88 42 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 42 58 42 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#white-rum-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#F5F6F2"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="60" width="4.5" height="52" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 16 H70 V32 C70 42 88 42 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 42 58 42 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 42 L50 50 M58 40 L57 48 M64 40 V48 M70 40 L71 48 M76 42 L78 50" stroke="#6E98AE" stroke-width="1.2" opacity="0.8"/>
+  <!-- Black cap with silver band -->
+  <rect x="56" y="4" width="16" height="13" rx="2.5" fill="#1F2933" stroke="#12181F" stroke-width="2.5"/>
+  <line x1="56" y1="14" x2="72" y2="14" stroke="#C9D3DC" stroke-width="2"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="75.36" width="44" height="17.28" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+  <text x="64" y="86.55" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">White Rum</text>
+</svg>

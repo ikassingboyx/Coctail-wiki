@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Blackberry Liqueur">
+  <title>Blackberry Liqueur</title>
+  <defs>
+    <clipPath id="blackberry-liqueur-clip">
+      <path d="M58 24 H70 V46 C70 56 90 56 90 70 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V70 C38 56 58 56 58 46 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Short round-shouldered crème bottle -->
+  <path d="M58 24 H70 V46 C70 56 90 56 90 70 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V70 C38 56 58 56 58 46 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#blackberry-liqueur-clip)">
+    <rect x="0" y="60" width="128" height="64" fill="#4B1036"/>
+    <rect x="0" y="60" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="74" width="5" height="38" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 24 H70 V46 C70 56 90 56 90 70 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V70 C38 56 58 56 58 46 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="12" width="16" height="14" rx="2.5" fill="#4B1036" stroke="#2A0820" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="79.96" width="44" height="24.09" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="90.53" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#1F2933">Blackberry</text>
+  <text x="64" y="98.06" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#1F2933">Liqueur</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Evaporated Milk">
+  <title>Evaporated Milk</title>
+  <defs>
+    <clipPath id="evaporated-milk-clip">
+      <path d="M38 46 V114 C38 118 42 120 46 120 H82 C86 120 90 118 90 114 V46 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tin can body -->
+  <path d="M38 46 V114 C38 118 42 120 46 120 H82 C86 120 90 118 90 114 V46 Z" fill="#C9D3DC"/>
+  <g clip-path="url(#evaporated-milk-clip)">
+    <rect x="38" y="56" width="52" height="54" fill="#FFFFFF"/>
+    <path d="M38 52 H90 M38 56 H90 M38 116 H90" stroke="#8A99A8" stroke-width="1.2"/>
+    <rect x="43" y="50" width="4.5" height="66" rx="2.25" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M38 56 H90 M38 110 H90" stroke="#C62828" stroke-width="1.5"/>
+  <path d="M38 46 V114 C38 118 42 120 46 120 H82 C86 120 90 118 90 114 V46 Z" fill="none" stroke="#8A99A8" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lid -->
+  <ellipse cx="64" cy="46" rx="26" ry="6" fill="#C9D3DC" stroke="#8A99A8" stroke-width="3"/>
+  <ellipse cx="64" cy="46" rx="21" ry="3.5" fill="none" stroke="#8A99A8" stroke-width="1.2"/>
+  <!-- Two punched pour holes -->
+  <path d="M52 45 L57 44 L56 47 Z M72 45 L77 44 L76 47 Z" fill="#4A5560" stroke="#4A5560" stroke-width="1" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.96" width="44" height="24.09" rx="3" fill="#C62828" stroke="#8E1B1B" stroke-width="1.5"/>
+  <text x="64" y="81.53" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#FFFFFF">Evaporated</text>
+  <text x="64" y="89.06" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#FFFFFF">Milk</text>
+</svg>

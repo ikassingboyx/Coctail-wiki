@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Aperol">
+  <title>Aperol</title>
+  <defs>
+    <clipPath id="aperol-clip">
+      <path d="M58 10 H70 V32 C70 44 92 46 92 62 C92 80 86 98 86 114 C86 118 84 120 80 120 H48 C44 120 42 118 42 114 C42 98 36 80 36 62 C36 46 58 44 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Aperol bottle: wide rounded shoulders, body tapering towards the base -->
+  <path d="M58 10 H70 V32 C70 44 92 46 92 62 C92 80 86 98 86 114 C86 118 84 120 80 120 H48 C44 120 42 118 42 114 C42 98 36 80 36 62 C36 46 58 44 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#aperol-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#F26B1D"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="58" width="4.5" height="40" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 10 H70 V32 C70 44 92 46 92 62 C92 80 86 98 86 114 C86 118 84 120 80 120 H48 C44 120 42 118 42 114 C42 98 36 80 36 62 C36 46 58 44 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Neck ring and black cap -->
+  <rect x="57" y="22" width="14" height="4" rx="1.5" fill="#1F2933"/>
+  <rect x="56" y="2" width="16" height="14" rx="2.5" fill="#1F2933" stroke="#12181F" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="74.11" width="40" height="19.77" rx="8" fill="#FFFFFF" stroke="#A94B14" stroke-width="1.5"/>
+  <text x="64" y="87.42" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.77" fill="#1F2933">Aperol</text>
+</svg>

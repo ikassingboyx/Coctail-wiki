@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Falernum">
+  <title>Falernum</title>
+  <defs>
+    <clipPath id="falernum-clip">
+      <path d="M58 12 H70 V40 C70 46 84 44 84 52 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V52 C44 44 58 46 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall straight falernum bottle with bar-top cork -->
+  <path d="M58 12 H70 V40 C70 46 84 44 84 52 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V52 C44 44 58 46 58 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#falernum-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#F0E2B6"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="56" width="4" height="56" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 12 H70 V40 C70 46 84 44 84 52 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V52 C44 44 58 46 58 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cork stopper -->
+  <rect x="56" y="12" width="16" height="6" fill="#D9B27C"/>
+  <rect x="54" y="2" width="20" height="12" rx="3" fill="#8B5A2B" stroke="#533619" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="77.77" width="36" height="16.47" rx="3" fill="#F4ECD8" stroke="#A8925A" stroke-width="1.5"/>
+  <text x="64" y="88.26" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Falernum</text>
+</svg>

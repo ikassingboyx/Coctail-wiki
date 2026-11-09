@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Galliano">
+  <title>Galliano</title>
+  <defs>
+    <clipPath id="galliano-clip">
+      <path d="M59 16 H69 L69 36 C69 60 85 92 85 115 C85 118 83 120 80 120 H48 C45 120 43 118 43 115 C43 92 59 60 59 36 L59 16 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M59 16 H69 L69 36 C69 60 85 92 85 115 C85 118 83 120 80 120 H48 C45 120 43 118 43 115 C43 92 59 60 59 36 L59 16 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#galliano-clip)">
+    <rect x="20" y="44" width="88" height="80" fill="#F2CF1D"/>
+    <rect x="20" y="44" width="88" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="50" y="80" width="4.5" height="34" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 16 H69 L69 36 C69 60 85 92 85 115 C85 118 83 120 80 120 H48 C45 120 43 118 43 115 C43 92 59 60 59 36 L59 16 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="57" y="3" width="14" height="15" rx="2.5" fill="#C9A227" stroke="#786117" stroke-width="2.5"/>
+  <rect id="label" x="48" y="90.05" width="32" height="15.9" rx="3" fill="#FFFFFF" stroke="#A99014" stroke-width="1.5"/>
+  <text class="label-text" x="64" y="99.93" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6" fill="#1F2933" textLength="26" lengthAdjust="spacingAndGlyphs">Galliano</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Mezcal">
+  <title>Mezcal</title>
+  <defs>
+    <clipPath id="mezcal-clip">
+      <path d="M56 26 H72 V38 C72 44 90 44 90 52 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V52 C38 44 56 44 56 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Stout mezcal bottle with wide neck and twine-tied natural cork -->
+  <path d="M56 26 H72 V38 C72 44 90 44 90 52 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V52 C38 44 56 44 56 38 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#mezcal-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#F2F0E6"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="43" y="56" width="5" height="56" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M56 26 H72 V38 C72 44 90 44 90 52 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V52 C38 44 56 44 56 38 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Natural cork tied with twine -->
+  <rect x="52" y="10" width="24" height="18" rx="3" fill="#D9B27C" stroke="#8B5A2B" stroke-width="2.5"/>
+  <path d="M55 31 H73 M55 34 H73" stroke="#8A6A34" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M73 32 C78 30 80 34 77 36 C75 38 74 40 76 44" fill="none" stroke="#8A6A34" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="74.00" width="44" height="20.00" rx="3" fill="#F4ECD8" stroke="#8A6A34" stroke-width="1.5"/>
+  <text x="64" y="87.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Mezcal</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Amaretto">
+  <title>Amaretto</title>
+  <defs>
+    <clipPath id="amaretto-clip">
+      <path d="M56 38 H72 V44 L90 56 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V56 L56 44 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Square amaretto bottle: bevelled shoulders, big square stopper -->
+  <path d="M56 38 H72 V44 L90 56 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V56 L56 44 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#amaretto-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#B5651D"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="43" y="62" width="5" height="50" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M56 38 H72 V44 L90 56 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V56 L56 44 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44 56 V114 M84 56 V114" stroke="#6E98AE" stroke-width="1.2" opacity="0.7"/>
+  <!-- Large square stopper -->
+  <rect x="46" y="12" width="36" height="26" rx="2" fill="#6B3A12" stroke="#3E1F08" stroke-width="2.5"/>
+  <path d="M50 16 H78 V34 H50 Z" fill="none" stroke="#8E5222" stroke-width="1.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="76.91" width="44" height="18.19" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="88.87" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.19" fill="#1F2933">Amaretto</text>
+</svg>

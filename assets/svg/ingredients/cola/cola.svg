@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cola">
+  <title>Cola</title>
+  <defs>
+    <clipPath id="cola-clip">
+      <path d="M59 14 H69 V30 C69 44 82 44 82 54 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V54 C46 44 59 44 59 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Classic glass soda bottle with ribbed base and red crown cap -->
+  <path d="M59 14 H69 V30 C69 44 82 44 82 54 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V54 C46 44 59 44 59 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#cola-clip)">
+    <rect x="0" y="44" width="128" height="80" fill="#3A1A0E"/>
+    <rect x="0" y="44" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="52" cy="108" r="1.6" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="60" cy="98" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="74" cy="104" r="1.8" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="68" cy="88" r="1.3" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="56" cy="74" r="1.4" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="76" cy="70" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="62" cy="112" r="1.1" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="70" cy="62" r="1.5" fill="#FFFFFF" opacity="0.7"/>
+    <rect x="51" y="52" width="4" height="40" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 14 H69 V30 C69 44 82 44 82 54 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V54 C46 44 59 44 59 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 100 V118 M58 100 V118 M64 100 V118 M70 100 V118 M76 100 V118" stroke="#FFFFFF" stroke-width="1.4" opacity="0.6"/>
+  <!-- Crown cap -->
+  <rect x="56" y="7" width="16" height="7" rx="1.5" fill="#C62828" stroke="#8E1B1B" stroke-width="2"/>
+  <path d="M56 14 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5" fill="none" stroke="#8E1B1B" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="48" y="72.00" width="32" height="20.00" rx="3" fill="#FFFFFF" stroke="#8E1B1B" stroke-width="1.5"/>
+  <text x="64" y="85.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Cola</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Rhum Agricole">
+  <title>Rhum Agricole</title>
+  <defs>
+    <clipPath id="rhum-agricole-clip">
+      <path d="M58 14 H70 V40 Q70 46 86 48 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V48 Q58 46 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall straight-sided Martinique rum bottle with short sharp shoulders -->
+  <path d="M58 14 H70 V40 Q70 46 86 48 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V48 Q58 46 58 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#rhum-agricole-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#F5F2E4"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="56" width="4.5" height="56" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 14 H70 V40 Q70 46 86 48 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V48 Q58 46 58 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cork stopper -->
+  <rect x="56" y="14" width="16" height="6" fill="#D9B27C"/>
+  <rect x="54" y="4" width="20" height="12" rx="3" fill="#8B5A2B" stroke="#533619" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="73.12" width="40" height="25.75" rx="3" fill="#FFFFFF" stroke="#5E8A2A" stroke-width="1.5"/>
+  <text x="64" y="84.35" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Rhum</text>
+  <text x="64" y="92.78" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Agricole</text>
+</svg>

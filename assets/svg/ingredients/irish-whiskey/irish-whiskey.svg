@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Irish Whiskey">
+  <title>Irish Whiskey</title>
+  <defs>
+    <clipPath id="irish-whiskey-clip">
+      <path d="M58 14 H70 V34 C70 44 88 44 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 44 58 44 58 34 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Green-glass Irish whiskey bottle with round shoulders -->
+  <path d="M58 14 H70 V34 C70 44 88 44 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 44 58 44 58 34 Z" fill="#D3E6CF"/>
+  <g clip-path="url(#irish-whiskey-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#B8862E"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="60" width="4.5" height="52" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 14 H70 V34 C70 44 88 44 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 44 58 44 58 34 Z" fill="none" stroke="#2E6B3A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="4" width="16" height="12" rx="2.5" fill="#1E5B2E" stroke="#123A1D" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.94" width="44" height="30.12" rx="3" fill="#F4ECD8" stroke="#2E6B3A" stroke-width="1.5"/>
+  <text x="64" y="83.89" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Irish</text>
+  <text x="64" y="94.66" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Whiskey</text>
+</svg>

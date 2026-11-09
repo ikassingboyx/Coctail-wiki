@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pineapple">
+  <title>Pineapple</title>
+  <defs>
+    <clipPath id="pineapple-clip">
+      <path d="M24 88 C24 66 36 56 50 56 C64 56 76 66 76 88 C76 108 64 120 50 120 C36 120 24 108 24 88 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Crown -->
+  <g fill="#4CAF50" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M50 60 C40 44 30 34 20 30 C34 32 44 40 50 52 Z"/>
+    <path d="M50 60 C60 44 70 34 80 30 C66 32 56 40 50 52 Z"/>
+    <path d="M50 58 C42 40 40 24 42 10 C48 24 52 40 50 58 Z"/>
+    <path d="M50 58 C58 40 60 24 58 10 C52 24 48 40 50 58 Z"/>
+    <path d="M50 58 C48 40 50 20 50 4 C54 20 54 40 50 58 Z"/>
+  </g>
+  <!-- Pineapple body with diamond pattern -->
+  <path d="M24 88 C24 66 36 56 50 56 C64 56 76 66 76 88 C76 108 64 120 50 120 C36 120 24 108 24 88 Z" fill="#E8A92E"/>
+  <g clip-path="url(#pineapple-clip)" stroke="#A8701A" stroke-width="1.6">
+    <line x1="-24" y1="56" x2="40" y2="120"/>
+    <line x1="40" y1="56" x2="-24" y2="120"/>
+    <line x1="-12" y1="56" x2="52" y2="120"/>
+    <line x1="52" y1="56" x2="-12" y2="120"/>
+    <line x1="0" y1="56" x2="64" y2="120"/>
+    <line x1="64" y1="56" x2="0" y2="120"/>
+    <line x1="12" y1="56" x2="76" y2="120"/>
+    <line x1="76" y1="56" x2="12" y2="120"/>
+    <line x1="24" y1="56" x2="88" y2="120"/>
+    <line x1="88" y1="56" x2="24" y2="120"/>
+    <line x1="36" y1="56" x2="100" y2="120"/>
+    <line x1="100" y1="56" x2="36" y2="120"/>
+    <line x1="48" y1="56" x2="112" y2="120"/>
+    <line x1="112" y1="56" x2="48" y2="120"/>
+    <line x1="60" y1="56" x2="124" y2="120"/>
+    <line x1="124" y1="56" x2="60" y2="120"/>
+    <line x1="72" y1="56" x2="136" y2="120"/>
+    <line x1="136" y1="56" x2="72" y2="120"/>
+  </g>
+  <g clip-path="url(#pineapple-clip)" fill="#F6D55C">
+    <circle cx="26" cy="62" r="1.3"/>
+    <circle cx="26" cy="74" r="1.3"/>
+    <circle cx="26" cy="86" r="1.3"/>
+    <circle cx="26" cy="98" r="1.3"/>
+    <circle cx="26" cy="110" r="1.3"/>
+    <circle cx="38" cy="62" r="1.3"/>
+    <circle cx="38" cy="74" r="1.3"/>
+    <circle cx="38" cy="86" r="1.3"/>
+    <circle cx="38" cy="98" r="1.3"/>
+    <circle cx="38" cy="110" r="1.3"/>
+    <circle cx="50" cy="62" r="1.3"/>
+    <circle cx="50" cy="74" r="1.3"/>
+    <circle cx="50" cy="86" r="1.3"/>
+    <circle cx="50" cy="98" r="1.3"/>
+    <circle cx="50" cy="110" r="1.3"/>
+    <circle cx="62" cy="62" r="1.3"/>
+    <circle cx="62" cy="74" r="1.3"/>
+    <circle cx="62" cy="86" r="1.3"/>
+    <circle cx="62" cy="98" r="1.3"/>
+    <circle cx="62" cy="110" r="1.3"/>
+    <circle cx="74" cy="62" r="1.3"/>
+    <circle cx="74" cy="74" r="1.3"/>
+    <circle cx="74" cy="86" r="1.3"/>
+    <circle cx="74" cy="98" r="1.3"/>
+    <circle cx="74" cy="110" r="1.3"/>
+  </g>
+  <path d="M24 88 C24 66 36 56 50 56 C64 56 76 66 76 88 C76 108 64 120 50 120 C36 120 24 108 24 88 Z" fill="none" stroke="#A8701A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Pineapple ring -->
+  <g transform="translate(100 98)">
+    <circle r="22" fill="#C99A2A" stroke="#8A6512" stroke-width="3"/>
+    <circle r="18.5" fill="#F9E07A"/>
+    <g stroke="#F2CC4A" stroke-width="1.4">
+      <line x1="6.00" y1="0.00" x2="18.00" y2="0.00"/>
+      <line x1="5.20" y1="3.00" x2="15.59" y2="9.00"/>
+      <line x1="3.00" y1="5.20" x2="9.00" y2="15.59"/>
+      <line x1="0.00" y1="6.00" x2="0.00" y2="18.00"/>
+      <line x1="-3.00" y1="5.20" x2="-9.00" y2="15.59"/>
+      <line x1="-5.20" y1="3.00" x2="-15.59" y2="9.00"/>
+      <line x1="-6.00" y1="0.00" x2="-18.00" y2="0.00"/>
+      <line x1="-5.20" y1="-3.00" x2="-15.59" y2="-9.00"/>
+      <line x1="-3.00" y1="-5.20" x2="-9.00" y2="-15.59"/>
+      <line x1="-0.00" y1="-6.00" x2="-0.00" y2="-18.00"/>
+      <line x1="3.00" y1="-5.20" x2="9.00" y2="-15.59"/>
+      <line x1="5.20" y1="-3.00" x2="15.59" y2="-9.00"/>
+    </g>
+    <circle r="5" fill="#F6EDB8" stroke="#E3C45A" stroke-width="1.5"/>
+  </g>
+</svg>

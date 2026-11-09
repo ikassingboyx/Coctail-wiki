@@ -1,1 +1,55 @@
-{}
+{
+  "Aged White Rum (Havana Club Profundo)": "White Rum",
+  "Amer Picon or Amaro": "Amer Picon",
+  "Applejack or Calvados": "Calvados",
+  "Aromatic Bitters": "Angostura Bitters",
+  "Blended Aged Rum": "Aged Rum",
+  "Bourbon or Rye Whiskey": "Bourbon",
+  "Brown Crème de Cacao": "Dark Crème de Cacao",
+  "Cinnamon Sticks": "Cinnamon Stick",
+  "Coconut Cream": "Cream of Coconut",
+  "Fresh Blackberries": "Blackberries",
+  "Fresh Cream": "Cream",
+  "Fresh Espresso": "Espresso",
+  "Fresh Ginger": "Ginger",
+  "Fresh Grapefruit Juice": "Grapefruit Juice",
+  "Fresh Lemon Juice": "Lemon Juice",
+  "Fresh Lime Juice": "Lime Juice",
+  "Fresh Mint": "Mint",
+  "Fresh Orange Juice": "Orange Juice",
+  "Fresh Orange Juice (fluffy)": "Orange Juice",
+  "Fresh Pineapple": "Pineapple",
+  "Fresh Pineapple Juice": "Pineapple Juice",
+  "Fresh Strawberries": "Strawberries",
+  "Gold Jamaican Rum": "Jamaican Rum",
+  "Honey or Sugar": "Honey",
+  "Hot Sauce": "Tabasco",
+  "Japanese or Scotch Whisky": "Scotch Whisky",
+  "Lemon Wheel": [
+    "Lemon"
+  ],
+  "Lemonade (British, sparkling)": "Sparkling Lemonade",
+  "Lemonade (sparkling)": "Sparkling Lemonade",
+  "London Dry Gin": "Gin",
+  "Martinique Rhum Agricole": "Rhum Agricole",
+  "Orange Peel": [
+    "Orange"
+  ],
+  "Orange Wheel": [
+    "Orange"
+  ],
+  "Orange, Lemon and Apple": [
+    "Orange",
+    "Lemon",
+    "Apple"
+  ],
+  "Reposado Tequila": "Tequila Reposado",
+  "Ripe Banana": "Banana",
+  "Sangrita or Tomato Juice": "Tomato Juice",
+  "Smoky Aged Rum (Havana Club Smoky)": "Aged Rum",
+  "Superfine Sugar": "Sugar",
+  "Tequila (100% agave)": "Tequila Blanco",
+  "Vodka or Gin": "Vodka",
+  "White Cane Sugar": "Sugar",
+  "White Cuban-style Rum": "White Rum"
+}

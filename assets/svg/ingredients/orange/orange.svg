@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Orange">
+  <title>Orange</title>
+  <!-- Whole orange -->
+  <circle cx="48" cy="54" r="34" fill="#F6A623" stroke="#C77B0A" stroke-width="3"/>
+  <ellipse cx="34" cy="38" rx="11" ry="5" transform="rotate(-35 34 38)" fill="#FFFFFF" opacity="0.5"/>
+  <g fill="#C77B0A" opacity="0.45"><circle cx="60" cy="60" r="1.4"/><circle cx="40" cy="70" r="1.4"/><circle cx="64" cy="42" r="1.4"/><circle cx="30" cy="56" r="1.4"/><circle cx="52" cy="78" r="1.4"/></g>
+  <path d="M50 21 C50 16 52 13 55 11" fill="none" stroke="#6B4423" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M53 16 C60 4 74 6 78 10 C70 20 60 21 53 16 Z" fill="#5FAD3A" stroke="#3E7F22" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Orange wheel -->
+  <g transform="translate(92 94)">
+    <circle r="27" fill="#F6A623" stroke="#C77B0A" stroke-width="3"/>
+    <circle r="22.5" fill="#FFF1D6"/>
+    <circle r="19" fill="#FDBA4D"/>
+    <g stroke="#FFF1D6" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="0" x2="0.000" y2="-19.000"/>
+      <line x1="0" y1="0" x2="13.435" y2="-13.435"/>
+      <line x1="0" y1="0" x2="19.000" y2="-0.000"/>
+      <line x1="0" y1="0" x2="13.435" y2="13.435"/>
+      <line x1="0" y1="0" x2="0.000" y2="19.000"/>
+      <line x1="0" y1="0" x2="-13.435" y2="13.435"/>
+      <line x1="0" y1="0" x2="-19.000" y2="0.000"/>
+      <line x1="0" y1="0" x2="-13.435" y2="-13.435"/>
+    </g>
+    <circle r="3" fill="#FFF1D6"/>
+  </g>
+</svg>

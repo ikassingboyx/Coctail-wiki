@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soda Water">
+  <title>Soda Water</title>
+  <defs>
+    <clipPath id="soda-water-clip">
+      <path d="M46 52 C46 48 50 46 54 46 H74 C78 46 82 48 82 52 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Soda siphon: glass cylinder with metal head, spout pointing left -->
+  <path d="M46 52 C46 48 50 46 54 46 H74 C78 46 82 48 82 52 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#soda-water-clip)">
+    <rect x="0" y="54" width="128" height="70" fill="#E6F2F7"/>
+    <rect x="0" y="54" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="52" cy="108" r="1.6" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="60" cy="98" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="74" cy="104" r="1.8" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="68" cy="88" r="1.3" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="56" cy="74" r="1.4" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="76" cy="70" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="62" cy="112" r="1.1" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="70" cy="62" r="1.5" fill="#FFFFFF" opacity="0.7"/>
+    <rect x="50" y="58" width="4" height="54" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M46 52 C46 48 50 46 54 46 H74 C78 46 82 48 82 52 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Siphon tube -->
+  <line x1="64" y1="48" x2="64" y2="116" stroke="#9AA5B1" stroke-width="1.5"/>
+  <!-- Metal siphon head, spout to the left, lever on top -->
+  <path d="M70 16 C80 10 90 12 92 16" fill="none" stroke="#8A99A8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M54 26 H38 C35.5 26 35 28.5 36.5 30 L38 32 H54 Z" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M54 40 V22 C54 14 74 14 74 22 V40 Z" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="50" y="38" width="28" height="10" rx="2" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="48" y="69.36" width="32" height="29.28" rx="3" fill="#FFFFFF" stroke="#6E98AE" stroke-width="1.5"/>
+  <text x="64" y="81.98" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.97" fill="#1F2933">Soda</text>
+  <text x="64" y="92.29" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.97" fill="#1F2933" textLength="26" lengthAdjust="spacingAndGlyphs">Water</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Suze">
+  <title>Suze</title>
+  <defs>
+    <clipPath id="suze-clip">
+      <path d="M59 6 H69 V32 C69 42 84 44 84 54 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V54 C44 44 59 42 59 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall slim Suze bottle with fluted lower body -->
+  <path d="M59 6 H69 V32 C69 42 84 44 84 54 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V54 C44 44 59 42 59 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#suze-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#F2D21B"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="56" width="4" height="30" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 6 H69 V32 C69 42 84 44 84 54 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V54 C44 44 59 42 59 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 92 V118 M58 92 V118 M64 92 V118 M70 92 V118 M76 92 V118" stroke="#FFFFFF" stroke-width="1.5" opacity="0.7"/>
+  <!-- Cap -->
+  <rect x="57" y="1" width="14" height="9" rx="2" fill="#1F2933" stroke="#12181F" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="66.00" width="36" height="20.00" rx="3" fill="#FFFFFF" stroke="#B39A16" stroke-width="1.5"/>
+  <text x="64" y="79.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Suze</text>
+</svg>

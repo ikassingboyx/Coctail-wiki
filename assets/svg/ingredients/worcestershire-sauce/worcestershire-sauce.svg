@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Worcestershire Sauce">
+  <title>Worcestershire Sauce</title>
+  <defs>
+    <clipPath id="worcestershire-sauce-clip">
+      <path d="M58 18 H70 V40 C70 48 86 48 86 58 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V58 C42 48 58 48 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Long-necked sauce bottle wrapped in paper, orange cap -->
+  <path d="M58 18 H70 V40 C70 48 86 48 86 58 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V58 C42 48 58 48 58 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#worcestershire-sauce-clip)">
+    <rect x="0" y="48" width="128" height="76" fill="#4A1E0E"/>
+    <rect x="0" y="48" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="0" y="62" width="128" height="62" fill="#E8D9B8"/>
+    <path d="M42 62 H86 M48 70 L52 118 M80 70 L76 118" stroke="#C9B48A" stroke-width="1.2"/>
+    <rect x="47" y="56" width="4" height="8" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 18 H70 V40 C70 48 86 48 86 58 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V58 C42 48 58 48 58 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="8" width="16" height="12" rx="2" fill="#E8731E" stroke="#A8510F" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="43" y="72.76" width="42" height="30.48" rx="3" fill="#FFFFFF" stroke="#A8510F" stroke-width="1.5"/>
+  <text x="64" y="83.03" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.21" fill="#1F2933">Worcester-</text>
+  <text x="64" y="90.17" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.21" fill="#1F2933">shire</text>
+  <text x="64" y="97.31" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.21" fill="#1F2933">Sauce</text>
+</svg>

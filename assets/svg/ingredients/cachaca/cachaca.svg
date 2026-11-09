@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cachaça">
+  <title>Cachaça</title>
+  <defs>
+    <clipPath id="cachaca-clip">
+      <path d="M58 10 H70 V38 C70 46 86 46 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 46 58 46 58 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall straight-sided cachaça bottle with long neck -->
+  <path d="M58 10 H70 V38 C70 46 86 46 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 46 58 46 58 38 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#cachaca-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#F1EBD3"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 10 H70 V38 C70 46 86 46 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 46 58 46 58 38 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="1" width="16" height="11" rx="2.5" fill="#2B2B2B" stroke="#1A1A1A" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="76.81" width="40" height="18.37" rx="3" fill="#FFFFFF" stroke="#5E8A2A" stroke-width="1.5"/>
+  <text x="64" y="88.93" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.37" fill="#1F2933">Cachaça</text>
+</svg>

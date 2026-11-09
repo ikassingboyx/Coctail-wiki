@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Orange Bitters">
+  <title>Orange Bitters</title>
+  <defs>
+    <clipPath id="orange-bitters-clip">
+      <path d="M57 40 H71 V48 C71 52 88 54 88 62 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V62 C40 54 57 52 57 48 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Wide Boston-round bitters bottle with orange cap and dasher -->
+  <path d="M57 40 H71 V48 C71 52 88 54 88 62 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V62 C40 54 57 52 57 48 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#orange-bitters-clip)">
+    <rect x="0" y="58" width="128" height="66" fill="#E07A1F"/>
+    <rect x="0" y="58" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="64" width="4.5" height="48" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M57 40 H71 V48 C71 52 88 54 88 62 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V62 C40 54 57 52 57 48 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Dasher top and orange screw cap -->
+  <rect x="60" y="23" width="8" height="8" rx="1.5" fill="#C9D3DC" stroke="#8A99A8" stroke-width="1.5"/>
+  <!-- Cap -->
+  <rect x="55" y="30" width="18" height="12" rx="2.5" fill="#E8731E" stroke="#A8510F" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="72.94" width="44" height="30.12" rx="3" fill="#F4ECD8" stroke="#A8510F" stroke-width="1.5"/>
+  <text x="64" y="85.89" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Orange</text>
+  <text x="64" y="96.66" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Bitters</text>
+</svg>

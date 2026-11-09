@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lillet Blanc">
+  <title>Lillet Blanc</title>
+  <defs>
+    <clipPath id="lillet-blanc-clip">
+      <path d="M58 16 H70 V34 C70 46 90 46 90 60 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V60 C38 46 58 46 58 34 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Squat wine-style aperitif bottle with wide rounded shoulders and gold foil -->
+  <path d="M58 16 H70 V34 C70 46 90 46 90 60 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V60 C38 46 58 46 58 34 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#lillet-blanc-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#F2DC8C"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="62" width="5" height="50" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 16 H70 V34 C70 46 90 46 90 60 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V60 C38 46 58 46 58 34 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Gold foil capsule -->
+  <rect x="57" y="14" width="14" height="20" rx="2" fill="#C9A44A" stroke="#8C6E20" stroke-width="2"/>
+  <rect x="56" y="10" width="16" height="6" rx="1.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.25" width="44" height="31.50" rx="3" fill="#FFFFFF" stroke="#B8962A" stroke-width="1.5"/>
+  <text x="64" y="83.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Lillet</text>
+  <text x="64" y="95.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Blanc</text>
+</svg>

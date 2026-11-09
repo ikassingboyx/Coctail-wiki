@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Dry White Wine">
+  <title>Dry White Wine</title>
+  <defs>
+    <clipPath id="dry-white-wine-clip">
+      <path d="M58 8 H70 V30 C70 50 88 52 88 68 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V68 C40 52 58 50 58 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Burgundy bottle in clear glass with tall screw cap -->
+  <path d="M58 8 H70 V30 C70 50 88 52 88 68 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V68 C40 52 58 50 58 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#dry-white-wine-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#EFE3A0"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="70" width="4.5" height="42" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 8 H70 V30 C70 50 88 52 88 68 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V68 C40 52 58 50 58 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="4" width="16" height="22" rx="2" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="79.17" width="44" height="25.65" rx="3" fill="#FFFFFF" stroke="#A89F7B" stroke-width="1.5"/>
+  <text x="64" y="90.36" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Dry White</text>
+  <text x="64" y="98.73" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Wine</text>
+</svg>

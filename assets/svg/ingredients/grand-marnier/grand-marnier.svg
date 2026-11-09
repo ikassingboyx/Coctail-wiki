@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Grand Marnier">
+  <title>Grand Marnier</title>
+  <defs>
+    <clipPath id="grand-marnier-clip">
+      <path d="M58 18 H70 L70 50 C70 58 94 60 94 86 C94 108 88 120 76 120 H52 C40 120 34 108 34 86 C34 60 58 58 58 50 L58 18 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M58 18 H70 L70 50 C70 58 94 60 94 86 C94 108 88 120 76 120 H52 C40 120 34 108 34 86 C34 60 58 58 58 50 L58 18 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#grand-marnier-clip)">
+    <rect x="20" y="66" width="88" height="58" fill="#D2741E"/>
+    <rect x="20" y="66" width="88" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <path d="M30 64 L100 98 L100 108 L30 74 Z" fill="#B22222"/>
+    <rect x="40" y="72" width="4.5" height="32" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 18 H70 L70 50 C70 58 94 60 94 86 C94 108 88 120 76 120 H52 C40 120 34 108 34 86 C34 60 58 58 58 50 L58 18 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56 6 H72 V24 C72 28 68 28 68 24 C66 24 66 30 63 30 C60 30 60 24 56 24 Z" fill="#B22222" stroke="#6A1414" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect id="label" x="42" y="75.74" width="44" height="30.53" rx="3" fill="#F4ECD8" stroke="#935115" stroke-width="1.5"/>
+  <text class="label-text" x="64" y="88.63" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Grand</text>
+  <text class="label-text" x="64" y="99.4" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Marnier</text>
+</svg>

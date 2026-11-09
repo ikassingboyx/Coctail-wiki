@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Aged Rum">
+  <title>Aged Rum</title>
+  <defs>
+    <clipPath id="aged-rum-clip">
+      <path d="M56 36 H72 V48 C72 54 94 54 94 64 V114 C94 118 92 120 88 120 H40 C36 120 34 118 34 114 V64 C34 54 56 54 56 48 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Squat premium-rum bottle with woven palm band at the base -->
+  <path d="M56 36 H72 V48 C72 54 94 54 94 64 V114 C94 118 92 120 88 120 H40 C36 120 34 118 34 114 V64 C34 54 56 54 56 48 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#aged-rum-clip)">
+    <rect x="0" y="58" width="128" height="66" fill="#B86B1F"/>
+    <rect x="0" y="58" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="0" y="100" width="128" height="24" fill="#C9A66B"/>
+    <path d="M34 100 L54 120 M44 100 L64 120 M54 100 L74 120 M64 100 L84 120 M74 100 L94 120 M84 100 L104 120 M34 110 L44 120 M24 100 L44 120 M54 100 L34 120 M64 100 L44 120 M74 100 L54 120 M84 100 L64 120 M94 100 L74 120 M104 100 L84 120" stroke="#8A6A34" stroke-width="1.5"/>
+    <rect x="40" y="66" width="5" height="30" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M56 36 H72 V48 C72 54 94 54 94 64 V114 C94 118 92 120 88 120 H40 C36 120 34 118 34 114 V64 C34 54 56 54 56 48 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="35" y1="100" x2="93" y2="100" stroke="#8A6A34" stroke-width="2"/>
+  <!-- Wide wooden stopper -->
+  <rect x="54" y="30" width="20" height="8" fill="#D9B27C"/>
+  <rect x="50" y="16" width="28" height="16" rx="4" fill="#8B5A2B" stroke="#533619" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="40" y="72.47" width="48" height="19.05" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="85.17" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.05" fill="#1F2933">Aged Rum</text>
+</svg>

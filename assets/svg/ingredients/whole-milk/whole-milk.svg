@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Whole Milk">
+  <title>Whole Milk</title>
+  <defs>
+    <clipPath id="whole-milk-clip">
+      <path d="M52 16 H76 V24 C76 34 92 40 92 56 V114 C92 118 88 120 84 120 H44 C40 120 36 118 36 114 V56 C36 40 52 34 52 24 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Classic glass milk bottle with foil cap -->
+  <path d="M52 16 H76 V24 C76 34 92 40 92 56 V114 C92 118 88 120 84 120 H44 C40 120 36 118 36 114 V56 C36 40 52 34 52 24 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#whole-milk-clip)">
+    <rect x="0" y="28" width="128" height="96" fill="#FBFAF4"/>
+    <rect x="0" y="28" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="50" width="5" height="60" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M52 16 H76 V24 C76 34 92 40 92 56 V114 C92 118 88 120 84 120 H44 C40 120 36 118 36 114 V56 C36 40 52 34 52 24 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Foil cap -->
+  <rect x="50" y="8" width="28" height="11" rx="2.5" fill="#4A8FD0" stroke="#2E6BA8" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="68.25" width="44" height="31.50" rx="3" fill="#FFFFFF" stroke="#2E6BA8" stroke-width="1.5"/>
+  <text x="64" y="81.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Whole</text>
+  <text x="64" y="93.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Milk</text>
+</svg>

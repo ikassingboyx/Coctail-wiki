@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Demerara Rum">
+  <title>Demerara Rum</title>
+  <defs>
+    <clipPath id="demerara-rum-clip">
+      <path d="M58 16 H70 V34 C70 42 86 42 86 52 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V52 C42 42 58 42 58 34 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall cylinder dipped in black wax -->
+  <path d="M58 16 H70 V34 C70 42 86 42 86 52 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V52 C42 42 58 42 58 34 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#demerara-rum-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#8A3D10"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 16 H70 V34 C70 42 86 42 86 52 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V52 C42 42 58 42 58 34 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Black wax dip with drips -->
+  <path d="M56 6 H72 V28 C72 31 70 32 69 29 V25 C68 28 66 34 64 31 V25 C63 27 60 28 59 25 V28 C58 31 56 30 56 28 Z" fill="#2A1A12" stroke="#120A06" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="73.12" width="40" height="25.75" rx="3" fill="#F4ECD8" stroke="#5A2508" stroke-width="1.5"/>
+  <text x="64" y="84.35" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Demerara</text>
+  <text x="64" y="92.78" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Rum</text>
+</svg>

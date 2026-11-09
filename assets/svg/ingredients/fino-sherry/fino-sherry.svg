@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Fino Sherry">
+  <title>Fino Sherry</title>
+  <defs>
+    <clipPath id="fino-sherry-clip">
+      <path d="M58 10 H70 V30 C70 38 86 40 86 50 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V50 C42 40 58 38 58 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Pale green-glass sherry bottle with high shoulders and red cap -->
+  <path d="M58 10 H70 V30 C70 38 86 40 86 50 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V50 C42 40 58 38 58 30 Z" fill="#E1EFDD"/>
+  <g clip-path="url(#fino-sherry-clip)">
+    <rect x="0" y="46" width="128" height="78" fill="#F2E6A6"/>
+    <rect x="0" y="46" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="54" width="4.5" height="58" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 10 H70 V30 C70 38 86 40 86 50 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V50 C42 40 58 38 58 30 Z" fill="none" stroke="#4F8A5B" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="2" width="16" height="12" rx="2" fill="#C62828" stroke="#8E1B1B" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="68.50" width="40" height="31.01" rx="3" fill="#FFFFFF" stroke="#4F8A5B" stroke-width="1.5"/>
+  <text x="64" y="81.80" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.77" fill="#1F2933">Fino</text>
+  <text x="64" y="93.04" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.77" fill="#1F2933">Sherry</text>
+</svg>

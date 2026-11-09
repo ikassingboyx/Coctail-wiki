@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Old Tom Gin">
+  <title>Old Tom Gin</title>
+  <defs>
+    <clipPath id="old-tom-gin-clip">
+      <path d="M58 22 H70 V32 C70 36 90 36 90 42 L84 116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 L38 42 C38 36 58 36 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Vintage case-gin bottle tapering from wide shoulders to the base -->
+  <path d="M58 22 H70 V32 C70 36 90 36 90 42 L84 116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 L38 42 C38 36 58 36 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#old-tom-gin-clip)">
+    <rect x="0" y="44" width="128" height="80" fill="#F3EFD8"/>
+    <rect x="0" y="44" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="52" width="4.5" height="56" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 22 H70 V32 C70 36 90 36 90 42 L84 116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 L38 42 C38 36 58 36 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cork stopper -->
+  <rect x="57" y="21" width="14" height="6" fill="#D9B27C"/>
+  <rect x="55" y="10" width="18" height="13" rx="3" fill="#8B5A2B" stroke="#533619" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="66.00" width="40" height="28.00" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="78.12" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.37" fill="#1F2933">Old Tom</text>
+  <text x="64" y="87.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.37" fill="#1F2933">Gin</text>
+</svg>

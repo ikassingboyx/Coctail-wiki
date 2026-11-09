@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Allspice Dram">
+  <title>Allspice Dram</title>
+  <defs>
+    <clipPath id="allspice-dram-clip">
+      <path d="M58 8 H70 V34 C70 42 84 44 84 54 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V54 C44 44 58 42 58 34 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall slender liqueur bottle with long neck -->
+  <path d="M58 8 H70 V34 C70 42 84 44 84 54 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V54 C44 44 58 42 58 34 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#allspice-dram-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#6B1E0E"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="58" width="4" height="54" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 8 H70 V34 C70 42 84 44 84 54 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V54 C44 44 58 42 58 34 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="2" width="16" height="10" rx="2.5" fill="#2B2B2B" stroke="#1A1A1A" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="72.05" width="36" height="23.90" rx="3" fill="#F4ECD8" stroke="#4A140A" stroke-width="1.5"/>
+  <text x="64" y="82.55" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Allspice</text>
+  <text x="64" y="89.98" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Dram</text>
+</svg>

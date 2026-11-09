@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lime">
+  <title>Lime</title>
+  <!-- Whole lime -->
+  <g transform="translate(50 54) rotate(-20)">
+    <path d="M36 -6 C42 -20 56 -24 62 -20 C58 -8 48 -4 36 -6 Z" fill="#3E9B2F" stroke="#24661A" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M38 -6 C46 -12 52 -16 60 -19" fill="none" stroke="#24661A" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M-40 0 C-40 -22 -22 -36 0 -36 C22 -36 38 -22 40 -4 C43 -3 44 3 40 4 C38 22 22 36 0 36 C-22 36 -40 22 -40 0 Z" fill="#7CC242" stroke="#4E8F23" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="-12" cy="-18" rx="13" ry="5" transform="rotate(-25 -12 -18)" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="12" cy="10" r="1.4" fill="#4E8F23" opacity="0.5"/>
+    <circle cx="-16" cy="14" r="1.4" fill="#4E8F23" opacity="0.5"/>
+    <circle cx="22" cy="-10" r="1.4" fill="#4E8F23" opacity="0.5"/>
+  </g>
+  <!-- Lime wheel -->
+  <g transform="translate(92 94)">
+    <circle r="27" fill="#7CC242" stroke="#4E8F23" stroke-width="3"/>
+    <circle r="22.5" fill="#EAF7CF"/>
+    <circle r="19" fill="#B5DE74"/>
+    <g stroke="#EAF7CF" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="0" x2="0" y2="-19"/>
+      <line x1="0" y1="0" x2="13.435" y2="-13.435"/>
+      <line x1="0" y1="0" x2="19" y2="0"/>
+      <line x1="0" y1="0" x2="13.435" y2="13.435"/>
+      <line x1="0" y1="0" x2="0" y2="19"/>
+      <line x1="0" y1="0" x2="-13.435" y2="13.435"/>
+      <line x1="0" y1="0" x2="-19" y2="0"/>
+      <line x1="0" y1="0" x2="-13.435" y2="-13.435"/>
+    </g>
+    <circle r="3" fill="#EAF7CF"/>
+  </g>
+</svg>

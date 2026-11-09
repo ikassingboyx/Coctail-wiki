@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Dark Rum">
+  <title>Dark Rum</title>
+  <defs>
+    <clipPath id="dark-rum-clip">
+      <path d="M58 26 H70 V40 C84 42 92 52 92 70 V112 C92 117 89 120 84 120 H44 C39 120 36 117 36 112 V70 C36 52 44 42 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Round rum flagon with loop handle -->
+  <path d="M58 26 H70 V40 C84 42 92 52 92 70 V112 C92 117 89 120 84 120 H44 C39 120 36 117 36 112 V70 C36 52 44 42 58 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#dark-rum-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#3E1A0B"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="64" width="5" height="44" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 26 H70 V40 C84 42 92 52 92 70 V112 C92 117 89 120 84 120 H44 C39 120 36 117 36 112 V70 C36 52 44 42 58 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Loop handle -->
+  <path d="M70 32 C82 30 86 38 83 48" fill="none" stroke="#6E98AE" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Cork stopper -->
+  <rect x="58" y="26" width="12" height="6" fill="#D9B27C"/>
+  <rect x="56" y="12" width="16" height="16" rx="3" fill="#D9B27C" stroke="#8B5A2B" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="40" y="80.47" width="48" height="19.05" rx="3" fill="#F4ECD8" stroke="#2A1206" stroke-width="1.5"/>
+  <text x="64" y="93.17" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.05" fill="#1F2933">Dark Rum</text>
+</svg>

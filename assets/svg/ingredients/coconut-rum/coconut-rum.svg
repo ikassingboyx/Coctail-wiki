@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Coconut Rum">
+  <title>Coconut Rum</title>
+  <defs>
+    <clipPath id="coconut-rum-clip">
+      <path d="M58 24 H70 V36 C84 38 90 50 90 66 V110 C90 116 86 120 78 120 H50 C42 120 38 116 38 110 V66 C38 50 44 38 58 36 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Opaque white rounded rum bottle -->
+  <path d="M58 24 H70 V36 C84 38 90 50 90 66 V110 C90 116 86 120 78 120 H50 C42 120 38 116 38 110 V66 C38 50 44 38 58 36 Z" fill="#FAF8F1"/>
+  <g clip-path="url(#coconut-rum-clip)">
+    <rect x="0" y="36" width="128" height="88" fill="#FAF8F1"/>
+    <rect x="0" y="36" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="60" width="5" height="46" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 24 H70 V36 C84 38 90 50 90 66 V110 C90 116 86 120 78 120 H50 C42 120 38 116 38 110 V66 C38 50 44 38 58 36 Z" fill="none" stroke="#9AA5B1" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="12" width="16" height="13" rx="3" fill="#F7F7F7" stroke="#9AA5B1" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.94" width="44" height="30.12" rx="3" fill="#FFFFFF" stroke="#6B4A2B" stroke-width="1.5"/>
+  <text x="64" y="83.89" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Coconut</text>
+  <text x="64" y="94.66" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Rum</text>
+</svg>

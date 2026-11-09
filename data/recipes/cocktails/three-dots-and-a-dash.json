@@ -8,11 +8,11 @@
   "garnish": "Three cherries and a pineapple spear",
   "ingredients": [
     {
-      "name": "Martinique Rhum Agricole",
+      "name": "Rhum Agricole",
       "amount": "45 ml"
     },
     {
-      "name": "Blended Aged Rum",
+      "name": "Aged Rum",
       "amount": "15 ml"
     },
     {
@@ -28,11 +28,11 @@
       "amount": "15 ml"
     },
     {
-      "name": "Fresh Lime Juice",
+      "name": "Lime Juice",
       "amount": "15 ml"
     },
     {
-      "name": "Fresh Orange Juice",
+      "name": "Orange Juice",
       "amount": "15 ml"
     },
     {

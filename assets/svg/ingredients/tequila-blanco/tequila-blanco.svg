@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Tequila Blanco">
+  <title>Tequila Blanco</title>
+  <defs>
+    <clipPath id="tequila-blanco-clip">
+      <path d="M56 40 H72 V48 C72 52 92 52 92 60 V114 C92 118 90 120 86 120 H42 C38 120 36 118 36 114 V60 C36 52 56 52 56 48 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Squat heavy tequila bottle with round ball cork -->
+  <path d="M56 40 H72 V48 C72 52 92 52 92 60 V114 C92 118 90 120 86 120 H42 C38 120 36 118 36 114 V60 C36 52 56 52 56 48 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#tequila-blanco-clip)">
+    <rect x="0" y="58" width="128" height="66" fill="#F2F4F0"/>
+    <rect x="0" y="58" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="64" width="5" height="44" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M56 40 H72 V48 C72 52 92 52 92 60 V114 C92 118 90 120 86 120 H42 C38 120 36 118 36 114 V60 C36 52 56 52 56 48 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Round ball cork -->
+  <rect x="58" y="36" width="12" height="7" fill="#D9B27C"/>
+  <circle cx="64" cy="26" r="12" fill="#D9B27C" stroke="#8B5A2B" stroke-width="2.5"/>
+  <path d="M58 20 C60 18 62 17 64 17" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="72.94" width="44" height="30.12" rx="3" fill="#FFFFFF" stroke="#5E8A2A" stroke-width="1.5"/>
+  <text x="64" y="85.89" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Tequila</text>
+  <text x="64" y="96.66" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Blanco</text>
+</svg>

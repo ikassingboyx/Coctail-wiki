@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Dry Red Wine">
+  <title>Dry Red Wine</title>
+  <defs>
+    <clipPath id="dry-red-wine-clip">
+      <path d="M58 8 H70 V40 C70 48 86 48 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 48 58 48 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Bordeaux bottle in dark-green glass with burgundy foil -->
+  <path d="M58 8 H70 V40 C70 48 86 48 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 48 58 48 58 40 Z" fill="#C8DCC8"/>
+  <g clip-path="url(#dry-red-wine-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#6E0F1A"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="60" width="4.5" height="52" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 8 H70 V40 C70 48 86 48 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 48 58 48 58 40 Z" fill="none" stroke="#2F5D3A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Foil capsule -->
+  <path d="M56 4 H72 V36 C72 40 56 40 56 36 Z" fill="#7A1424" stroke="#4A0A12" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M56 10 H72" stroke="#4A0A12" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="74.00" width="40" height="28.00" rx="3" fill="#F4ECD8" stroke="#4A0A12" stroke-width="1.5"/>
+  <text x="64" y="86.12" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.37" fill="#1F2933">Dry Red</text>
+  <text x="64" y="95.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.37" fill="#1F2933">Wine</text>
+</svg>

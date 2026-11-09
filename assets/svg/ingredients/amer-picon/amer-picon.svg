@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Amer Picon">
+  <title>Amer Picon</title>
+  <defs>
+    <clipPath id="amer-picon-clip">
+      <path d="M58 12 H70 V26 L86 58 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V58 L58 26 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall bottle with long conical shoulders -->
+  <path d="M58 12 H70 V26 L86 58 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V58 L58 26 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#amer-picon-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#8A3B12"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="60" width="4.5" height="52" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 12 H70 V26 L86 58 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V58 L58 26 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="2" width="16" height="12" rx="2.5" fill="#B3282D" stroke="#7A1418" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="72.25" width="40" height="31.50" rx="3" fill="#FFFFFF" stroke="#5A260B" stroke-width="1.5"/>
+  <text x="64" y="85.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Amer</text>
+  <text x="64" y="97.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Picon</text>
+</svg>

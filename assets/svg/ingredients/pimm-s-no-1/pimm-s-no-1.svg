@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pimm's No. 1">
+  <title>Pimm's No. 1</title>
+  <defs>
+    <clipPath id="pimm-s-no-1-clip">
+      <path d="M58 12 H70 V36 C70 44 88 44 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 44 58 44 58 36 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall Pimm's-style bottle with neck collar and gold cap -->
+  <path d="M58 12 H70 V36 C70 44 88 44 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 44 58 44 58 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#pimm-s-no-1-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#8A3A1A"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 12 H70 V36 C70 44 88 44 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 44 58 44 58 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Neck collar -->
+  <rect x="57" y="24" width="14" height="10" rx="1.5" fill="#F4ECD8" stroke="#1F3A6B" stroke-width="1.5"/>
+  <!-- Cap -->
+  <rect x="56" y="2" width="16" height="12" rx="2.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.25" width="44" height="31.50" rx="3" fill="#F4ECD8" stroke="#1F3A6B" stroke-width="1.5"/>
+  <text x="64" y="83.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Pimm's</text>
+  <text x="64" y="95.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">No. 1</text>
+</svg>

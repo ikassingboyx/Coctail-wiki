@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lemon">
+  <title>Lemon</title>
+  <!-- Whole lemon -->
+  <g transform="translate(52 56) rotate(-30)">
+    <path d="M38 -10 C44 -24 58 -28 64 -24 C60 -12 50 -8 38 -10 Z" fill="#5FAD3A" stroke="#3E7F22" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M40 -10 C48 -16 54 -20 62 -23" fill="none" stroke="#3E7F22" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M-46 0 C-46 -5 -42 -9 -37 -11 C-28 -31 28 -31 37 -11 C42 -9 46 -5 46 0 C46 5 42 9 37 11 C28 31 -28 31 -37 11 C-42 9 -46 5 -46 0 Z" fill="#FFD43B" stroke="#D99A00" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="-8" cy="-13" rx="16" ry="5" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="14" cy="6" r="1.4" fill="#D99A00" opacity="0.5"/>
+    <circle cx="-18" cy="10" r="1.4" fill="#D99A00" opacity="0.5"/>
+    <circle cx="26" cy="-6" r="1.4" fill="#D99A00" opacity="0.5"/>
+  </g>
+  <!-- Lemon wheel -->
+  <g transform="translate(92 94)">
+    <circle r="27" fill="#FFD43B" stroke="#D99A00" stroke-width="3"/>
+    <circle r="22.5" fill="#FFF6C8"/>
+    <circle r="19" fill="#FFE066"/>
+    <g stroke="#FFF6C8" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="0" x2="0" y2="-19"/>
+      <line x1="0" y1="0" x2="13.435" y2="-13.435"/>
+      <line x1="0" y1="0" x2="19" y2="0"/>
+      <line x1="0" y1="0" x2="13.435" y2="13.435"/>
+      <line x1="0" y1="0" x2="0" y2="19"/>
+      <line x1="0" y1="0" x2="-13.435" y2="13.435"/>
+      <line x1="0" y1="0" x2="-19" y2="0"/>
+      <line x1="0" y1="0" x2="-13.435" y2="-13.435"/>
+    </g>
+    <circle r="3" fill="#FFF6C8"/>
+  </g>
+</svg>

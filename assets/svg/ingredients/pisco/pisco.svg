@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pisco">
+  <title>Pisco</title>
+  <defs>
+    <clipPath id="pisco-clip">
+      <path d="M58 22 H70 V32 C70 38 92 44 92 66 C92 92 76 110 72 118 C71 119.5 70 120 68 120 H60 C58 120 57 119.5 56 118 C52 110 36 92 36 66 C36 44 58 38 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Botija amphora bottle: round belly tapering to a narrow base -->
+  <path d="M58 22 H70 V32 C70 38 92 44 92 66 C92 92 76 110 72 118 C71 119.5 70 120 68 120 H60 C58 120 57 119.5 56 118 C52 110 36 92 36 66 C36 44 58 38 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#pisco-clip)">
+    <rect x="0" y="46" width="128" height="78" fill="#F4F2EA"/>
+    <rect x="0" y="46" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="54" width="4.5" height="30" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 22 H70 V32 C70 38 92 44 92 66 C92 92 76 110 72 118 C71 119.5 70 120 68 120 H60 C58 120 57 119.5 56 118 C52 110 36 92 36 66 C36 44 58 38 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cork stopper -->
+  <rect x="57" y="21" width="14" height="6" fill="#D9B27C"/>
+  <rect x="55" y="10" width="18" height="13" rx="3" fill="#D9B27C" stroke="#8B5A2B" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="58.00" width="44" height="20.00" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="71.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Pisco</text>
+</svg>

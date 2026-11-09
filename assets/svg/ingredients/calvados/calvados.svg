@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Calvados">
+  <title>Calvados</title>
+  <defs>
+    <clipPath id="calvados-clip">
+      <path d="M58 28 H70 V42 C70 48 94 54 94 84 C94 104 88 120 76 120 H52 C40 120 34 104 34 84 C34 54 58 48 58 42 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Normandy pot-bellied flask, cork sealed with red wax -->
+  <path d="M58 28 H70 V42 C70 48 94 54 94 84 C94 104 88 120 76 120 H52 C40 120 34 104 34 84 C34 54 58 48 58 42 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#calvados-clip)">
+    <rect x="0" y="58" width="128" height="66" fill="#C8782A"/>
+    <rect x="0" y="58" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="41" y="68" width="5" height="38" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 28 H70 V42 C70 48 94 54 94 84 C94 104 88 120 76 120 H52 C40 120 34 104 34 84 C34 54 58 48 58 42 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cork sealed with red wax -->
+  <rect x="56" y="14" width="16" height="16" rx="2.5" fill="#9E1B1B" stroke="#6A1010" stroke-width="2.5"/>
+  <path d="M57 28 V34 C57 36 60 36 60 34 V29 M67 29 V36 C67 38 70 38 70 36 V28" fill="#9E1B1B" stroke="#6A1010" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="40" y="78.47" width="48" height="19.05" rx="3" fill="#F4ECD8" stroke="#8A5019" stroke-width="1.5"/>
+  <text x="64" y="91.17" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.05" fill="#1F2933">Calvados</text>
+</svg>

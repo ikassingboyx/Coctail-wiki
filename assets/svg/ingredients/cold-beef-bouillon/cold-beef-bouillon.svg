@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cold Beef Bouillon">
+  <title>Cold Beef Bouillon</title>
+  <defs>
+    <clipPath id="cold-beef-bouillon-clip">
+      <path d="M36 28 V114 C36 118 40 120 44 120 H84 C88 120 92 118 92 114 V28 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tin can body -->
+  <path d="M36 28 V114 C36 118 40 120 44 120 H84 C88 120 92 118 92 114 V28 Z" fill="#C9D3DC"/>
+  <g clip-path="url(#cold-beef-bouillon-clip)">
+    <rect x="36" y="50" width="56" height="58" fill="#B23A2A"/>
+    <path d="M36 34 H92 M36 38 H92 M36 116 H92" stroke="#8A99A8" stroke-width="1.2"/>
+    <rect x="41" y="32" width="4.5" height="84" rx="2.25" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M36 50 H92 M36 108 H92" stroke="#7A2418" stroke-width="1.5"/>
+  <path d="M36 28 V114 C36 118 40 120 44 120 H84 C88 120 92 118 92 114 V28 Z" fill="none" stroke="#8A99A8" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lid -->
+  <ellipse cx="64" cy="28" rx="28" ry="6" fill="#C9D3DC" stroke="#8A99A8" stroke-width="3"/>
+  <ellipse cx="64" cy="28" rx="23" ry="3.5" fill="none" stroke="#8A99A8" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="66.17" width="44" height="25.65" rx="3" fill="#F4ECD8" stroke="#7A2418" stroke-width="1.5"/>
+  <text x="64" y="77.36" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Cold Beef</text>
+  <text x="64" y="85.73" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Bouillon</text>
+</svg>

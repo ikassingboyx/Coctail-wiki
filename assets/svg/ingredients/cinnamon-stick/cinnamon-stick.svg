@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cinnamon Stick">
+  <title>Cinnamon Stick</title>
+  <!-- Bundle of cinnamon quills -->
+  <g transform="translate(66 74) rotate(-24)">
+    <rect x="-46" y="-21" width="92" height="14" rx="3" fill="#B5652B" stroke="#7A3E14" stroke-width="2.5"/>
+    <path d="M-40 -17 H40 M-40 -11 H36" stroke="#8E4A1C" stroke-width="1.2" stroke-linecap="round"/>
+    <ellipse cx="-46" cy="-14" rx="4" ry="7" fill="#D08A4E" stroke="#7A3E14" stroke-width="2.5"/>
+    <path d="M-46 -17 C-49 -16 -49 -11 -46 -11 C-44 -11 -44 -14 -46 -14" fill="none" stroke="#7A3E14" stroke-width="1.4"/>
+    <rect x="-46" y="7" width="92" height="14" rx="3" fill="#B5652B" stroke="#7A3E14" stroke-width="2.5"/>
+    <path d="M-40 11 H40 M-40 17 H36" stroke="#8E4A1C" stroke-width="1.2" stroke-linecap="round"/>
+    <ellipse cx="-46" cy="14" rx="4" ry="7" fill="#D08A4E" stroke="#7A3E14" stroke-width="2.5"/>
+    <path d="M-46 11 C-49 12 -49 17 -46 17 C-44 17 -44 14 -46 14" fill="none" stroke="#7A3E14" stroke-width="1.4"/>
+    <rect x="-46" y="-7" width="92" height="14" rx="3" fill="#B5652B" stroke="#7A3E14" stroke-width="2.5"/>
+    <path d="M-40 -3 H40 M-40 3 H36" stroke="#8E4A1C" stroke-width="1.2" stroke-linecap="round"/>
+    <ellipse cx="-46" cy="0" rx="4" ry="7" fill="#D08A4E" stroke="#7A3E14" stroke-width="2.5"/>
+    <path d="M-46 -3 C-49 -2 -49 3 -46 3 C-44 3 -44 0 -46 0" fill="none" stroke="#7A3E14" stroke-width="1.4"/>
+    <rect x="-6" y="-24" width="12" height="48" rx="2" fill="#C9A66B" stroke="#8A6A34" stroke-width="2"/>
+    <path d="M-6 -12 H6 M-6 0 H6 M-6 12 H6" stroke="#8A6A34" stroke-width="1.2"/>
+  </g>
+</svg>

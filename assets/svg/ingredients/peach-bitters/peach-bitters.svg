@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Peach Bitters">
+  <title>Peach Bitters</title>
+  <defs>
+    <clipPath id="peach-bitters-clip">
+      <path d="M59 22 H69 V50 C69 56 82 56 82 64 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V64 C46 56 59 56 59 50 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Slim long-necked bitters bottle with white dasher cap -->
+  <path d="M59 22 H69 V50 C69 56 82 56 82 64 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V64 C46 56 59 56 59 50 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#peach-bitters-clip)">
+    <rect x="0" y="58" width="128" height="66" fill="#F2A86A"/>
+    <rect x="0" y="58" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="50" y="66" width="4" height="46" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 22 H69 V50 C69 56 82 56 82 64 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V64 C46 56 59 56 59 50 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- White dasher cap -->
+  <rect x="61" y="5" width="6" height="6" rx="1" fill="#F7F7F7" stroke="#9AA5B1" stroke-width="1.5"/>
+  <!-- Cap -->
+  <rect x="57" y="10" width="14" height="14" rx="2" fill="#F7F7F7" stroke="#9AA5B1" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="48" y="78.12" width="32" height="23.77" rx="3" fill="#FFFFFF" stroke="#C06A3A" stroke-width="1.5"/>
+  <text x="64" y="88.56" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.40" fill="#1F2933">Peach</text>
+  <text x="64" y="95.92" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.40" fill="#1F2933">Bitters</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cynar">
+  <title>Cynar</title>
+  <defs>
+    <clipPath id="cynar-clip">
+      <path d="M58 24 H70 V36 L92 46 V114 C92 118 90 120 86 120 H42 C38 120 36 118 36 114 V46 L58 36 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Wide bottle with flat angled shoulders -->
+  <path d="M58 24 H70 V36 L92 46 V114 C92 118 90 120 86 120 H42 C38 120 36 118 36 114 V46 L58 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#cynar-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#3A2416"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="42" y="58" width="5" height="52" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 24 H70 V36 L92 46 V114 C92 118 90 120 86 120 H42 C38 120 36 118 36 114 V46 L58 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="12" width="16" height="13" rx="2.5" fill="#B3282D" stroke="#7A1418" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="74.00" width="44" height="20.00" rx="3" fill="#FFFFFF" stroke="#2A1A10" stroke-width="1.5"/>
+  <text x="64" y="87.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Cynar</text>
+</svg>

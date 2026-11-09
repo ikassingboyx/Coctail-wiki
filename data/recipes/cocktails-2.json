@@ -88,7 +88,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Orange Juice (fluffy)",
+        "name": "Orange Juice",
         "amount": "120 ml"
       }
     ],
@@ -158,11 +158,11 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "22.5 ml"
       },
       {
@@ -194,11 +194,11 @@
     "garnish": "Lime wheel",
     "ingredients": [
       {
-        "name": "Gold Jamaican Rum",
+        "name": "Jamaican Rum",
         "amount": "30 ml"
       },
       {
-        "name": "White Cuban-style Rum",
+        "name": "White Rum",
         "amount": "30 ml"
       },
       {
@@ -210,7 +210,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       }
     ],
@@ -237,7 +237,7 @@
     "garnish": "Salt rim and lime wheel",
     "ingredients": [
       {
-        "name": "Tequila (100% agave)",
+        "name": "Tequila Blanco",
         "amount": "45 ml"
       },
       {
@@ -245,7 +245,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       }
     ],
@@ -273,11 +273,11 @@
     "garnish": "Citrus slice and dehydrated pineapple",
     "ingredients": [
       {
-        "name": "Aged White Rum (Havana Club Profundo)",
+        "name": "White Rum",
         "amount": "30 ml"
       },
       {
-        "name": "Smoky Aged Rum (Havana Club Smoky)",
+        "name": "Aged Rum",
         "amount": "30 ml"
       },
       {
@@ -297,15 +297,15 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "90 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Ginger",
+        "name": "Ginger",
         "amount": "1 slice"
       }
     ],
@@ -341,7 +341,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -349,11 +349,11 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "10 leaves"
       },
       {
-        "name": "Fresh Pineapple",
+        "name": "Pineapple",
         "amount": "4 chunks"
       }
     ],
@@ -385,7 +385,7 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "20 ml"
       },
       {
@@ -393,7 +393,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -440,12 +440,12 @@
         "amount": "15 ml"
       },
       {
-        "name": "Orange Wheel",
-        "amount": "1"
+        "name": "Orange",
+        "amount": "1 wheel"
       },
       {
-        "name": "Lemon Wheel",
-        "amount": "1"
+        "name": "Lemon",
+        "amount": "1 wheel"
       }
     ],
     "steps": [
@@ -471,11 +471,11 @@
     "garnish": "Three cherries and a pineapple spear",
     "ingredients": [
       {
-        "name": "Martinique Rhum Agricole",
+        "name": "Rhum Agricole",
         "amount": "45 ml"
       },
       {
-        "name": "Blended Aged Rum",
+        "name": "Aged Rum",
         "amount": "15 ml"
       },
       {
@@ -491,11 +491,11 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "15 ml"
       },
       {
@@ -529,7 +529,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
@@ -566,7 +566,7 @@
         "amount": "2 dashes"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "2 leaves"
       }
     ],
@@ -592,7 +592,7 @@
     "garnish": "Green olives",
     "ingredients": [
       {
-        "name": "Vodka or Gin",
+        "name": "Vodka",
         "amount": "60 ml"
       },
       {
@@ -754,7 +754,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "90 ml"
       },
       {
@@ -795,7 +795,7 @@
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Cream",
+        "name": "Cream",
         "amount": "20 ml"
       }
     ],
@@ -823,15 +823,15 @@
         "amount": "50 ml"
       },
       {
-        "name": "Sangrita or Tomato Juice",
+        "name": "Tomato Juice",
         "amount": "70 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "10 ml"
       },
       {
@@ -839,7 +839,7 @@
         "amount": "1 tsp"
       },
       {
-        "name": "Hot Sauce",
+        "name": "Tabasco",
         "amount": "Few drops"
       },
       {
@@ -1096,7 +1096,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "15 ml"
       }
     ],
@@ -1134,7 +1134,7 @@
         "amount": "7.5 ml"
       },
       {
-        "name": "Amer Picon or Amaro",
+        "name": "Amer Picon",
         "amount": "7.5 ml"
       }
     ],
@@ -1199,7 +1199,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "30 ml"
       },
       {
@@ -1266,7 +1266,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Cream",
+        "name": "Cream",
         "amount": "30 ml"
       }
     ],
@@ -1300,7 +1300,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Cream",
+        "name": "Cream",
         "amount": "30 ml"
       }
     ],
@@ -1333,7 +1333,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       }
     ],
@@ -1367,7 +1367,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "10 ml"
       }
     ],
@@ -1446,7 +1446,7 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Cream",
+        "name": "Cream",
         "amount": "20 ml"
       },
       {
@@ -1542,7 +1542,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Lemonade (British, sparkling)",
+        "name": "Sparkling Lemonade",
         "amount": "120 ml"
       }
     ],
@@ -1571,11 +1571,11 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "5 ml"
       },
       {
-        "name": "Lemonade (sparkling)",
+        "name": "Sparkling Lemonade",
         "amount": "Top up"
       }
     ],
@@ -1608,7 +1608,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
@@ -1616,7 +1616,7 @@
         "amount": "10 ml"
       },
       {
-        "name": "Ripe Banana",
+        "name": "Banana",
         "amount": "1/2"
       }
     ],
@@ -1749,7 +1749,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "20 ml"
       },
       {
@@ -1795,7 +1795,7 @@
         "amount": "7.5 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -1825,7 +1825,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "22.5 ml"
       },
       {
@@ -1833,7 +1833,7 @@
         "amount": "22.5 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "6 leaves"
       },
       {
@@ -1911,7 +1911,7 @@
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -1949,7 +1949,7 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       },
       {
@@ -1991,7 +1991,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -2096,7 +2096,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       },
       {
@@ -2134,7 +2134,7 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
@@ -2176,7 +2176,7 @@
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "6 leaves"
       }
     ],
@@ -2240,11 +2240,11 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "15 ml"
       },
       {
@@ -2286,7 +2286,7 @@
         "amount": "22.5 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -2399,7 +2399,7 @@
         "amount": "22.5 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -2436,7 +2436,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -2462,7 +2462,7 @@
     "garnish": "Flamed orange zest",
     "ingredients": [
       {
-        "name": "Reposado Tequila",
+        "name": "Tequila Reposado",
         "amount": "45 ml"
       },
       {
@@ -2508,7 +2508,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -2550,7 +2550,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -2587,7 +2587,7 @@
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "25 ml"
       },
       {
@@ -2626,7 +2626,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "25 ml"
       },
       {
@@ -2668,7 +2668,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "25 ml"
       },
       {
@@ -2702,15 +2702,15 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Grapefruit Juice",
+        "name": "Grapefruit Juice",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -2749,7 +2749,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "10 ml"
       },
       {
@@ -2782,7 +2782,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "30 ml"
       },
       {
@@ -2790,7 +2790,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -2906,7 +2906,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "22.5 ml"
       },
       {
@@ -2951,11 +2951,11 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -2996,11 +2996,11 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -3038,7 +3038,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -3091,11 +3091,11 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "30 ml"
       },
       {
@@ -3137,11 +3137,11 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "30 ml"
       },
       {
@@ -3179,7 +3179,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "60 ml"
       },
       {
@@ -3340,7 +3340,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Cream",
+        "name": "Cream",
         "amount": "30 ml"
       }
     ],
@@ -3366,11 +3366,11 @@
     "garnish": "Apple slice",
     "ingredients": [
       {
-        "name": "Applejack or Calvados",
+        "name": "Calvados",
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       },
       {
@@ -3408,7 +3408,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "22.5 ml"
       },
       {
@@ -3479,7 +3479,7 @@
         "amount": "1 tbsp"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -3522,11 +3522,11 @@
         "amount": "1 (sliced)"
       },
       {
-        "name": "Honey or Sugar",
+        "name": "Honey",
         "amount": "60 g"
       },
       {
-        "name": "Cinnamon Sticks",
+        "name": "Cinnamon Stick",
         "amount": "2"
       },
       {
@@ -3573,7 +3573,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "120 ml"
       },
       {
@@ -3581,8 +3581,16 @@
         "amount": "30 ml"
       },
       {
-        "name": "Orange, Lemon and Apple",
-        "amount": "1 each (chopped)"
+        "name": "Orange",
+        "amount": "1 (chopped)"
+      },
+      {
+        "name": "Lemon",
+        "amount": "1 (chopped)"
+      },
+      {
+        "name": "Apple",
+        "amount": "1 (chopped)"
       },
       {
         "name": "Soda Water",
@@ -3774,7 +3782,7 @@
         "amount": "250 ml"
       },
       {
-        "name": "Lemonade (sparkling)",
+        "name": "Sparkling Lemonade",
         "amount": "250 ml"
       }
     ],
@@ -3803,11 +3811,11 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "10 ml"
       },
       {
@@ -3844,7 +3852,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "120 ml"
       }
     ],
@@ -3877,7 +3885,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "90 ml"
       }
     ],
@@ -3973,7 +3981,7 @@
         "amount": "90 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "30 ml"
       }
     ],
@@ -4002,7 +4010,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "25 ml"
       },
       {
@@ -4040,7 +4048,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "25 ml"
       },
       {
@@ -4078,7 +4086,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "25 ml"
       },
       {
@@ -4116,7 +4124,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "20 ml"
       },
       {
@@ -4124,11 +4132,11 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Blackberries",
+        "name": "Blackberries",
         "amount": "4"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "5 leaves"
       }
     ],
@@ -4162,7 +4170,7 @@
         "amount": "100 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "100 ml"
       },
       {
@@ -4195,7 +4203,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -4229,7 +4237,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -4263,7 +4271,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       },
       {
@@ -4293,7 +4301,7 @@
     "garnish": "Lemon zest",
     "ingredients": [
       {
-        "name": "Japanese or Scotch Whisky",
+        "name": "Scotch Whisky",
         "amount": "45 ml"
       },
       {
@@ -4332,7 +4340,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
@@ -4374,7 +4382,7 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "22.5 ml"
       },
       {
@@ -4382,7 +4390,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "8 leaves"
       },
       {
@@ -4420,7 +4428,7 @@
         "amount": "120 ml"
       },
       {
-        "name": "Fresh Espresso",
+        "name": "Espresso",
         "amount": "1 shot"
       }
     ],
@@ -4449,7 +4457,7 @@
         "amount": "50 ml"
       },
       {
-        "name": "Fresh Espresso",
+        "name": "Espresso",
         "amount": "1 shot"
       }
     ],
@@ -4544,7 +4552,7 @@
         "amount": "10 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "10 ml"
       }
     ],
@@ -4685,11 +4693,11 @@
         "amount": "1"
       },
       {
-        "name": "Orange Peel",
-        "amount": "1 strip"
+        "name": "Orange",
+        "amount": "1 strip of peel"
       },
       {
-        "name": "Fresh Ginger",
+        "name": "Ginger",
         "amount": "2 slices"
       }
     ],
@@ -4720,7 +4728,7 @@
         "amount": "120 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -4761,15 +4769,15 @@
     "garnish": "Pineapple wedge",
     "ingredients": [
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "90 ml"
       },
       {
-        "name": "Coconut Cream",
+        "name": "Cream of Coconut",
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "5 ml"
       }
     ],
@@ -4796,11 +4804,11 @@
     "garnish": "Orange slice",
     "ingredients": [
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -4834,7 +4842,7 @@
     "garnish": "Orange slice",
     "ingredients": [
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "60 ml"
       },
       {
@@ -4842,7 +4850,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -4875,15 +4883,15 @@
     "garnish": "Pineapple wedge",
     "ingredients": [
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -4973,11 +4981,11 @@
     "garnish": "Strawberry and mint",
     "ingredients": [
       {
-        "name": "Fresh Strawberries",
+        "name": "Strawberries",
         "amount": "3"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "25 ml"
       },
       {
@@ -4985,7 +4993,7 @@
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "8 leaves"
       },
       {
@@ -5020,7 +5028,7 @@
         "amount": "4 slices"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
@@ -5028,7 +5036,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "5 leaves"
       },
       {
@@ -5058,7 +5066,7 @@
     "garnish": "Lemon wheel",
     "ingredients": [
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -5096,7 +5104,7 @@
         "amount": "40 ml"
       },
       {
-        "name": "Fresh Orange Juice",
+        "name": "Orange Juice",
         "amount": "60 ml"
       },
       {
@@ -5129,7 +5137,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "10 ml"
       },
       {

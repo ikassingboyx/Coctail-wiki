@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Sour Apple Liqueur">
+  <title>Sour Apple Liqueur</title>
+  <defs>
+    <clipPath id="sour-apple-liqueur-clip">
+      <path d="M58 20 H70 V36 C70 44 88 46 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 46 58 44 58 36 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall liqueur bottle with neon-green liqueur and big green cap -->
+  <path d="M58 20 H70 V36 C70 44 88 46 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 46 58 44 58 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#sour-apple-liqueur-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#9BE33A"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 20 H70 V36 C70 44 88 46 88 56 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V56 C40 46 58 44 58 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="54" y="4" width="20" height="18" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="73.96" width="44" height="24.09" rx="3" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="64" y="84.53" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#1F2933">Sour Apple</text>
+  <text x="64" y="92.06" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.55" fill="#1F2933">Liqueur</text>
+</svg>

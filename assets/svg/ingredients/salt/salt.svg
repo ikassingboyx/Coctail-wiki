@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Salt">
+  <title>Salt</title>
+  <defs>
+    <clipPath id="salt-clip">
+      <path d="M44 44 H84 L88 116 C88 118 86 120 84 120 H44 C42 120 40 118 40 116 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Glass salt shaker -->
+  <path d="M44 44 H84 L88 116 C88 118 86 120 84 120 H44 C42 120 40 118 40 116 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#salt-clip)">
+    <rect x="36" y="54" width="56" height="70" fill="#FBFBF8"/>
+    <g fill="#C9D3DC"><circle cx="52" cy="62" r="1"/><circle cx="70" cy="70" r="1"/><circle cx="60" cy="104" r="1"/><circle cx="76" cy="110" r="1"/><circle cx="50" cy="112" r="1"/></g>
+    <rect x="46" y="52" width="4.5" height="60" rx="2.25" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  <path d="M44 44 H84 L88 116 C88 118 86 120 84 120 H44 C42 120 40 118 40 116 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Domed metal top with holes -->
+  <path d="M42 46 V36 C42 22 86 22 86 36 V46 Z" fill="#C9D3DC" stroke="#8A99A8" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#6B7785"><circle cx="56" cy="30" r="1.4"/><circle cx="64" cy="28" r="1.4"/><circle cx="72" cy="30" r="1.4"/><circle cx="60" cy="34" r="1.4"/><circle cx="68" cy="34" r="1.4"/></g>
+  <path d="M42 40 H86" stroke="#8A99A8" stroke-width="1.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="76.00" width="36" height="20.00" rx="3" fill="#FFFFFF" stroke="#6E98AE" stroke-width="1.5"/>
+  <text x="64" y="89.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Salt</text>
+</svg>

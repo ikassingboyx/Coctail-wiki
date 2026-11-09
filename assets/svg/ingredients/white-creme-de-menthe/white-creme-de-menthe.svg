@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="White Crème de Menthe">
+  <title>White Crème de Menthe</title>
+  <defs>
+    <clipPath id="white-creme-de-menthe-clip">
+      <path d="M59 10 H69 V30 C69 50 84 50 84 64 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V64 C44 50 59 50 59 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Slim Burgundy-shouldered bottle with mint cap -->
+  <path d="M59 10 H69 V30 C69 50 84 50 84 64 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V64 C44 50 59 50 59 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#white-creme-de-menthe-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#F4F8F4"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="66" width="4" height="46" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 10 H69 V30 C69 50 84 50 84 64 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V64 C44 50 59 50 59 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="57" y="1" width="14" height="11" rx="2" fill="#7FD1AE" stroke="#3E9A74" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="74.33" width="36" height="31.34" rx="3" fill="#FFFFFF" stroke="#3E9A74" stroke-width="1.5"/>
+  <text x="64" y="84.83" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">White</text>
+  <text x="64" y="92.26" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Crème de</text>
+  <text x="64" y="99.70" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Menthe</text>
+</svg>

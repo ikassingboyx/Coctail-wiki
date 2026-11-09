@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Absinthe">
+  <title>Absinthe</title>
+  <defs>
+    <clipPath id="absinthe-clip">
+      <path d="M59 14 H69 V40 C69 48 86 50 86 60 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V60 C42 50 59 48 59 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Classic absinthe bottle: broad shoulders, long neck, embossed shoulder band -->
+  <path d="M59 14 H69 V40 C69 48 86 50 86 60 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V60 C42 50 59 48 59 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#absinthe-clip)">
+    <rect x="0" y="54" width="128" height="70" fill="#6CBF3A"/>
+    <rect x="0" y="54" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="62" width="4.5" height="50" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 14 H69 V40 C69 48 86 50 86 60 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V60 C42 50 59 48 59 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44 64 H84" stroke="#6E98AE" stroke-width="1.5"/>
+  <!-- Cork stopper -->
+  <rect x="58" y="14" width="12" height="6" fill="#D9B27C"/>
+  <rect x="56" y="4" width="16" height="12" rx="3" fill="#2B2B2B" stroke="#1A1A1A" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="79.34" width="40" height="17.33" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="90.56" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Absinthe</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Earl Grey–infused Gin">
+  <title>Earl Grey–infused Gin</title>
+  <defs>
+    <clipPath id="earl-grey-infused-gin-clip">
+      <path d="M60 32 H68 V42 C68 46 90 46 90 52 V114 C90 118 88 120 84 120 H44 C40 120 38 118 38 114 V52 C38 46 60 46 60 42 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Broad flat craft-gin bottle with domed wooden stopper -->
+  <path d="M60 32 H68 V42 C68 46 90 46 90 52 V114 C90 118 88 120 84 120 H44 C40 120 38 118 38 114 V52 C38 46 60 46 60 42 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#earl-grey-infused-gin-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#D9A35A"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="43" y="58" width="5" height="54" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M60 32 H68 V42 C68 46 90 46 90 52 V114 C90 118 88 120 84 120 H44 C40 120 38 118 38 114 V52 C38 46 60 46 60 42 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Domed wooden stopper -->
+  <rect x="59" y="28" width="10" height="6" fill="#D9B27C"/>
+  <path d="M52 30 V24 C52 12 76 12 76 24 V30 Z" fill="#A0703C" stroke="#6B4423" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="40" y="69.05" width="48" height="33.90" rx="3" fill="#FFFFFF" stroke="#6B4A2B" stroke-width="1.5"/>
+  <text x="64" y="80.21" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.24" fill="#1F2933">Earl Grey–</text>
+  <text x="64" y="88.53" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.24" fill="#1F2933">infused</text>
+  <text x="64" y="96.86" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.24" fill="#1F2933">Gin</text>
+</svg>

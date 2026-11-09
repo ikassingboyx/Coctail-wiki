@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Ginger Beer">
+  <title>Ginger Beer</title>
+  <defs>
+    <clipPath id="ginger-beer-clip">
+      <path d="M54 30 H74 V38 C74 44 88 44 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 44 54 44 54 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Two-tone stoneware ginger-beer bottle with swing-top stopper -->
+  <path d="M54 30 H74 V38 C74 44 88 44 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 44 54 44 54 38 Z" fill="#EFE3C8"/>
+  <g clip-path="url(#ginger-beer-clip)">
+    <rect x="0" y="124" width="128" height="0" fill="#EFE3C8"/>
+    <rect x="0" y="124" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="0" y="0" width="128" height="62" fill="#9A6A3A"/>
+    <rect x="45" y="66" width="4.5" height="46" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M54 30 H74 V38 C74 44 88 44 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 44 54 44 54 38 Z" fill="none" stroke="#8A6A34" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Porcelain swing-top with wire -->
+  <path d="M55 22 L50 36 L56 40 M73 22 L78 36 L72 40" fill="none" stroke="#8A99A8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="55" y="16" width="18" height="12" rx="4" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="72.25" width="44" height="31.50" rx="3" fill="#F4ECD8" stroke="#8A5A2B" stroke-width="1.5"/>
+  <text x="64" y="85.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Ginger</text>
+  <text x="64" y="97.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Beer</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Sweetened Condensed Milk">
+  <title>Sweetened Condensed Milk</title>
+  <defs>
+    <clipPath id="sweetened-condensed-milk-clip">
+      <path d="M34 50 V114 C34 118 38 120 42 120 H86 C90 120 94 118 94 114 V50 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tin can body -->
+  <path d="M34 50 V114 C34 118 38 120 42 120 H86 C90 120 94 118 94 114 V50 Z" fill="#C9D3DC"/>
+  <g clip-path="url(#sweetened-condensed-milk-clip)">
+    <rect x="34" y="58" width="60" height="54" fill="#F4ECD8"/>
+    <path d="M34 56 H94 M34 60 H94 M34 116 H94" stroke="#8A99A8" stroke-width="1.2"/>
+    <rect x="39" y="54" width="4.5" height="62" rx="2.25" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M34 58 H94 M34 112 H94" stroke="#1F3A6B" stroke-width="1.5"/>
+  <path d="M34 50 V114 C34 118 38 120 42 120 H86 C90 120 94 118 94 114 V50 Z" fill="none" stroke="#8A99A8" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lid -->
+  <ellipse cx="64" cy="50" rx="30" ry="6" fill="#C9D3DC" stroke="#8A99A8" stroke-width="3"/>
+  <ellipse cx="64" cy="50" rx="25" ry="3.5" fill="none" stroke="#8A99A8" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="38" y="65.46" width="52" height="39.08" rx="3" fill="#1F3A6B" stroke="#12234A" stroke-width="1.5"/>
+  <text x="64" y="77.95" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.81" fill="#FFFFFF">Sweetened</text>
+  <text x="64" y="88.08" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.81" fill="#FFFFFF">Condensed</text>
+  <text x="64" y="98.22" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.81" fill="#FFFFFF">Milk</text>
+</svg>

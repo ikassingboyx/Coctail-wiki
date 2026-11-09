@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Campari">
+  <title>Campari</title>
+  <defs>
+    <clipPath id="campari-clip">
+      <path d="M58 14 H70 V30 L86 44 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V44 L58 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall cylinder with fluted conical shoulders -->
+  <path d="M58 14 H70 V30 L86 44 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V44 L58 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#campari-clip)">
+    <rect x="0" y="40" width="128" height="84" fill="#C8102E"/>
+    <rect x="0" y="40" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="48" width="4.5" height="64" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 14 H70 V30 L86 44 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V44 L58 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M61 32 L50 42 M64 32 V42 M67 32 L78 42" stroke="#FFFFFF" stroke-width="1.4" opacity="0.6"/>
+  <!-- Cap -->
+  <rect x="56" y="3" width="16" height="12" rx="2" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5"/>
+  <path d="M60 6 V13 M64 6 V13 M68 6 V13" stroke="#8A99A8" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="74.81" width="40" height="18.37" rx="3" fill="#FFFFFF" stroke="#8C0B20" stroke-width="1.5"/>
+  <text x="64" y="86.93" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.37" fill="#1F2933">Campari</text>
+</svg>

@@ -13,11 +13,11 @@
         "amount": "30 ml"
       },
       {
-        "name": "Brown Crème de Cacao",
+        "name": "Dark Crème de Cacao",
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Cream",
+        "name": "Cream",
         "amount": "30 ml"
       }
     ],
@@ -124,7 +124,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -168,7 +168,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "20 ml"
       }
     ],
@@ -196,7 +196,7 @@
     "garnish": "Orange zest",
     "ingredients": [
       {
-        "name": "Bourbon or Rye Whiskey",
+        "name": "Bourbon",
         "amount": "45 ml"
       },
       {
@@ -244,7 +244,7 @@
         "amount": "1 bar spoon"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -252,7 +252,7 @@
         "amount": "1 bar spoon"
       },
       {
-        "name": "Aromatic Bitters",
+        "name": "Angostura Bitters",
         "amount": "2 dashes"
       }
     ],
@@ -287,7 +287,7 @@
         "amount": "10 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "10 ml"
       },
       {
@@ -326,7 +326,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -362,11 +362,11 @@
         "amount": "60 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
-        "name": "Superfine Sugar",
+        "name": "Sugar",
         "amount": "2 bar spoons"
       }
     ],
@@ -431,7 +431,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -467,7 +467,7 @@
     "garnish": "Orange zest",
     "ingredients": [
       {
-        "name": "London Dry Gin",
+        "name": "Gin",
         "amount": "45 ml"
       },
       {
@@ -508,7 +508,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lemon Juice",
+        "name": "Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -556,7 +556,7 @@
         "amount": "22.5 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -583,7 +583,7 @@
     "garnish": "Lemon zest",
     "ingredients": [
       {
-        "name": "London Dry Gin",
+        "name": "Gin",
         "amount": "45 ml"
       },
       {
@@ -626,7 +626,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Pineapple Juice",
+        "name": "Pineapple Juice",
         "amount": "45 ml"
       },
       {
@@ -661,7 +661,7 @@
     "garnish": "Orange zest and cherry",
     "ingredients": [
       {
-        "name": "Bourbon or Rye Whiskey",
+        "name": "Bourbon",
         "amount": "45 ml"
       },
       {
@@ -701,7 +701,7 @@
     "garnish": "Salt rim and lime wedge",
     "ingredients": [
       {
-        "name": "Tequila (100% agave)",
+        "name": "Tequila Blanco",
         "amount": "50 ml"
       },
       {
@@ -709,7 +709,7 @@
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "15 ml"
       }
     ],
@@ -740,15 +740,15 @@
         "amount": "45 ml"
       },
       {
-        "name": "Fresh Lime Juice",
+        "name": "Lime Juice",
         "amount": "20 ml"
       },
       {
-        "name": "Fresh Mint",
+        "name": "Mint",
         "amount": "6 sprigs"
       },
       {
-        "name": "White Cane Sugar",
+        "name": "Sugar",
         "amount": "2 tsp"
       },
       {

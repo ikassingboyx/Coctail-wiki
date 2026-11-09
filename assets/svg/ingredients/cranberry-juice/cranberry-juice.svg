@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cranberry Juice">
+  <title>Cranberry Juice</title>
+  <defs>
+    <clipPath id="cranberry-juice-clip">
+      <path d="M26 30 H94 L90 111 C90 115 87 118 83 118 H37 C33 118 30 115 30 111 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Handle -->
+  <path d="M92 44 C108 44 110 50 109 70 C108 92 104 96 89 96" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+  <path d="M92 44 C108 44 110 50 109 70 C108 92 104 96 89 96" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Glass -->
+  <path d="M26 30 H94 L90 111 C90 115 87 118 83 118 H37 C33 118 30 115 30 111 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#cranberry-juice-clip)">
+    <rect id="liquid" x="20" y="52" width="80" height="70" fill="#B3123A"/>
+    <rect id="liquid-surface" x="20" y="52" width="80" height="3" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="33" y="36" width="4" height="74" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <!-- Measurement ticks -->
+  <g stroke="#6E98AE" stroke-width="2" stroke-linecap="round">
+    <line x1="80" y1="44" x2="88" y2="44"/>
+    <line x1="83" y1="58" x2="88" y2="58"/>
+    <line x1="80" y1="72" x2="88" y2="72"/>
+    <line x1="83" y1="86" x2="88" y2="86"/>
+    <line x1="80" y1="100" x2="87" y2="100"/>
+  </g>
+  <path d="M20 26 C23 27 25 29 26 30 H94 L90 111 C90 115 87 118 83 118 H37 C33 118 30 115 30 111 L26 34 C24 31 22 29 20 26 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="34" y="66" width="44" height="26" rx="3" fill="#FFFFFF" stroke="#7A0C27" stroke-width="2"/>
+  <text id="label-name" x="56" y="79" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7.17" fill="#1F2933">Cranberry</text>
+  <text id="label-type" x="56" y="88" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="6" letter-spacing="1" fill="#52606D">JUICE</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Bourbon">
+  <title>Bourbon</title>
+  <defs>
+    <clipPath id="bourbon-clip">
+      <path d="M56 30 H72 V40 C72 46 90 44 90 52 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V52 C38 44 56 46 56 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Squat-shouldered bourbon bottle with dripping red wax -->
+  <path d="M56 30 H72 V40 C72 46 90 44 90 52 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V52 C38 44 56 46 56 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#bourbon-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#C0661A"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="43" y="58" width="5" height="54" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M56 30 H72 V40 C72 46 90 44 90 52 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V52 C38 44 56 46 56 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Dripping red wax over cork -->
+  <path d="M52 14 H76 V30 C76 34 73 35 72 31 C71 38 68 40 67 33 C66 36 62 36 61 32 C60 40 56 40 56 33 C55 35 52 34 52 30 Z" fill="#B71C1C" stroke="#7A1010" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="74.32" width="44" height="19.36" rx="3" fill="#F4ECD8" stroke="#864712" stroke-width="1.5"/>
+  <text x="64" y="87.28" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Bourbon</text>
+</svg>

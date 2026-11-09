@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Dry Sherry">
+  <title>Dry Sherry</title>
+  <defs>
+    <clipPath id="dry-sherry-clip">
+      <path d="M59 12 H69 V20 C72 24 72 30 69 34 V38 C69 44 86 46 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 46 59 44 59 38 V34 C56 30 56 24 59 20 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Clear sherry bottle with a bulb in the neck -->
+  <path d="M59 12 H69 V20 C72 24 72 30 69 34 V38 C69 44 86 46 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 46 59 44 59 38 V34 C56 30 56 24 59 20 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#dry-sherry-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#E9D79A"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 12 H69 V20 C72 24 72 30 69 34 V38 C69 44 86 46 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 46 59 44 59 38 V34 C56 30 56 24 59 20 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cork stopper -->
+  <rect x="58" y="12" width="12" height="6" fill="#D9B27C"/>
+  <rect x="56" y="3" width="16" height="11" rx="3" fill="#D9B27C" stroke="#8B5A2B" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="70.50" width="40" height="31.01" rx="3" fill="#FFFFFF" stroke="#A8925A" stroke-width="1.5"/>
+  <text x="64" y="83.80" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.77" fill="#1F2933">Dry</text>
+  <text x="64" y="95.04" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.77" fill="#1F2933">Sherry</text>
+</svg>

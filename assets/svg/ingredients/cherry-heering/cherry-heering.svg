@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cherry Heering">
+  <title>Cherry Heering</title>
+  <defs>
+    <clipPath id="cherry-heering-clip">
+      <path d="M58 14 H70 V38 C70 46 90 48 90 64 V114 C90 118 88 120 84 120 H44 C40 120 38 118 38 114 V64 C38 48 58 46 58 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Globe-shouldered bottle with red wax top and seal -->
+  <path d="M58 14 H70 V38 C70 46 90 48 90 64 V114 C90 118 88 120 84 120 H44 C40 120 38 118 38 114 V64 C38 48 58 46 58 38 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#cherry-heering-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#6E0F1A"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="60" width="5" height="50" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 14 H70 V38 C70 46 90 48 90 64 V114 C90 118 88 120 84 120 H44 C40 120 38 118 38 114 V64 C38 48 58 46 58 38 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Wax-dipped top and seal medallion -->
+  <path d="M56 4 H72 V18 C72 20 70 21 69 19 C68 22 65 22 64 19 C63 21 58 21 56 18 Z" fill="#A31621" stroke="#6A0E15" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="64" cy="32" r="5" fill="#A31621" stroke="#6A0E15" stroke-width="1.8"/>
+  <circle cx="64" cy="32" r="2.2" fill="none" stroke="#E7B8B8" stroke-width="1"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="72.94" width="44" height="30.12" rx="3" fill="#F4ECD8" stroke="#4A0A12" stroke-width="1.5"/>
+  <text x="64" y="85.89" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Cherry</text>
+  <text x="64" y="96.66" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Heering</text>
+</svg>

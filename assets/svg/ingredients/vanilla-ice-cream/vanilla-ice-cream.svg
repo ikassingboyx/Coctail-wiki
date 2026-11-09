@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Vanilla Ice Cream">
+  <title>Vanilla Ice Cream</title>
+  <!-- Glass coupe -->
+  <path d="M60 100 H68 V114 H60 Z" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="64" cy="117" rx="18" ry="3.5" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  <!-- Scoops -->
+  <g fill="#F8EBC8" stroke="#D9C08A" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M26 78 C22 58 34 46 48 46 C62 46 72 58 68 78 Z"/>
+    <path d="M60 78 C56 58 68 46 82 46 C96 46 106 58 102 78 Z"/>
+    <path d="M44 56 C40 36 52 22 64 22 C76 22 88 36 84 56 C76 60 52 60 44 56 Z"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.6"><ellipse cx="56" cy="32" rx="6" ry="3" transform="rotate(-25 56 32)"/><ellipse cx="38" cy="56" rx="5" ry="2.5" transform="rotate(-30 38 56)"/></g>
+  <g fill="#3A2416">
+    <circle cx="40" cy="62" r="0.9"/>
+    <circle cx="52" cy="70" r="0.9"/>
+    <circle cx="46" cy="54" r="0.9"/>
+    <circle cx="74" cy="60" r="0.9"/>
+    <circle cx="86" cy="70" r="0.9"/>
+    <circle cx="80" cy="52" r="0.9"/>
+    <circle cx="58" cy="40" r="0.9"/>
+    <circle cx="68" cy="34" r="0.9"/>
+    <circle cx="62" cy="48" r="0.9"/>
+    <circle cx="90" cy="62" r="0.9"/>
+    <circle cx="36" cy="72" r="0.9"/>
+  </g>
+  <path d="M20 76 H108 C108 92 90 102 64 102 C38 102 20 92 20 76 Z" fill="#EEF7FB" fill-opacity="0.85" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M30 82 C36 92 46 96 56 97" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>

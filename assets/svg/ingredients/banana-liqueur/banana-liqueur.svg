@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Banana Liqueur">
+  <title>Banana Liqueur</title>
+  <defs>
+    <clipPath id="banana-liqueur-clip">
+      <path d="M59 6 H69 V36 C69 44 82 46 82 56 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V56 C46 46 59 44 59 36 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall slim liqueur bottle with long neck -->
+  <path d="M59 6 H69 V36 C69 44 82 46 82 56 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V56 C46 46 59 44 59 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#banana-liqueur-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#F5D63D"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="51" y="58" width="4" height="54" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 6 H69 V36 C69 44 82 46 82 56 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V56 C46 46 59 44 59 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="57" y="1" width="14" height="9" rx="2" fill="#F5D63D" stroke="#B39A16" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="48" y="74.12" width="32" height="23.77" rx="3" fill="#FFFFFF" stroke="#B39A16" stroke-width="1.5"/>
+  <text x="64" y="84.56" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.40" fill="#1F2933">Banana</text>
+  <text x="64" y="91.92" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.40" fill="#1F2933">Liqueur</text>
+</svg>

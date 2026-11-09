@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Tequila Reposado">
+  <title>Tequila Reposado</title>
+  <defs>
+    <clipPath id="tequila-reposado-clip">
+      <path d="M58 22 H70 V32 C70 46 88 42 88 58 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V58 C40 42 58 46 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall bell-shouldered tequila bottle with thick base and wooden stopper -->
+  <path d="M58 22 H70 V32 C70 46 88 42 88 58 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V58 C40 42 58 46 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#tequila-reposado-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#E3B35A"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="0" y="110" width="128" height="14" fill="#EEF7FB" opacity="0.8"/>
+    <rect x="45" y="60" width="4.5" height="44" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 22 H70 V32 C70 46 88 42 88 58 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V58 C40 42 58 46 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M41 110 H87" stroke="#6E98AE" stroke-width="1.5"/>
+  <!-- Cork stopper -->
+  <rect x="56" y="21" width="16" height="6" fill="#D9B27C"/>
+  <rect x="54" y="6" width="20" height="17" rx="3" fill="#8B5A2B" stroke="#533619" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.20" width="44" height="27.61" rx="3" fill="#F4ECD8" stroke="#A06A16" stroke-width="1.5"/>
+  <text x="64" y="82.16" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.19" fill="#1F2933">Tequila</text>
+  <text x="64" y="91.58" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.19" fill="#1F2933">Reposado</text>
+</svg>

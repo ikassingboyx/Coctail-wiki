@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Raspberry Liqueur">
+  <title>Raspberry Liqueur</title>
+  <defs>
+    <clipPath id="raspberry-liqueur-clip">
+      <path d="M58 30 H70 V53 C84 56 94 68 94 84 C94 100 84 114 74 118 L72 120 H56 L54 118 C44 114 34 100 34 84 C34 68 44 56 58 53 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Spherical orb bottle with gold band and tall gold cap -->
+  <path d="M58 30 H70 V53 C84 56 94 68 94 84 C94 100 84 114 74 118 L72 120 H56 L54 118 C44 114 34 100 34 84 C34 68 44 56 58 53 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#raspberry-liqueur-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#8E1B3A"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="40" y="70" width="5" height="28" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 30 H70 V53 C84 56 94 68 94 84 C94 100 84 114 74 118 L72 120 H56 L54 118 C44 114 34 100 34 84 C34 68 44 56 58 53 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M35 100 C50 104 78 104 93 100" fill="none" stroke="#C9A44A" stroke-width="2.5"/>
+  <!-- Gold neck band and tall gold cap -->
+  <rect x="56" y="46" width="16" height="5" rx="1.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="1.5"/>
+  <!-- Cap -->
+  <rect x="55" y="8" width="18" height="24" rx="2.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="73.17" width="44" height="25.65" rx="3" fill="#F4ECD8" stroke="#8C6E20" stroke-width="1.5"/>
+  <text x="64" y="84.36" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Raspberry</text>
+  <text x="64" y="92.73" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Liqueur</text>
+</svg>

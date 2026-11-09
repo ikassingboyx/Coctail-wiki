@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cream of Coconut">
+  <title>Cream of Coconut</title>
+  <defs>
+    <clipPath id="cream-of-coconut-clip">
+      <path d="M30 52 V114 C30 118 34 120 38 120 H90 C94 120 98 118 98 114 V52 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tin can body -->
+  <path d="M30 52 V114 C30 118 34 120 38 120 H90 C94 120 98 118 98 114 V52 Z" fill="#C9D3DC"/>
+  <g clip-path="url(#cream-of-coconut-clip)">
+    <rect x="30" y="62" width="68" height="50" fill="#F7F7F2"/>
+    <path d="M30 58 H98 M30 62 H98 M30 116 H98" stroke="#8A99A8" stroke-width="1.2"/>
+    <rect x="35" y="56" width="4.5" height="60" rx="2.25" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M30 62 H98 M30 112 H98" stroke="#1F5FA8" stroke-width="1.5"/>
+  <path d="M30 52 V114 C30 118 34 120 38 120 H90 C94 120 98 118 98 114 V52 Z" fill="none" stroke="#8A99A8" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lid -->
+  <ellipse cx="64" cy="52" rx="34" ry="6" fill="#C9D3DC" stroke="#8A99A8" stroke-width="3"/>
+  <ellipse cx="64" cy="52" rx="29" ry="3.5" fill="none" stroke="#8A99A8" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="36" y="71.25" width="56" height="31.50" rx="3" fill="#1F5FA8" stroke="#123E70" stroke-width="1.5"/>
+  <text x="64" y="84.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#FFFFFF">Cream of</text>
+  <text x="64" y="96.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#FFFFFF">Coconut</text>
+</svg>

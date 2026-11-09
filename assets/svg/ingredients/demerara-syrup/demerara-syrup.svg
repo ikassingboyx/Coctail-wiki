@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Demerara Syrup">
+  <title>Demerara Syrup</title>
+  <defs>
+    <clipPath id="demerara-syrup-clip">
+      <path d="M57 32 H71 V44 C71 52 92 52 92 64 V112 C92 116 89 119 85 119 H43 C39 119 36 116 36 112 V64 C36 52 57 52 57 44 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Pour spout (points left: all pouring SVGs pour from the left side) -->
+  <path d="M64 26 L48 8" stroke="#8A99A8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M64 26 L48 8" stroke="#C9D3DC" stroke-width="2" stroke-linecap="round"/>
+  <rect x="54" y="22" width="20" height="12" rx="3" fill="#3A4A5A" stroke="#1F2933" stroke-width="2.5"/>
+  <!-- Glass -->
+  <path d="M57 32 H71 V44 C71 52 92 52 92 64 V112 C92 116 89 119 85 119 H43 C39 119 36 116 36 112 V64 C36 52 57 52 57 44 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#demerara-syrup-clip)">
+    <rect id="liquid" x="34" y="56" width="60" height="66" fill="#B5651D"/>
+    <rect id="liquid-surface" x="34" y="56" width="60" height="3" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="41" y="62" width="4.5" height="50" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M57 32 H71 V44 C71 52 92 52 92 64 V112 C92 116 89 119 85 119 H43 C39 119 36 116 36 112 V64 C36 52 57 52 57 44 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="40" y="74" width="48" height="28" rx="3" fill="#FFFFFF" stroke="#7A4210" stroke-width="2"/>
+  <text id="label-name" x="64" y="88" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="8.87" fill="#1F2933">Demerara</text>
+  <text id="label-type" x="64" y="97" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="6" letter-spacing="1" fill="#52606D">SYRUP</text>
+</svg>

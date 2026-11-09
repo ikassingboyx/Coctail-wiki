@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lager">
+  <title>Lager</title>
+  <defs>
+    <clipPath id="lager-clip">
+      <path d="M59 12 H69 V44 C69 54 84 54 84 64 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V64 C44 54 59 54 59 44 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Green-glass longneck beer bottle with gold crown cap -->
+  <path d="M59 12 H69 V44 C69 54 84 54 84 64 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V64 C44 54 59 54 59 44 Z" fill="#D3E6CF"/>
+  <g clip-path="url(#lager-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#F2C94C"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="66" width="4" height="46" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 12 H69 V44 C69 54 84 54 84 64 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V64 C44 54 59 54 59 44 Z" fill="none" stroke="#2E6B3A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Crown cap -->
+  <rect x="56" y="6" width="16" height="7" rx="1.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2"/>
+  <path d="M56 13 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5" fill="none" stroke="#8C6E20" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="80.00" width="36" height="20.00" rx="3" fill="#FFFFFF" stroke="#2E6B3A" stroke-width="1.5"/>
+  <text x="64" y="93.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Lager</text>
+</svg>

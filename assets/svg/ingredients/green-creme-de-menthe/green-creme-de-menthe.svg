@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Green Crème de Menthe">
+  <title>Green Crème de Menthe</title>
+  <defs>
+    <clipPath id="green-creme-de-menthe-clip">
+      <path d="M59 8 H69 V32 L84 46 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V46 L59 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Slim liqueur bottle with angular shoulders and long neck -->
+  <path d="M59 8 H69 V32 L84 46 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V46 L59 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#green-creme-de-menthe-clip)">
+    <rect x="0" y="44" width="128" height="80" fill="#1FA34A"/>
+    <rect x="0" y="44" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="49" y="52" width="4" height="60" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 8 H69 V32 L84 46 V116 C84 118.5 82.5 120 80 120 H48 C45.5 120 44 118.5 44 116 V46 L59 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Neck collar -->
+  <rect x="58" y="24" width="12" height="4" rx="1.5" fill="#C9D3DC" stroke="#8A99A8" stroke-width="1.5"/>
+  <!-- Cap -->
+  <rect x="57" y="1" width="14" height="10" rx="2" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="46" y="66.33" width="36" height="31.34" rx="3" fill="#FFFFFF" stroke="#127A35" stroke-width="1.5"/>
+  <text x="64" y="76.83" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Green</text>
+  <text x="64" y="84.26" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Crème de</text>
+  <text x="64" y="91.70" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.47" fill="#1F2933">Menthe</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Stout">
+  <title>Stout</title>
+  <defs>
+    <clipPath id="stout-clip">
+      <path d="M58 22 H70 V40 C70 50 88 50 88 60 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V60 C40 50 58 50 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall black-glass stout bottle with gold crown cap -->
+  <path d="M58 22 H70 V40 C70 50 88 50 88 60 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V60 C40 50 58 50 58 40 Z" fill="#CFC6BC"/>
+  <g clip-path="url(#stout-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#120A06"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="64" width="4.5" height="48" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 22 H70 V40 C70 50 88 50 88 60 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V60 C40 50 58 50 58 40 Z" fill="none" stroke="#2A1A12" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Crown cap -->
+  <rect x="56" y="15" width="16" height="7" rx="1.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2"/>
+  <path d="M56 22 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5 l2 2.5 l2 -2.5" fill="none" stroke="#8C6E20" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="78.00" width="44" height="20.00" rx="3" fill="#F4ECD8" stroke="#2A1A12" stroke-width="1.5"/>
+  <text x="64" y="91.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Stout</text>
+</svg>

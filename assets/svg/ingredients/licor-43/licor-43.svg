@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Licor 43">
+  <title>Licor 43</title>
+  <defs>
+    <clipPath id="licor-43-clip">
+      <path d="M58 16 H70 V32 C70 38 86 38 86 48 V72 C86 80 82 84 82 92 C82 100 86 104 86 112 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V112 C42 104 46 100 46 92 C46 84 42 80 42 72 V48 C42 38 58 38 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall Licor 43 bottle with a pinched waist and gold cap -->
+  <path d="M58 16 H70 V32 C70 38 86 38 86 48 V72 C86 80 82 84 82 92 C82 100 86 104 86 112 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V112 C42 104 46 100 46 92 C46 84 42 80 42 72 V48 C42 38 58 38 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#licor-43-clip)">
+    <rect x="0" y="44" width="128" height="80" fill="#F2B33D"/>
+    <rect x="0" y="44" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="52" width="4.5" height="26" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 16 H70 V32 C70 38 86 38 86 48 V72 C86 80 82 84 82 92 C82 100 86 104 86 112 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V112 C42 104 46 100 46 92 C46 84 42 80 42 72 V48 C42 38 58 38 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="2" width="16" height="15" rx="2.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="53.34" width="40" height="17.33" rx="3" fill="#FFFFFF" stroke="#B07F00" stroke-width="1.5"/>
+  <text x="64" y="64.56" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Licor 43</text>
+</svg>

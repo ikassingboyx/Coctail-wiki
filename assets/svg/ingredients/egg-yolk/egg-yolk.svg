@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Egg Yolk">
+  <title>Egg Yolk</title>
+  <!-- Top eggshell half -->
+  <path d="M84 52 C84 36 94 26 106 26 C118 26 124 40 122 54 L118 50 L114 56 L109 50 L104 56 L99 50 L94 56 L89 50 Z" fill="#F3E3C8" stroke="#B89870" stroke-width="2.5" stroke-linejoin="round" transform="rotate(-18 104 42)"/>
+  <!-- Yolk -->
+  <circle cx="54" cy="70" r="20" fill="#F6A623" stroke="#C77B0A" stroke-width="3"/>
+  <ellipse cx="47" cy="62" rx="6" ry="3.5" transform="rotate(-30 47 62)" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Bottom eggshell half -->
+  <path d="M24 78 L30 72 L35 79 L41 72 L47 79 L53 72 L59 79 L65 72 L71 79 L77 72 L84 78 C86 104 72 120 54 120 C36 120 22 104 24 78 Z" fill="#F3E3C8" stroke="#B89870" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 92 C34 102 40 110 48 113" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>

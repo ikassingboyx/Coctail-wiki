@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Unsweetened Iced Tea">
+  <title>Unsweetened Iced Tea</title>
+  <defs>
+    <clipPath id="unsweetened-iced-tea-clip">
+      <path d="M30 26 H92 L88 112 C88 116 85 120 80 120 H42 C37 120 34 116 34 112 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Handle -->
+  <path d="M90 40 C108 40 110 48 109 70 C108 92 104 98 88 98" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+  <path d="M90 40 C108 40 110 48 109 70 C108 92 104 98 88 98" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Glass pitcher with tea, ice and lemon -->
+  <path d="M30 26 H92 L88 112 C88 116 85 120 80 120 H42 C37 120 34 116 34 112 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#unsweetened-iced-tea-clip)">
+    <rect x="20" y="40" width="80" height="84" fill="#A0521C"/>
+    <rect x="20" y="40" width="80" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g fill="#FFFFFF" opacity="0.7" stroke="#EEF7FB" stroke-width="1">
+      <rect x="44" y="38" width="12" height="12" rx="2" transform="rotate(-12 50 44)"/>
+      <rect x="66" y="40" width="12" height="12" rx="2" transform="rotate(15 72 46)"/>
+      <rect x="54" y="104" width="10" height="10" rx="2" transform="rotate(20 59 109)"/>
+    </g>
+    <rect x="37" y="34" width="4" height="76" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M22 20 C25 21 28 23 30 26 H92 L88 112 C88 116 85 120 80 120 H42 C37 120 34 116 34 112 L30 30 C28 27 25 24 22 20 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect id="label" x="39" y="68.26" width="46" height="23.48" rx="3" fill="#FFFFFF" stroke="#7A3E14" stroke-width="1.5"/>
+  <text x="62" y="78.59" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.27" fill="#1F2933">Unsweetened</text>
+  <text x="62" y="85.80" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.27" fill="#1F2933">Iced Tea</text>
+</svg>

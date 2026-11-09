@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Sugar">
+  <title>Sugar</title>
+  <!-- Paper sugar bag with rolled top -->
+  <path d="M32 42 L36 116 C36 118 38 120 40 120 H88 C90 120 92 118 92 116 L96 42 Z" fill="#FBFBF8" stroke="#9AA5B1" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 46 L43 114" stroke="#E3E8EC" stroke-width="4" stroke-linecap="round"/>
+  <rect x="29" y="28" width="70" height="15" rx="3" fill="#F2F4F6" stroke="#9AA5B1" stroke-width="3"/>
+  <path d="M33 35 H95" stroke="#9AA5B1" stroke-width="1.2"/>
+  <rect x="35" y="96" width="58" height="10" fill="#4A8FD0"/>
+  <!-- Spilled grains -->
+  <g fill="#FFFFFF" stroke="#9AA5B1" stroke-width="0.8">
+    <rect x="100" y="116" width="2.5" height="2.5"/><rect x="106" y="114" width="2.5" height="2.5"/><rect x="112" y="117" width="2.5" height="2.5"/><rect x="104" y="118" width="2.5" height="2.5"/>
+  </g>
+  <!-- Label -->
+  <rect id="label" x="42" y="62.00" width="44" height="20.00" rx="3" fill="#FFFFFF" stroke="#4A8FD0" stroke-width="1.5"/>
+  <text x="64" y="75.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Sugar</text>
+</svg>

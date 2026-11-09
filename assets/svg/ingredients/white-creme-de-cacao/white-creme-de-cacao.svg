@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="White Crème de Cacao">
+  <title>White Crème de Cacao</title>
+  <defs>
+    <clipPath id="white-creme-de-cacao-clip">
+      <path d="M58 14 H70 V38 C70 46 86 46 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 46 58 46 58 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Clear crème bottle with round shoulders, neck ring and cocoa cap -->
+  <path d="M58 14 H70 V38 C70 46 86 46 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 46 58 46 58 38 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#white-creme-de-cacao-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#F7F4EA"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="60" width="4.5" height="52" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 14 H70 V38 C70 46 86 46 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 46 58 46 58 38 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Neck ring -->
+  <rect x="57" y="30" width="14" height="4" rx="1.5" fill="#6F4325" stroke="#3A2010" stroke-width="1.2"/>
+  <!-- Cap -->
+  <rect x="56" y="4" width="16" height="12" rx="2.5" fill="#6F4325" stroke="#3A2010" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="70.91" width="40" height="34.18" rx="3" fill="#FFFFFF" stroke="#6F4325" stroke-width="1.5"/>
+  <text x="64" y="82.14" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">White</text>
+  <text x="64" y="90.56" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Crème de</text>
+  <text x="64" y="98.99" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Cacao</text>
+</svg>

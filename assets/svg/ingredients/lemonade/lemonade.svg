@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lemonade">
+  <title>Lemonade</title>
+  <defs>
+    <clipPath id="lemonade-clip">
+      <path d="M58 22 H70 V34 C70 44 86 44 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 44 58 44 58 34 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Clear swing-top bottle with cloudy lemonade -->
+  <path d="M58 22 H70 V34 C70 44 86 44 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 44 58 44 58 34 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#lemonade-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#F6EBA0"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 22 H70 V34 C70 44 86 44 86 54 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V54 C42 44 58 44 58 34 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Swing-top: porcelain stopper, red seal, wire bail -->
+  <path d="M56 16 L52 30 L58 33 M72 16 L76 30 L70 33" fill="none" stroke="#8A99A8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="57" y="21" width="14" height="3" fill="#C62828"/>
+  <rect x="56" y="10" width="16" height="12" rx="4" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="77.34" width="40" height="17.33" rx="3" fill="#FFFFFF" stroke="#B39A16" stroke-width="1.5"/>
+  <text x="64" y="88.56" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.33" fill="#1F2933">Lemonade</text>
+</svg>

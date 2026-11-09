@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Irish Cream Liqueur">
+  <title>Irish Cream Liqueur</title>
+  <defs>
+    <clipPath id="irish-cream-liqueur-clip">
+      <path d="M59 10 H69 V30 C69 44 88 44 90 64 C92 84 90 104 86 114 C85 118 83 120 80 120 H48 C45 120 43 118 42 114 C38 104 36 84 38 64 C40 44 59 44 59 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Rounded barrel-sided cream-liqueur bottle -->
+  <path d="M59 10 H69 V30 C69 44 88 44 90 64 C92 84 90 104 86 114 C85 118 83 120 80 120 H48 C45 120 43 118 42 114 C38 104 36 84 38 64 C40 44 59 44 59 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#irish-cream-liqueur-clip)">
+    <rect x="0" y="38" width="128" height="86" fill="#D8C3A5"/>
+    <rect x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="60" width="5" height="44" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 10 H69 V30 C69 44 88 44 90 64 C92 84 90 104 86 114 C85 118 83 120 80 120 H48 C45 120 43 118 42 114 C38 104 36 84 38 64 C40 44 59 44 59 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="57" y="2" width="14" height="10" rx="2" fill="#2B2B2B" stroke="#1A1A1A" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="65.56" width="44" height="40.89" rx="3" fill="#F4ECD8" stroke="#7A5A3A" stroke-width="1.5"/>
+  <text x="64" y="78.51" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Irish</text>
+  <text x="64" y="89.28" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Cream</text>
+  <text x="64" y="100.04" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="9.36" fill="#1F2933">Liqueur</text>
+</svg>

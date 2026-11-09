@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Scotch Whisky">
+  <title>Scotch Whisky</title>
+  <defs>
+    <clipPath id="scotch-whisky-clip">
+      <path d="M58 16 H70 V36 C70 44 88 44 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 44 58 44 58 36 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall Scotch bottle with round shoulders, navy neck foil and wooden-top cork -->
+  <path d="M58 16 H70 V36 C70 44 88 44 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 44 58 44 58 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#scotch-whisky-clip)">
+    <rect x="0" y="52" width="128" height="72" fill="#C98A3A"/>
+    <rect x="0" y="52" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="45" y="60" width="4.5" height="52" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 16 H70 V36 C70 44 88 44 88 54 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V54 C40 44 58 44 58 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Navy neck foil -->
+  <rect x="57" y="22" width="14" height="12" rx="1" fill="#1F3A6B" stroke="#12234A" stroke-width="1.5"/>
+  <!-- Cork stopper -->
+  <rect x="57" y="15" width="14" height="6" fill="#D9B27C"/>
+  <rect x="55" y="4" width="18" height="13" rx="3" fill="#8B5A2B" stroke="#533619" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="70.25" width="44" height="31.50" rx="3" fill="#F4ECD8" stroke="#1F3A6B" stroke-width="1.5"/>
+  <text x="64" y="83.75" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Scotch</text>
+  <text x="64" y="95.25" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Whisky</text>
+</svg>

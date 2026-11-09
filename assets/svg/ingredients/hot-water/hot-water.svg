@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Hot Water">
+  <title>Hot Water</title>
+  <!-- Steam from the spout -->
+  <g fill="none" stroke="#9AA5B1" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
+    <path d="M12 56 C6 48 18 42 12 32"/>
+    <path d="M22 54 C16 46 28 40 22 30"/>
+  </g>
+  <!-- Kettle: handle, spout to the left, body, lid -->
+  <path d="M42 62 C42 26 90 26 90 62" fill="none" stroke="#1F2933" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 92 C26 86 18 72 12 62 L19 59 C25 68 31 76 40 80 Z" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M30 114 C26 88 36 60 66 60 C96 60 106 88 102 114 Z" fill="#C9D3DC" stroke="#8A99A8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42 76 C38 86 38 98 40 108" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <rect x="28" y="112" width="76" height="8" rx="3" fill="#1F2933" stroke="#12181F" stroke-width="2"/>
+  <path d="M50 62 C50 50 82 50 82 62 Z" fill="#DCE2E8" stroke="#8A99A8" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="66" cy="50" r="4" fill="#1F2933"/>
+</svg>

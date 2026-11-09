@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Champagne">
+  <title>Champagne</title>
+  <defs>
+    <clipPath id="champagne-clip">
+      <path d="M57 26 H71 V38 C71 56 90 56 90 72 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V72 C38 56 57 56 57 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Dark-green champagne bottle with gold foil and oval label -->
+  <path d="M57 26 H71 V38 C71 56 90 56 90 72 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V72 C38 56 57 56 57 38 Z" fill="#B9CDB4"/>
+  <g clip-path="url(#champagne-clip)">
+    <rect x="0" y="60" width="128" height="64" fill="#F1E4A6"/>
+    <rect x="0" y="60" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="70" width="5" height="42" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M57 26 H71 V38 C71 56 90 56 90 72 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V72 C38 56 57 56 57 38 Z" fill="none" stroke="#244A2C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Foil capsule -->
+  <path d="M56 6 H72 V46 C72 50 56 50 56 46 Z" fill="#C9A44A" stroke="#8C6E20" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M56 12 H72" stroke="#8C6E20" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="83.36" width="44" height="17.28" rx="8" fill="#F4ECD8" stroke="#8C6E20" stroke-width="1.5"/>
+  <text x="64" y="94.55" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.28" fill="#1F2933">Champagne</text>
+</svg>

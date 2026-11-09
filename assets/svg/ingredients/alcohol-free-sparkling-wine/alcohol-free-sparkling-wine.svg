@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Alcohol-free Sparkling Wine">
+  <title>Alcohol-free Sparkling Wine</title>
+  <defs>
+    <clipPath id="alcohol-free-sparkling-wine-clip">
+      <path d="M57 26 H71 V38 C71 56 90 56 90 72 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V72 C38 56 57 56 57 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Sparkling-wine bottle in light green glass with silver foil -->
+  <path d="M57 26 H71 V38 C71 56 90 56 90 72 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V72 C38 56 57 56 57 38 Z" fill="#DCEBD8"/>
+  <g clip-path="url(#alcohol-free-sparkling-wine-clip)">
+    <rect x="0" y="60" width="128" height="64" fill="#F3E9B8"/>
+    <rect x="0" y="60" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="44" y="70" width="5" height="42" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M57 26 H71 V38 C71 56 90 56 90 72 V116 C90 118.5 88.5 120 86 120 H42 C39.5 120 38 118.5 38 116 V72 C38 56 57 56 57 38 Z" fill="none" stroke="#4F8A5B" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Foil capsule -->
+  <path d="M56 6 H72 V42 C72 46 56 46 56 42 Z" fill="#C9D3DC" stroke="#8A99A8" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M56 12 H72" stroke="#8A99A8" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="77.10" width="44" height="29.80" rx="3" fill="#FFFFFF" stroke="#2E6B3A" stroke-width="1.5"/>
+  <text x="64" y="87.20" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.00" fill="#1F2933" textLength="38" lengthAdjust="spacingAndGlyphs">Alcohol-free</text>
+  <text x="64" y="94.10" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.00" fill="#1F2933">Sparkling</text>
+  <text x="64" y="101.00" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.00" fill="#1F2933">Wine</text>
+</svg>

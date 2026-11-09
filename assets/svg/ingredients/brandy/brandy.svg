@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Brandy">
+  <title>Brandy</title>
+  <defs>
+    <clipPath id="brandy-clip">
+      <path d="M58 18 H70 V38 C70 50 88 50 88 62 V115 C88 118 86 120 83 120 H45 C42 120 40 118 40 115 V62 C40 50 58 50 58 38 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Classic brandy bottle with rounded shoulders -->
+  <path d="M58 18 H70 V38 C70 50 88 50 88 62 V115 C88 118 86 120 83 120 H45 C42 120 40 118 40 115 V62 C40 50 58 50 58 38 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#brandy-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#A0521C"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="46" y="64" width="4.5" height="48" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 18 H70 V38 C70 50 88 50 88 62 V115 C88 118 86 120 83 120 H45 C42 120 40 118 40 115 V62 C40 50 58 50 58 38 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cap -->
+  <rect x="56" y="6" width="16" height="14" rx="2.5" fill="#5A2A0E" stroke="#3A1A08" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="78.00" width="44" height="20.00" rx="3" fill="#F4ECD8" stroke="#703913" stroke-width="1.5"/>
+  <text x="64" y="91.50" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="10.00" fill="#1F2933">Brandy</text>
+</svg>
