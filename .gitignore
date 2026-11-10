@@ -13,3 +13,5 @@ node_modules
 CHANGELOG/
 CHANGELOG
 assets/SVGSPEC.md
+.claude
+.agents
