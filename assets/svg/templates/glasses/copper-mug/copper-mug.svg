@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Copper Mug">
+  <title>Copper Mug</title>
+  <!-- GLASS TEMPLATE (placeholder): Hammered copper mule mug with handle on the right. Opaque: #liquid is the surface ellipse.
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, set #liquid fill,
+       optionally add ice to #ice and garnish to #garnish. Do not change vessel geometry. See assets/SVGSPEC.md section 7. -->
+  <g id="glass-back">
+    <path d="M89 46 C106 46 108 54 108 72 C108 92 104 98 87 98" fill="none" stroke="#8A4A1C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M89 46 C106 46 108 54 108 72 C108 92 104 98 87 98" fill="none" stroke="#D08245" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path id="glass-body" d="M32 34 H90 L88 113 C88 116.5 86 118 83 118 H39 C36 118 34 116.5 34 113 Z" fill="#D08245" stroke="#8A4A1C" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="40" y="42" width="5" height="66" rx="2.5" fill="#FFFFFF" opacity="0.4"/>
+  <g fill="#B0652E" opacity="0.7"><circle cx="54" cy="52" r="2.5"/><circle cx="70" cy="60" r="2.5"/><circle cx="58" cy="74" r="2.5"/><circle cx="76" cy="84" r="2.5"/><circle cx="52" cy="96" r="2.5"/><circle cx="72" cy="104" r="2.5"/><circle cx="80" cy="46" r="2"/></g>
+  <path d="M33.2 44 H89.6" stroke="#8A4A1C" stroke-width="2"/>
+  <ellipse id="glass-rim" cx="61" cy="34" rx="29" ry="4" fill="#8A4A1C" stroke="#8A4A1C" stroke-width="3"/>
+  <ellipse id="liquid" cx="61" cy="34.5" rx="26" ry="2.5" fill="#F2C14E"/>
+  <g id="ice"/>
+  <g id="garnish"/>
+</svg>

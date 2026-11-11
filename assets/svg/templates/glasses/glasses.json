@@ -1,0 +1,456 @@
+{
+  "glasswareToGlass": {
+    "Cocktail glass": "cocktail-glass",
+    "Martini glass": "martini-glass",
+    "Coupe": "coupe",
+    "Coupe or Tiki glass": "coupe",
+    "Small wine glass": "small-wine-glass",
+    "Wine glass": "wine-glass",
+    "Wine glass or Pitcher": "wine-glass",
+    "Champagne flute": "champagne-flute",
+    "Margarita glass": "margarita-glass",
+    "Hurricane": "hurricane",
+    "Highball": "highball",
+    "Collins": "collins",
+    "Tall tumbler (no ice)": "fizz-glass",
+    "Old Fashioned": "old-fashioned",
+    "Rocks glass": "old-fashioned",
+    "Shot glass": "shot-glass",
+    "Small glass": "shot-glass",
+    "Pint glass": "pint-glass",
+    "Heatproof mug": "heatproof-mug",
+    "Pitcher": "pitcher",
+    "Copper mug": "copper-mug",
+    "Tiki mug": "tiki-mug",
+    "Tiki glass": "tiki-mug",
+    "Tiki bowl or Highball": "tiki-bowl",
+    "Clay cup or Highball": "clay-cup"
+  },
+  "glasses": [
+    {
+      "slug": "cocktail-glass",
+      "name": "Cocktail Glass",
+      "svg": "assets/svg/templates/glasses/cocktail-glass/cocktail-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 32,
+      "description": "Classic stemmed cocktail glass with gently curved V bowl.",
+      "aliases": [
+        "Cocktail glass"
+      ],
+      "cocktails": [
+        "adonis",
+        "affinity",
+        "alaska",
+        "alexander",
+        "angel-face",
+        "aviation",
+        "bacardi-cocktail",
+        "bamboo",
+        "between-the-sheets",
+        "bijou",
+        "bobby-burns",
+        "boulevardier",
+        "bronx",
+        "brooklyn",
+        "cardinale",
+        "clover-club",
+        "corpse-reviver-1",
+        "daiquiri",
+        "derby",
+        "gin-and-it",
+        "golden-cadillac",
+        "hanky-panky",
+        "japanese-slipper",
+        "jasmine",
+        "last-word",
+        "manhattan",
+        "martinez",
+        "mary-pickford",
+        "old-pal",
+        "orange-blossom",
+        "pegu-club",
+        "remember-the-maine",
+        "rob-roy-perfect",
+        "rose",
+        "toronto",
+        "velvet-hammer"
+      ]
+    },
+    {
+      "slug": "martini-glass",
+      "name": "Martini Glass",
+      "svg": "assets/svg/templates/glasses/martini-glass/martini-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 30,
+      "description": "Straight-sided sharp V martini glass.",
+      "aliases": [
+        "Martini glass"
+      ],
+      "cocktails": [
+        "apple-martini",
+        "dirty-martini",
+        "dry-martini",
+        "gibson",
+        "perfect-martini",
+        "vodka-martini"
+      ]
+    },
+    {
+      "slug": "coupe",
+      "name": "Coupe",
+      "svg": "assets/svg/templates/glasses/coupe/coupe.svg",
+      "opaque": false,
+      "defaultLiquidY": 42,
+      "description": "Shallow, wide rounded saucer bowl on a long stem.",
+      "aliases": [
+        "Coupe",
+        "Coupe or Tiki glass"
+      ],
+      "cocktails": [
+        "army-and-navy",
+        "banana-daiquiri",
+        "blood-and-sand",
+        "brandy-alexander",
+        "brown-derby",
+        "champs-elysees",
+        "division-bell",
+        "don-s-special-daiquiri",
+        "earl-grey-marteani",
+        "el-presidente",
+        "final-ward",
+        "french-blonde",
+        "gimlet-vodka",
+        "hotel-nacional",
+        "jack-rose",
+        "missionary-s-downfall",
+        "pussyfoot",
+        "saturn",
+        "siesta",
+        "twentieth-century",
+        "ward-eight"
+      ]
+    },
+    {
+      "slug": "small-wine-glass",
+      "name": "Small Wine Glass",
+      "svg": "assets/svg/templates/glasses/small-wine-glass/small-wine-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 42,
+      "description": "Small tulip-shaped wine glass (e.g. Brandy Crusta).",
+      "aliases": [
+        "Small wine glass"
+      ],
+      "cocktails": [
+        "brandy-crusta"
+      ]
+    },
+    {
+      "slug": "wine-glass",
+      "name": "Wine Glass",
+      "svg": "assets/svg/templates/glasses/wine-glass/wine-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 40,
+      "description": "Large balloon wine glass, rim narrower than the belly.",
+      "aliases": [
+        "Wine glass",
+        "Wine glass or Pitcher"
+      ],
+      "cocktails": [
+        "bicicletta",
+        "brandy-eggnog",
+        "campari-spritz",
+        "lillet-vive",
+        "limoncello-spritz",
+        "passion-fruit-spritz-0",
+        "pisco-punch",
+        "sangria",
+        "spritzer"
+      ]
+    },
+    {
+      "slug": "champagne-flute",
+      "name": "Champagne Flute",
+      "svg": "assets/svg/templates/glasses/champagne-flute/champagne-flute.svg",
+      "opaque": false,
+      "defaultLiquidY": 32,
+      "description": "Tall narrow flute on a stem.",
+      "aliases": [
+        "Champagne flute"
+      ],
+      "cocktails": [
+        "black-velvet",
+        "kir-imperial"
+      ]
+    },
+    {
+      "slug": "margarita-glass",
+      "name": "Margarita Glass",
+      "svg": "assets/svg/templates/glasses/margarita-glass/margarita-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 32,
+      "description": "Stepped margarita glass: wide upper bowl over a small lower bowl.",
+      "aliases": [
+        "Margarita glass"
+      ],
+      "cocktails": [
+        "grand-margarita",
+        "margarita",
+        "strawberry-margarita"
+      ]
+    },
+    {
+      "slug": "hurricane",
+      "name": "Hurricane",
+      "svg": "assets/svg/templates/glasses/hurricane/hurricane.svg",
+      "opaque": false,
+      "defaultLiquidY": 32,
+      "description": "Tall curvy hurricane glass on a short stem. Rim at y=22 to leave room for rim garnishes.",
+      "aliases": [
+        "Hurricane"
+      ],
+      "cocktails": [
+        "bahama-mama",
+        "blue-hawaiian",
+        "bushwacker",
+        "grasshopper-frozen",
+        "rum-runner",
+        "virgin-pina-colada"
+      ]
+    },
+    {
+      "slug": "highball",
+      "name": "Highball",
+      "svg": "assets/svg/templates/glasses/highball/highball.svg",
+      "opaque": false,
+      "defaultLiquidY": 26,
+      "description": "Straight tall tumbler with a thick base.",
+      "aliases": [
+        "Highball"
+      ],
+      "cocktails": [
+        "arnold-palmer",
+        "batanga",
+        "bay-breeze",
+        "cape-codder",
+        "chartreuse-swizzle",
+        "cinderella",
+        "cucumber-cooler",
+        "el-diablo",
+        "espresso-tonic-spiked",
+        "florida",
+        "fuzzy-navel",
+        "garibaldi",
+        "gin-gin-mule",
+        "ginger-lemonade-fizz",
+        "harvey-wallbanger",
+        "melon-ball",
+        "mojito",
+        "nojito-strawberry",
+        "pimm-s-cup",
+        "queen-s-park-swizzle",
+        "roy-rogers",
+        "rum-swizzle",
+        "safe-sex-on-the-beach",
+        "sherry-cobbler",
+        "snowball",
+        "szarlotka",
+        "vampiro",
+        "virgin-mary",
+        "whisky-highball",
+        "woo-woo"
+      ]
+    },
+    {
+      "slug": "collins",
+      "name": "Collins",
+      "svg": "assets/svg/templates/glasses/collins/collins.svg",
+      "opaque": false,
+      "defaultLiquidY": 14,
+      "description": "Narrow, very tall Collins glass.",
+      "aliases": [
+        "Collins"
+      ],
+      "cocktails": [
+        "fog-cutter",
+        "john-collins"
+      ]
+    },
+    {
+      "slug": "fizz-glass",
+      "name": "Fizz Glass",
+      "svg": "assets/svg/templates/glasses/fizz-glass/fizz-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 46,
+      "description": "Short highball / Delmonico glass for fizzes served without ice (8 oz).",
+      "aliases": [
+        "Tall tumbler (no ice)"
+      ],
+      "cocktails": [
+        "gin-fizz"
+      ]
+    },
+    {
+      "slug": "old-fashioned",
+      "name": "Old Fashioned",
+      "svg": "assets/svg/templates/glasses/old-fashioned/old-fashioned.svg",
+      "opaque": false,
+      "defaultLiquidY": 66,
+      "description": "Short wide rocks / old fashioned tumbler with heavy base. Also used for \"Rocks glass\".",
+      "aliases": [
+        "Old Fashioned",
+        "Rocks glass"
+      ],
+      "cocktails": [
+        "americano",
+        "bourbon-smash",
+        "bull-shot",
+        "carajillo",
+        "casino",
+        "enzoni",
+        "gin-sour",
+        "godmother",
+        "mezcal-margarita",
+        "mezcal-negroni",
+        "midori-sour",
+        "mudslide-shaken",
+        "navy-grog",
+        "negroni-sbagliato",
+        "negroni",
+        "oaxaca-old-fashioned",
+        "old-fashioned",
+        "orgasm",
+        "rabo-de-galo",
+        "rum-old-fashioned",
+        "rum-sour",
+        "spicy-margarita",
+        "stinger-modern",
+        "vodka-sour",
+        "whiskey-smash",
+        "white-negroni"
+      ]
+    },
+    {
+      "slug": "shot-glass",
+      "name": "Shot Glass",
+      "svg": "assets/svg/templates/glasses/shot-glass/shot-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 80,
+      "description": "Small tapered shot glass with thick base. Also used for \"Small glass\" (Coquito).",
+      "aliases": [
+        "Shot glass",
+        "Small glass"
+      ],
+      "cocktails": [
+        "baby-guinness",
+        "coquito",
+        "green-tea-shot",
+        "lemon-drop-shot",
+        "wsciekly-pies-mad-dog"
+      ]
+    },
+    {
+      "slug": "pint-glass",
+      "name": "Pint Glass",
+      "svg": "assets/svg/templates/glasses/pint-glass/pint-glass.svg",
+      "opaque": false,
+      "defaultLiquidY": 32,
+      "description": "Conical shaker pint glass.",
+      "aliases": [
+        "Pint glass"
+      ],
+      "cocktails": [
+        "shandy"
+      ]
+    },
+    {
+      "slug": "heatproof-mug",
+      "name": "Heatproof Mug",
+      "svg": "assets/svg/templates/glasses/heatproof-mug/heatproof-mug.svg",
+      "opaque": false,
+      "defaultLiquidY": 32,
+      "description": "Stemmed heat-proof glass mug (Irish coffee style) with handle on the right.",
+      "aliases": [
+        "Heatproof mug"
+      ],
+      "cocktails": [
+        "grzaniec-z-piwa-mulled-beer",
+        "hot-toddy",
+        "mulled-wine"
+      ]
+    },
+    {
+      "slug": "pitcher",
+      "name": "Pitcher",
+      "svg": "assets/svg/templates/glasses/pitcher/pitcher.svg",
+      "opaque": false,
+      "defaultLiquidY": 38,
+      "description": "Glass pitcher with spout on the left and handle on the right (pour direction: left).",
+      "aliases": [
+        "Pitcher"
+      ],
+      "cocktails": [
+        "lynchburg-lemonade-pitcher"
+      ]
+    },
+    {
+      "slug": "copper-mug",
+      "name": "Copper Mug",
+      "svg": "assets/svg/templates/glasses/copper-mug/copper-mug.svg",
+      "opaque": true,
+      "defaultLiquidY": null,
+      "description": "Hammered copper mule mug with handle on the right. Opaque: #liquid is the surface ellipse.",
+      "aliases": [
+        "Copper mug"
+      ],
+      "cocktails": [
+        "irish-mule",
+        "kentucky-mule",
+        "mexican-mule"
+      ]
+    },
+    {
+      "slug": "tiki-mug",
+      "name": "Tiki Mug",
+      "svg": "assets/svg/templates/glasses/tiki-mug/tiki-mug.svg",
+      "opaque": true,
+      "defaultLiquidY": null,
+      "description": "Tall ceramic tiki mug with a generic carved face. Also used for \"Tiki glass\". Opaque: #liquid is the surface ellipse.",
+      "aliases": [
+        "Tiki mug",
+        "Tiki glass"
+      ],
+      "cocktails": [
+        "iba-tiki",
+        "three-dots-and-a-dash"
+      ]
+    },
+    {
+      "slug": "tiki-bowl",
+      "name": "Tiki Bowl",
+      "svg": "assets/svg/templates/glasses/tiki-bowl/tiki-bowl.svg",
+      "opaque": true,
+      "defaultLiquidY": null,
+      "description": "Wide ceramic sharing bowl (e.g. Scorpion bowl). Opaque: #liquid is the surface ellipse.",
+      "aliases": [
+        "Tiki bowl or Highball"
+      ],
+      "cocktails": [
+        "scorpion"
+      ]
+    },
+    {
+      "slug": "clay-cup",
+      "name": "Clay Cup",
+      "svg": "assets/svg/templates/glasses/clay-cup/clay-cup.svg",
+      "opaque": true,
+      "defaultLiquidY": null,
+      "description": "Round-bellied terracotta cup (cantarito). Opaque: #liquid is the surface ellipse.",
+      "aliases": [
+        "Clay cup or Highball"
+      ],
+      "cocktails": [
+        "cantarito"
+      ]
+    }
+  ]
+}

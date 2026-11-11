@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lime Wheel">
+  <title>Lime Wheel</title>
+  <!-- GARNISH TEMPLATE: lime wheel, r=11, centre at origin. Lemon wheel: swap colours (rind #E8C21A / outline #B08F00 / flesh #F7E27A).
+       Copy the inner <g id="lime-wheel"> into a cocktail #garnish group and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       Geometry is drawn around origin (0,0). See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(3.5)">
+    <g id="lime-wheel">
+      <circle r="11" fill="#5E8F1F"/>
+      <circle r="9.6" fill="#F3F7D9"/>
+      <circle r="8.4" fill="#A8D45A"/>
+      <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#F3F7D9" stroke-width="1.1" stroke-linecap="round"/>
+      <circle r="1.4" fill="#F3F7D9"/>
+      <circle r="11" fill="none" stroke="#3F6B12" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

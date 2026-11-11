@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Banana Slice">
+  <title>Banana Slice</title>
+  <!-- GARNISH TEMPLATE: round banana slice, r=8, origin = centre. Slit onto the rim or floated on the drink.
+       Copy the inner <g id="banana-slice"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(5)">
+    <g id="banana-slice">
+      <circle r="8" fill="#FBF3D2" stroke="#CDB66A" stroke-width="1.5"/>
+      <circle r="5.6" fill="none" stroke="#EADCA0" stroke-width="1"/>
+      <g fill="#A88A4A"><circle cx="0" cy="-1.6" r="0.7"/><circle cx="1.5" cy="0.6" r="0.7"/><circle cx="-1.5" cy="0.6" r="0.7"/></g>
+    </g>
+  </g>
+</svg>

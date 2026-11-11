@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Shot Glass">
+  <title>Shot Glass</title>
+  <!-- GLASS TEMPLATE (placeholder): Small tapered shot glass with thick base. Also used for "Small glass" (Coquito).
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=106; default y=80), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="shot-glass-clip">
+      <path d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    
+  </g>
+  <path id="glass-bowl" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#shot-glass-clip)">
+    <rect id="liquid" x="0" y="80" width="128" height="26" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="80" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M51 78 H55 L54 104 H52 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M49 106 H79" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+  <g id="garnish"/>
+</svg>

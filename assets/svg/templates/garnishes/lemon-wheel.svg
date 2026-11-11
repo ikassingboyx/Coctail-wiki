@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lemon Wheel">
+  <title>Lemon Wheel</title>
+  <!-- GARNISH TEMPLATE: lemon wheel, r=11, origin = centre. Usually slit onto the rim, behind #glass-outline.
+       Copy the inner <g id="lemon-wheel"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(3.5)">
+    <g id="lemon-wheel">
+      <circle r="11" fill="#E8C21A"/>
+      <circle r="9.6" fill="#FFF8D6"/>
+      <circle r="8.4" fill="#F7E27A"/>
+      <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+      <circle r="1.4" fill="#FFF8D6"/>
+      <circle r="11" fill="none" stroke="#B08F00" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

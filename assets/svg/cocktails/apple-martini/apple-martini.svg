@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Apple Martini">
+  <title>Apple Martini</title>
+  <!-- Built from templates/glasses/martini-glass. Shaken vodka, sour apple liqueur, lemon: bright apple green with thin shaken froth; garnish: green apple slice slit onto the rim (templates/garnishes/green-apple-slice), behind #glass-outline so the rim cuts it. -->
+  <defs>
+    <clipPath id="apple-martini-clip">
+      <path d="M22 22 H106 L66 70 H62 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="26" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62.25" y="69" width="3.5" height="45" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M22 22 H106 L66 70 H62 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#apple-martini-clip)">
+    <rect id="liquid" x="0" y="30" width="128" height="98" fill="#9ED23F"/>
+    <rect id="liquid-surface" x="0" y="30" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="30" width="128" height="2.5" fill="#D7EFA6"/>
+    <path id="glass-highlight" d="M33 28 L56 56 L59 53 L39 28 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="garnish">
+    <g transform="translate(99 26) rotate(14)">
+      <path d="M-12 0 C-12 -8 -7 -12 0 -12 C7 -12 12 -8 12 0 Z" fill="#F6F2D0"/>
+      <path d="M-5 0 C-5 -5 -2.5 -7 0 -7 C2.5 -7 5 -5 5 0" fill="none" stroke="#E2D9A6" stroke-width="1"/>
+      <ellipse cx="-2.2" cy="-3.2" rx="1.1" ry="1.9" transform="rotate(-15 -2.2 -3.2)" fill="#5A3A1A"/>
+      <ellipse cx="2.2" cy="-3.2" rx="1.1" ry="1.9" transform="rotate(15 2.2 -3.2)" fill="#5A3A1A"/>
+      <path d="M-12 0 C-12 -8 -7 -12 0 -12 C7 -12 12 -8 12 0 Z" fill="none" stroke="#5E9E22" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-12.5 0 H12.5" stroke="#B9AE73" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M22 22 H106 L66 70 H62 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

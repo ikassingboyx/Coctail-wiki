@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Margarita Glass">
+  <title>Margarita Glass</title>
+  <!-- GLASS TEMPLATE (placeholder): Stepped margarita glass: wide upper bowl over a small lower bowl.
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=128; default y=32), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="margarita-glass-clip">
+      <path d="M16 26 H112 C112 40 94 44 80 48 C74 50 72 54 72 60 C72 70 68 76 64 76 C60 76 56 70 56 60 C56 54 54 50 48 48 C34 44 16 40 16 26 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="75" width="4" height="39" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M16 26 H112 C112 40 94 44 80 48 C74 50 72 54 72 60 C72 70 68 76 64 76 C60 76 56 70 56 60 C56 54 54 50 48 48 C34 44 16 40 16 26 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#margarita-glass-clip)">
+    <rect id="liquid" x="0" y="32" width="128" height="96" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="32" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M26 32 C30 38 38 41 46 43 L47 40 C40 38 34 36 32 32 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M16 26 H112 C112 40 94 44 80 48 C74 50 72 54 72 60 C72 70 68 76 64 76 C60 76 56 70 56 60 C56 54 54 50 48 48 C34 44 16 40 16 26 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  
+  <g id="garnish"/>
+</svg>

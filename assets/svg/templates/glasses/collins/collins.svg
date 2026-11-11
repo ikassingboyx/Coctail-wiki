@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Collins">
+  <title>Collins</title>
+  <!-- GLASS TEMPLATE (placeholder): Narrow, very tall Collins glass.
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=108; default y=14), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="collins-clip">
+      <path d="M44 4 H84 L83 115 C83 117 82 118 80 118 H48 C46 118 45 117 45 115 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    
+  </g>
+  <path id="glass-bowl" d="M44 4 H84 L83 115 C83 117 82 118 80 118 H48 C46 118 45 117 45 115 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#collins-clip)">
+    <rect id="liquid" x="0" y="14" width="128" height="94" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="14" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M50 12 H54 V104 H50 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M44 4 H84 L83 115 C83 117 82 118 80 118 H48 C46 118 45 117 45 115 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M45.2 108 H82.8" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+  <g id="garnish"/>
+</svg>
