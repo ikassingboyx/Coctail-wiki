@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Green Tea Shot">
+  <title>Green Tea Shot</title>
+  <!-- Built from templates/glasses/shot-glass. Shaken Irish whiskey, peach schnapps, sweet & sour, topped with a splash of lemon-lime soda: hazy green-tea yellow with a thin fizzy froth. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="green-tea-shot-clip">
+      <path d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#green-tea-shot-clip)">
+    <rect id="liquid" x="0" y="80" width="128" height="26" fill="#C9C25E"/>
+    <rect id="liquid-surface" x="0" y="80" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="80" width="128" height="2" fill="#E4E0A6"/>
+    <path id="glass-highlight" d="M51 78 H55 L54 104 H52 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M49 106 H79" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

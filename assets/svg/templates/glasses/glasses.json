@@ -222,7 +222,7 @@
       "name": "Highball",
       "svg": "assets/svg/templates/glasses/highball/highball.svg",
       "opaque": false,
-      "defaultLiquidY": 26,
+      "defaultLiquidY": 38,
       "description": "Straight tall tumbler with a thick base.",
       "aliases": [
         "Highball"
@@ -265,7 +265,7 @@
       "name": "Collins",
       "svg": "assets/svg/templates/glasses/collins/collins.svg",
       "opaque": false,
-      "defaultLiquidY": 14,
+      "defaultLiquidY": 30,
       "description": "Narrow, very tall Collins glass.",
       "aliases": [
         "Collins"

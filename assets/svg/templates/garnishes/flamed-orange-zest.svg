@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Flamed Orange Zest">
+  <title>Flamed Orange Zest</title>
+  <!-- GARNISH TEMPLATE: strip of orange peel caramelised by flaming (~26 x 10): deeper orange with scorched brown edge and char spots; same shape as orange-zest. Drape over the rim.
+       Copy the inner <g id="flamed-orange-zest"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(3.6)">
+    <g id="flamed-orange-zest">
+      <path d="M-13 -2 C-6 -6.5 4 -5.5 13 -1 C12.6 1.6 11.6 3 10 3.2 C3 0.2 -5 0.8 -12 4.2 C-13.2 2.4 -13.4 0 -13 -2 Z" fill="#E0761C" stroke="#5E300C" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M-11.4 3 C-5 0.2 3 -0.6 9.6 2" fill="none" stroke="#F6D9A8" stroke-width="1.3" stroke-linecap="round"/>
+      <g fill="#6E3A10"><circle cx="-8" cy="-1.5" r="0.6"/><circle cx="-3" cy="-2.6" r="0.6"/><circle cx="2" cy="-2.4" r="0.6"/><circle cx="7" cy="-1.4" r="0.6"/><circle cx="-5" cy="0.4" r="0.5"/><circle cx="4.5" cy="-0.2" r="0.5"/></g>
+    </g>
+  </g>
+</svg>

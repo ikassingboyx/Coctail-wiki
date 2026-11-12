@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Melon Ball">
+  <title>Melon Ball</title>
+  <!-- GARNISH TEMPLATE: scooped honeydew melon ball (r5) with a scoop-texture of tiny pits; origin = centre. Spear on a pick or drop into the drink.
+       Copy the inner <g id="melon-ball"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(7)">
+    <g id="melon-ball">
+      <circle r="5" fill="#C9E893" stroke="#7FA040" stroke-width="1.1"/>
+      <g fill="#A9CF6E" opacity="0.8"><circle cx="1.6" cy="1.8" r="0.5"/><circle cx="-1.8" cy="2.2" r="0.45"/><circle cx="2.8" cy="-1" r="0.45"/><circle cx="0" cy="3.4" r="0.4"/><circle cx="-3" cy="0" r="0.4"/></g>
+      <ellipse cx="-1.8" cy="-2" rx="1.3" ry="1.9" transform="rotate(-30 -1.8 -2)" fill="#FFFFFF" opacity="0.65"/>
+    </g>
+  </g>
+</svg>

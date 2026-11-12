@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Clove">
+  <title>Clove</title>
+  <!-- GARNISH TEMPLATE: whole clove seen head-on (~3.6 across), origin = centre. Stud citrus wheels with 3-5 of them.
+       Copy the inner <g id="clove"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(14)">
+    <g id="clove">
+      <path d="M0 -1.8 L0.7 -0.7 L1.8 0 L0.7 0.7 L0 1.8 L-0.7 0.7 L-1.8 0 L-0.7 -0.7 Z" fill="#5A2E14" stroke="#2E160A" stroke-width="0.4" stroke-linejoin="round"/>
+      <circle r="0.7" fill="#8A4E26"/>
+    </g>
+  </g>
+</svg>

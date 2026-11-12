@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cocktail Onions on a Pick">
+  <title>Cocktail Onions on a Pick</title>
+  <!-- GARNISH TEMPLATE: three pearl onions on a cocktail pick (same angle and origin as olive-pick: origin = lowest onion centre). Use for "cocktail onions".
+       Copy the inner <g id="onions-pick"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 80) scale(2.2)">
+    <g id="onions-pick">
+      <path d="M-3 6 L17 -34" stroke="#A0703F" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="17" cy="-34" r="2.2" fill="#C1121F" stroke="#7F0A14" stroke-width="1"/>
+      <g transform="translate(10 -20) rotate(-27) scale(1.05)">
+        <circle r="4.6" fill="#F4F1E0" stroke="#A9A07A" stroke-width="1"/>
+        <path d="M-2.6 -3.4 C-4 -1 -4 1.4 -2.6 3.6 M0 -4.4 C-1 -1.5 -1 1.5 0 4.4 M2.6 -3.4 C3.8 -1 3.8 1.4 2.6 3.6" fill="none" stroke="#D9D2B2" stroke-width="0.6"/>
+        <path d="M0 -4.6 L0.4 -6.2" stroke="#A9A07A" stroke-width="0.9" stroke-linecap="round"/>
+        <ellipse cx="-1.6" cy="-1.6" rx="1" ry="1.6" transform="rotate(-30 -1.6 -1.6)" fill="#FFFFFF" opacity="0.8"/>
+      </g>
+      <g transform="translate(5 -10) rotate(-27) scale(1.05)">
+        <circle r="4.6" fill="#F4F1E0" stroke="#A9A07A" stroke-width="1"/>
+        <path d="M-2.6 -3.4 C-4 -1 -4 1.4 -2.6 3.6 M0 -4.4 C-1 -1.5 -1 1.5 0 4.4 M2.6 -3.4 C3.8 -1 3.8 1.4 2.6 3.6" fill="none" stroke="#D9D2B2" stroke-width="0.6"/>
+        <path d="M0 -4.6 L0.4 -6.2" stroke="#A9A07A" stroke-width="0.9" stroke-linecap="round"/>
+        <ellipse cx="-1.6" cy="-1.6" rx="1" ry="1.6" transform="rotate(-30 -1.6 -1.6)" fill="#FFFFFF" opacity="0.8"/>
+      </g>
+      <g transform="translate(0 0) rotate(-27) scale(1.05)">
+        <circle r="4.6" fill="#F4F1E0" stroke="#A9A07A" stroke-width="1"/>
+        <path d="M-2.6 -3.4 C-4 -1 -4 1.4 -2.6 3.6 M0 -4.4 C-1 -1.5 -1 1.5 0 4.4 M2.6 -3.4 C3.8 -1 3.8 1.4 2.6 3.6" fill="none" stroke="#D9D2B2" stroke-width="0.6"/>
+        <path d="M0 -4.6 L0.4 -6.2" stroke="#A9A07A" stroke-width="0.9" stroke-linecap="round"/>
+        <ellipse cx="-1.6" cy="-1.6" rx="1" ry="1.6" transform="rotate(-30 -1.6 -1.6)" fill="#FFFFFF" opacity="0.8"/>
+      </g>
+    </g>
+  </g>
+</svg>

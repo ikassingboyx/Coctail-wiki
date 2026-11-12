@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Mint Leaf">
+  <title>Mint Leaf</title>
+  <!-- GARNISH TEMPLATE: single mint leaf (~16 x 9) with a short stem pointing left; origin = leaf centre. Float it on the drink (squash y to ~0.6 to lie flat).
+       Copy the inner <g id="mint-leaf"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(5)">
+    <g id="mint-leaf">
+      <path d="M-8 0 C-5 -5 3 -5.5 8 0 C3 5.5 -5 5 -8 0 Z" fill="#3FA34D" stroke="#23692E" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M-10 0.6 L-8 0 H6.5 M-4 0 L-2 -3 M0 0 L2 -3.2 M3.5 0 L5 -2.4 M-4 0 L-2 3 M0 0 L2 3.2 M3.5 0 L5 2.4" fill="none" stroke="#23692E" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+    </g>
+  </g>
+</svg>

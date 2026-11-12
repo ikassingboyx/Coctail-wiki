@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lemon Wedge">
+  <title>Lemon Wedge</title>
+  <!-- GARNISH TEMPLATE: wedge cut from a lemon wheel: tip at origin (where the rim slit goes), rind on the outer arc, points up (-y), r=13. Same shape as lime-wedge. Slit onto the rim.
+       Copy the inner <g id="lemon-wedge"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 100) scale(5)">
+    <g id="lemon-wedge">
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="#E8C21A"/>
+      <path d="M0 0 L-9.01 -7.30 A11.6 11.6 0 0 1 9.01 -7.30 Z" fill="#FFF8D6"/>
+      <path d="M0 0 L-8.00 -6.95 A10.6 10.6 0 0 1 8.00 -6.95 Z" fill="#F6E36A"/>
+      <path d="M0 0 L-4.54 -8.91 M0 0 L0.00 -10.00 M0 0 L4.54 -8.91" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="none" stroke="#A88A00" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

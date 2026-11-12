@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cinnamon Stick">
+  <title>Cinnamon Stick</title>
+  <!-- GARNISH TEMPLATE: cinnamon quill (~5 x 34), vertical, origin = centre: rolled bark with seam lines and curled ends. Stand it in the drink (draw the part inside a clear glass veiled).
+       Copy the inner <g id="cinnamon-stick"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(3)">
+    <g id="cinnamon-stick">
+      <rect x="-2.6" y="-17" width="5.2" height="34" rx="1.6" fill="#9A5228" stroke="#5E2E12" stroke-width="1"/>
+      <path d="M-0.6 -16 V16" stroke="#C07040" stroke-width="1" opacity="0.8"/>
+      <path d="M1.4 -15 V15" stroke="#6E3816" stroke-width="0.6" opacity="0.8"/>
+      <path d="M-2 -10 H2 M-2 -2 H2 M-2 7 H2" stroke="#6E3816" stroke-width="0.5" opacity="0.6"/>
+      <ellipse cx="0" cy="-17" rx="2.6" ry="1.1" fill="#7A3E1A" stroke="#5E2E12" stroke-width="0.6"/>
+      <path d="M-1.4 -17 C-0.6 -17.8 1 -17.6 1 -16.8" fill="none" stroke="#C07040" stroke-width="0.6"/>
+    </g>
+  </g>
+</svg>

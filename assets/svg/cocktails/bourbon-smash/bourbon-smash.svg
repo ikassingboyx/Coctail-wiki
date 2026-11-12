@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Bourbon Smash">
+  <title>Bourbon Smash</title>
+  <!-- Built from templates/glasses/old-fashioned. Bourbon, lemon, sugar, muddled blackberries and mint, double-strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: berry-tinted amber; garnish: mint sprig standing in the ice (templates/garnishes/mint-sprig) and blackberries on the ice mound (templates/garnishes/blackberry). -->
+  <defs>
+    <clipPath id="bourbon-smash-clip">
+      <path d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z"/>
+    </clipPath>
+    <clipPath id="bourbon-smash-mound-clip">
+      <path d="M30 54 C34 46 48 42 64 42 C80 42 94 46 98 54 Z"/>
+    </clipPath>
+    <g id="bourbon-smash-ice-chip">
+      <path d="M-3.6 -2.4 L2.4 -3.3 L3.7 1.6 L-1.2 3.3 L-3.8 0.8 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#9FC3D6" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M-2.4 -1.6 L1 -2.2" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#bourbon-smash-clip)">
+    <rect id="liquid" x="0" y="57" width="128" height="47" fill="#8E3B4A"/>
+    <rect id="liquid-surface" x="0" y="57" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice">
+      <use href="#bourbon-smash-ice-chip" transform="translate(29.7 52.3) rotate(32) scale(1.05)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(38.4 50.8) rotate(333) scale(1.10)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(44.8 51.0) rotate(199) scale(1.12)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(54.1 49.2) rotate(228) scale(1.06)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(61.7 51.3) rotate(52) scale(1.31)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(66.3 49.3) rotate(277) scale(0.95)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(76.8 51.7) rotate(216) scale(1.24)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(82.9 51.9) rotate(253) scale(1.17)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(89.6 51.6) rotate(235) scale(1.33)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(99.1 50.7) rotate(284) scale(1.32)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(33.3 57.8) rotate(151) scale(1.00)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(41.5 58.1) rotate(256) scale(1.32)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(49.2 58.5) rotate(343) scale(1.03)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(56.1 59.0) rotate(255) scale(1.29)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(64.3 57.6) rotate(17) scale(1.14)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(72.6 56.9) rotate(340) scale(1.02)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(79.3 58.0) rotate(345) scale(1.25)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(85.0 57.9) rotate(55) scale(1.26)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(94.0 56.9) rotate(250) scale(1.24)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(30.9 62.9) rotate(314) scale(1.19)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(38.0 62.4) rotate(257) scale(1.04)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(44.0 62.5) rotate(280) scale(1.04)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(53.2 65.2) rotate(295) scale(1.09)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(62.1 64.2) rotate(311) scale(1.33)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(66.2 64.6) rotate(262) scale(1.27)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(75.5 63.8) rotate(218) scale(1.33)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(82.7 63.1) rotate(283) scale(1.03)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(90.2 63.5) rotate(182) scale(1.12)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(95.8 63.7) rotate(313) scale(1.08)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(35.1 71.0) rotate(325) scale(1.02)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(42.4 71.2) rotate(282) scale(1.27)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(50.6 69.0) rotate(344) scale(0.98)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(58.2 69.7) rotate(143) scale(1.05)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(62.9 70.3) rotate(176) scale(1.07)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(70.5 69.0) rotate(86) scale(1.21)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(79.6 69.1) rotate(359) scale(1.08)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(86.4 68.2) rotate(197) scale(1.09)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(95.0 69.0) rotate(129) scale(1.31)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(31.0 75.1) rotate(310) scale(1.12)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(40.1 75.2) rotate(203) scale(1.01)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(46.6 74.9) rotate(259) scale(1.22)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(53.4 75.2) rotate(322) scale(1.27)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(60.7 75.2) rotate(332) scale(0.96)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(68.6 77.3) rotate(337) scale(1.20)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(73.8 75.4) rotate(108) scale(1.30)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(82.1 77.5) rotate(158) scale(1.32)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(89.5 74.9) rotate(289) scale(1.05)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(95.8 77.5) rotate(19) scale(1.19)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(33.7 83.9) rotate(235) scale(1.02)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(43.4 84.2) rotate(318) scale(1.15)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(49.1 81.9) rotate(105) scale(1.18)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(58.3 82.8) rotate(252) scale(0.99)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(64.9 81.7) rotate(255) scale(0.96)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(72.1 82.1) rotate(144) scale(0.96)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(78.0 81.8) rotate(288) scale(1.26)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(85.9 81.4) rotate(345) scale(0.99)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(93.5 82.6) rotate(351) scale(1.16)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(32.0 88.9) rotate(33) scale(1.24)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(36.9 87.6) rotate(275) scale(1.04)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(46.7 89.1) rotate(130) scale(1.10)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(52.6 88.0) rotate(309) scale(1.26)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(61.4 88.7) rotate(296) scale(1.17)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(66.6 87.1) rotate(37) scale(1.10)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(77.2 87.5) rotate(64) scale(1.09)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(83.2 89.8) rotate(193) scale(0.98)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(90.4 89.0) rotate(136) scale(1.10)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(96.9 88.9) rotate(58) scale(1.13)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(33.9 96.1) rotate(151) scale(0.95)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(42.7 93.6) rotate(58) scale(1.28)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(50.5 93.9) rotate(300) scale(1.12)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(55.5 93.8) rotate(123) scale(1.01)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(65.5 94.8) rotate(193) scale(1.27)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(71.9 96.2) rotate(281) scale(1.05)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(79.0 93.6) rotate(333) scale(1.08)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(84.8 96.1) rotate(151) scale(1.24)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(93.3 94.6) rotate(204) scale(0.98)"/>
+    </g>
+    <path id="glass-highlight" d="M38 62 H43 V104 H39 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="garnish-mint">
+    <g transform="translate(72 52) scale(0.85)">
+      <path d="M0 0 C-1 -12 1 -24 0 -34" fill="none" stroke="#4E7F2A" stroke-width="2" stroke-linecap="round"/>
+      <g fill="#3FA34D" stroke="#23692E" stroke-width="1.3">
+        <ellipse cx="-7" cy="-12" rx="7.5" ry="4.2" transform="rotate(-25 -7 -12)"/>
+        <ellipse cx="7" cy="-17" rx="7.5" ry="4.2" transform="rotate(25 7 -17)"/>
+        <ellipse cx="-6" cy="-26" rx="6.5" ry="3.8" transform="rotate(-40 -6 -26)"/>
+        <ellipse cx="6" cy="-30" rx="6" ry="3.5" transform="rotate(40 6 -30)"/>
+        <ellipse cx="0" cy="-37" rx="3.4" ry="6"/>
+      </g>
+      <path d="M-1 -11 L-12 -14 M1 -16 L12 -19 M-1 -25 L-10 -29 M1 -29 L10 -33 M0 -32 V-41" stroke="#23692E" stroke-width="0.8" stroke-linecap="round" opacity="0.7"/>
+    </g>
+  </g>
+  <g id="ice-mound">
+    <path d="M30 54 C34 46 48 42 64 42 C80 42 94 46 98 54 Z" fill="#E8F2F7"/>
+    <g clip-path="url(#bourbon-smash-mound-clip)">
+      <use href="#bourbon-smash-ice-chip" transform="translate(31.6 42.6) rotate(28) scale(0.99)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(35.5 39.8) rotate(342) scale(1.29)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(41.1 40.0) rotate(18) scale(1.18)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(46.8 40.8) rotate(201) scale(1.27)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(55.3 41.0) rotate(190) scale(1.17)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(59.8 40.2) rotate(18) scale(1.30)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(65.5 42.6) rotate(194) scale(1.12)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(73.4 39.8) rotate(90) scale(1.04)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(76.3 40.4) rotate(69) scale(1.15)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(83.5 41.0) rotate(286) scale(1.02)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(91.4 42.1) rotate(268) scale(1.31)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(96.9 42.0) rotate(181) scale(1.09)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(34.3 45.9) rotate(204) scale(1.24)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(38.9 46.2) rotate(250) scale(1.06)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(45.0 46.2) rotate(181) scale(1.21)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(50.8 47.6) rotate(179) scale(1.18)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(58.5 46.9) rotate(249) scale(1.21)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(64.6 47.2) rotate(85) scale(1.30)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(69.4 47.1) rotate(245) scale(1.07)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(76.6 46.8) rotate(258) scale(1.17)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(81.0 46.5) rotate(208) scale(1.07)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(85.9 46.1) rotate(350) scale(1.20)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(91.5 47.3) rotate(4) scale(1.31)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(97.9 47.0) rotate(30) scale(1.18)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(28.4 51.5) rotate(349) scale(1.30)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(34.6 51.3) rotate(136) scale(1.05)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(41.0 52.6) rotate(216) scale(1.31)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(48.9 49.6) rotate(184) scale(1.02)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(54.6 49.7) rotate(34) scale(0.96)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(60.8 49.5) rotate(130) scale(1.00)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(67.6 52.0) rotate(267) scale(1.23)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(71.6 49.6) rotate(126) scale(1.01)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(76.3 50.6) rotate(315) scale(1.20)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(84.9 50.4) rotate(250) scale(0.96)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(89.8 52.2) rotate(23) scale(1.31)"/>
+      <use href="#bourbon-smash-ice-chip" transform="translate(96.9 52.5) rotate(78) scale(1.14)"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M33.5 104 H94.5" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+  <g id="garnish-front">
+    <g transform="translate(52 43) rotate(-20) scale(0.8)">
+      <ellipse cx="0" cy="1.6" rx="4.6" ry="7.2" fill="#2E0F33"/>
+      <g fill="#3B1640" stroke="#1E0A22" stroke-width="0.5"><circle cx="-1.6" cy="-4.6" r="1.75"/><circle cx="1.6" cy="-4.6" r="1.75"/><circle cx="-3" cy="-2" r="1.75"/><circle cx="0" cy="-2.2" r="1.75"/><circle cx="3" cy="-2" r="1.75"/><circle cx="-3.2" cy="0.7" r="1.75"/><circle cx="-0.1" cy="0.5" r="1.75"/><circle cx="3" cy="0.7" r="1.75"/><circle cx="-2.6" cy="3.3" r="1.75"/><circle cx="0.4" cy="3.2" r="1.75"/><circle cx="3" cy="3.3" r="1.75"/><circle cx="-1.3" cy="5.8" r="1.75"/><circle cx="1.6" cy="5.8" r="1.75"/><circle cx="0.2" cy="8" r="1.75"/></g>
+      <g fill="#FFFFFF" opacity="0.5"><circle cx="-2.2" cy="-5.199999999999999" r="0.4"/><circle cx="1.0" cy="-5.199999999999999" r="0.4"/><circle cx="-3.6" cy="-2.6" r="0.4"/><circle cx="-0.6" cy="-2.8000000000000003" r="0.4"/><circle cx="2.4" cy="-2.6" r="0.4"/><circle cx="-3.8000000000000003" cy="0.09999999999999998" r="0.4"/><circle cx="-0.7" cy="-0.09999999999999998" r="0.4"/><circle cx="2.4" cy="0.09999999999999998" r="0.4"/><circle cx="-3.2" cy="2.6999999999999997" r="0.4"/><circle cx="-0.19999999999999996" cy="2.6" r="0.4"/><circle cx="2.4" cy="2.6999999999999997" r="0.4"/><circle cx="-1.9" cy="5.2" r="0.4"/><circle cx="1.0" cy="5.2" r="0.4"/><circle cx="-0.39999999999999997" cy="7.4" r="0.4"/></g>
+      <path d="M-2.4 -6.2 L0 -7.4 L2.4 -6.2 L0 -5.6 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M0 -7 L0.5 -9.4" stroke="#6B4A1A" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(60 41) rotate(15) scale(0.8)">
+      <ellipse cx="0" cy="1.6" rx="4.6" ry="7.2" fill="#2E0F33"/>
+      <g fill="#3B1640" stroke="#1E0A22" stroke-width="0.5"><circle cx="-1.6" cy="-4.6" r="1.75"/><circle cx="1.6" cy="-4.6" r="1.75"/><circle cx="-3" cy="-2" r="1.75"/><circle cx="0" cy="-2.2" r="1.75"/><circle cx="3" cy="-2" r="1.75"/><circle cx="-3.2" cy="0.7" r="1.75"/><circle cx="-0.1" cy="0.5" r="1.75"/><circle cx="3" cy="0.7" r="1.75"/><circle cx="-2.6" cy="3.3" r="1.75"/><circle cx="0.4" cy="3.2" r="1.75"/><circle cx="3" cy="3.3" r="1.75"/><circle cx="-1.3" cy="5.8" r="1.75"/><circle cx="1.6" cy="5.8" r="1.75"/><circle cx="0.2" cy="8" r="1.75"/></g>
+      <g fill="#FFFFFF" opacity="0.5"><circle cx="-2.2" cy="-5.199999999999999" r="0.4"/><circle cx="1.0" cy="-5.199999999999999" r="0.4"/><circle cx="-3.6" cy="-2.6" r="0.4"/><circle cx="-0.6" cy="-2.8000000000000003" r="0.4"/><circle cx="2.4" cy="-2.6" r="0.4"/><circle cx="-3.8000000000000003" cy="0.09999999999999998" r="0.4"/><circle cx="-0.7" cy="-0.09999999999999998" r="0.4"/><circle cx="2.4" cy="0.09999999999999998" r="0.4"/><circle cx="-3.2" cy="2.6999999999999997" r="0.4"/><circle cx="-0.19999999999999996" cy="2.6" r="0.4"/><circle cx="2.4" cy="2.6999999999999997" r="0.4"/><circle cx="-1.9" cy="5.2" r="0.4"/><circle cx="1.0" cy="5.2" r="0.4"/><circle cx="-0.39999999999999997" cy="7.4" r="0.4"/></g>
+      <path d="M-2.4 -6.2 L0 -7.4 L2.4 -6.2 L0 -5.6 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M0 -7 L0.5 -9.4" stroke="#6B4A1A" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(86 46) rotate(10) scale(0.75)">
+      <ellipse cx="0" cy="1.6" rx="4.6" ry="7.2" fill="#2E0F33"/>
+      <g fill="#3B1640" stroke="#1E0A22" stroke-width="0.5"><circle cx="-1.6" cy="-4.6" r="1.75"/><circle cx="1.6" cy="-4.6" r="1.75"/><circle cx="-3" cy="-2" r="1.75"/><circle cx="0" cy="-2.2" r="1.75"/><circle cx="3" cy="-2" r="1.75"/><circle cx="-3.2" cy="0.7" r="1.75"/><circle cx="-0.1" cy="0.5" r="1.75"/><circle cx="3" cy="0.7" r="1.75"/><circle cx="-2.6" cy="3.3" r="1.75"/><circle cx="0.4" cy="3.2" r="1.75"/><circle cx="3" cy="3.3" r="1.75"/><circle cx="-1.3" cy="5.8" r="1.75"/><circle cx="1.6" cy="5.8" r="1.75"/><circle cx="0.2" cy="8" r="1.75"/></g>
+      <g fill="#FFFFFF" opacity="0.5"><circle cx="-2.2" cy="-5.199999999999999" r="0.4"/><circle cx="1.0" cy="-5.199999999999999" r="0.4"/><circle cx="-3.6" cy="-2.6" r="0.4"/><circle cx="-0.6" cy="-2.8000000000000003" r="0.4"/><circle cx="2.4" cy="-2.6" r="0.4"/><circle cx="-3.8000000000000003" cy="0.09999999999999998" r="0.4"/><circle cx="-0.7" cy="-0.09999999999999998" r="0.4"/><circle cx="2.4" cy="0.09999999999999998" r="0.4"/><circle cx="-3.2" cy="2.6999999999999997" r="0.4"/><circle cx="-0.19999999999999996" cy="2.6" r="0.4"/><circle cx="2.4" cy="2.6999999999999997" r="0.4"/><circle cx="-1.9" cy="5.2" r="0.4"/><circle cx="1.0" cy="5.2" r="0.4"/><circle cx="-0.39999999999999997" cy="7.4" r="0.4"/></g>
+      <path d="M-2.4 -6.2 L0 -7.4 L2.4 -6.2 L0 -5.6 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M0 -7 L0.5 -9.4" stroke="#6B4A1A" stroke-width="1" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

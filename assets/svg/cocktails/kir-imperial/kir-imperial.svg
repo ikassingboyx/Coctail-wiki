@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Kir Imperial">
+  <title>Kir Imperial</title>
+  <!-- Built from templates/glasses/champagne-flute. Raspberry liqueur topped with Champagne: bubbly rosy pink, deeper at the bottom of the flute; garnish: raspberry dropped into the glass, resting at the bottom (templates/garnishes/raspberry), veiled. -->
+  <defs>
+    <clipPath id="kir-imperial-clip">
+      <path d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="18" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#kir-imperial-clip)">
+    <rect id="liquid" x="0" y="18" width="128" height="110" fill="#E07A8C"/>
+    <rect id="liquid-surface" x="0" y="18" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="0" y="48" width="128" height="20" fill="#B83A58" opacity="0.5"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="58" cy="28" r="0.8"/><circle cx="68" cy="34" r="0.9"/><circle cx="62" cy="42" r="0.7"/><circle cx="70" cy="22" r="0.7"/><circle cx="57" cy="48" r="0.7"/><circle cx="66" cy="50" r="0.8"/></g>
+    <g id="ice"></g>
+    <g id="garnish-in-glass">
+      <g transform="translate(64 59) scale(0.75)">
+        <ellipse cx="0" cy="0.6" rx="5.2" ry="6.2" fill="#A3152E"/>
+        <g fill="#D8314C" stroke="#8C1027" stroke-width="0.5"><circle cx="-2.6" cy="-3" r="1.75"/><circle cx="0" cy="-3.4" r="1.75"/><circle cx="2.6" cy="-3" r="1.75"/><circle cx="-3.6" cy="-0.4" r="1.75"/><circle cx="-1.2" cy="-0.6" r="1.75"/><circle cx="1.2" cy="-0.6" r="1.75"/><circle cx="3.6" cy="-0.4" r="1.75"/><circle cx="-3.2" cy="2.2" r="1.75"/><circle cx="-0.6" cy="2" r="1.75"/><circle cx="2" cy="2.1" r="1.75"/><circle cx="-1.8" cy="4.5" r="1.75"/><circle cx="0.8" cy="4.5" r="1.75"/><circle cx="3.2" cy="2.6" r="1.75"/></g>
+        <g fill="#FFFFFF" opacity="0.5"><circle cx="-3.2" cy="-3.6" r="0.4"/><circle cx="-0.6" cy="-4.0" r="0.4"/><circle cx="2.0" cy="-3.6" r="0.4"/><circle cx="-4.2" cy="-1.0" r="0.4"/><circle cx="-1.7999999999999998" cy="-1.2" r="0.4"/><circle cx="0.6" cy="-1.2" r="0.4"/><circle cx="3.0" cy="-1.0" r="0.4"/><circle cx="-3.8000000000000003" cy="1.6" r="0.4"/><circle cx="-1.2" cy="1.4" r="0.4"/><circle cx="1.4" cy="1.5" r="0.4"/><circle cx="-2.4" cy="3.9" r="0.4"/><circle cx="0.20000000000000007" cy="3.9" r="0.4"/><circle cx="2.6" cy="2.0" r="0.4"/></g>
+        <ellipse cx="0" cy="-5.2" rx="2" ry="0.9" fill="#6E0B1C"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="19" width="128" height="109" fill="#E07A8C" opacity="0.35"/>
+    <path id="glass-highlight" d="M54 14 C53 34 54 50 58 58 L60 56 C57 48 57 34 58 14 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

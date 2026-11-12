@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Lynchburg Lemonade (Pitcher)">
+  <title>Lynchburg Lemonade (Pitcher)</title>
+  <!-- Built from templates/glasses/pitcher. Tennessee whiskey, triple sec, lemon, ice, topped with lemon-lime soda: pale amber lemonade with bubbles, the pitcher full of overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wheels floating among the ice (templates/garnishes/lemon-wheel), veiled. -->
+  <defs>
+    <clipPath id="lynchburg-lemonade-pitcher-clip">
+      <path d="M22 14 C27 17 31 20 34 22 H90 L87 112 C87 116 84 118 80 118 H42 C38 118 35 116 35 112 L33 32 C30 26 26 20 22 14 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <path d="M89 34 C108 34 110 42 110 64 C110 88 106 96 87 96" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+    <path d="M89 34 C108 34 110 42 110 64 C110 88 106 96 87 96" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path id="glass-bowl" d="M22 14 C27 17 31 20 34 22 H90 L87 112 C87 116 84 118 80 118 H42 C38 118 35 116 35 112 L33 32 C30 26 26 20 22 14 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#lynchburg-lemonade-pitcher-clip)">
+    <rect id="liquid" x="0" y="38" width="128" height="90" fill="#E8C676"/>
+    <rect id="liquid-surface" x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="42" cy="50" r="1"/><circle cx="86" cy="56" r="0.9"/><circle cx="52" cy="84" r="0.8"/><circle cx="84" cy="96" r="1"/><circle cx="64" cy="112" r="0.8"/><circle cx="70" cy="42" r="0.9"/></g>
+    <g id="ice">
+      <g transform="translate(48 46) rotate(8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(64 45) rotate(-6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(80 47) rotate(10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(44 60) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.44" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(58 61) rotate(6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.44" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(74 60) rotate(-4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.44" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(50 75) rotate(10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(66 76) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(80 74) rotate(5) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(45 90) rotate(-5) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.51" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(60 91) rotate(8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.51" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(76 90) rotate(-10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.51" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(52 106) rotate(6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(68 107) rotate(-4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(81 105) rotate(9) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+    <g id="garnish-in-glass">
+      <g transform="translate(54 50) scale(0.95)">
+        <circle r="11" fill="#E8C21A"/>
+        <circle r="9.6" fill="#FFF8D6"/>
+        <circle r="8.4" fill="#F7E27A"/>
+        <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+        <circle r="1.4" fill="#FFF8D6"/>
+        <circle r="11" fill="none" stroke="#B08F00" stroke-width="1.6"/>
+      </g>
+      <g transform="translate(77 70) scale(0.95)">
+        <circle r="11" fill="#E8C21A"/>
+        <circle r="9.6" fill="#FFF8D6"/>
+        <circle r="8.4" fill="#F7E27A"/>
+        <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+        <circle r="1.4" fill="#FFF8D6"/>
+        <circle r="11" fill="none" stroke="#B08F00" stroke-width="1.6"/>
+      </g>
+      <g transform="translate(58 94) scale(0.95)">
+        <circle r="11" fill="#E8C21A"/>
+        <circle r="9.6" fill="#FFF8D6"/>
+        <circle r="8.4" fill="#F7E27A"/>
+        <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+        <circle r="1.4" fill="#FFF8D6"/>
+        <circle r="11" fill="none" stroke="#B08F00" stroke-width="1.6"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="39" width="128" height="89" fill="#E8C676" opacity="0.35"/>
+    <path id="glass-highlight" d="M40 36 H45 V108 H41 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M22 14 C27 17 31 20 34 22 H90 L87 112 C87 116 84 118 80 118 H42 C38 118 35 116 35 112 L33 32 C30 26 26 20 22 14 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

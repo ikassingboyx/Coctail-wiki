@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Coquito">
+  <title>Coquito</title>
+  <!-- Built from templates/glasses/shot-glass ("Small glass"). Blended rum, cream of coconut, evaporated and condensed milk, vanilla, served chilled: creamy off-white with a thin froth; garnish: ground cinnamon dusted on top (templates/garnishes/cinnamon-dust). -->
+  <defs>
+    <clipPath id="coquito-clip">
+      <path d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#coquito-clip)">
+    <rect id="liquid" x="0" y="80" width="128" height="26" fill="#EFE3C8"/>
+    <rect id="liquid-surface" x="0" y="80" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="80" width="128" height="2.5" fill="#F8F1E2"/>
+    <path id="glass-highlight" d="M51 78 H55 L54 104 H52 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M49 106 H79" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+  <g id="garnish-front">
+    <g transform="translate(64 81) scale(0.5)">
+      <g fill="#9A4A1E"><circle cx="-26" cy="0.5" r="0.9"/><circle cx="-19" cy="-1" r="1.1"/><circle cx="-12" cy="1" r="0.8"/><circle cx="-6" cy="-0.5" r="1.2"/><circle cx="1" cy="1.2" r="0.9"/><circle cx="7" cy="-1" r="1.1"/><circle cx="13" cy="0.6" r="0.8"/><circle cx="19" cy="-0.6" r="1.2"/><circle cx="25" cy="0.8" r="0.9"/></g>
+      <g fill="#C2703A"><circle cx="-22" cy="1.2" r="0.7"/><circle cx="-15" cy="-0.4" r="0.7"/><circle cx="-2" cy="-1.2" r="0.7"/><circle cx="4" cy="0.2" r="0.6"/><circle cx="10" cy="1.3" r="0.7"/><circle cx="16" cy="-1.3" r="0.6"/><circle cx="22" cy="0.4" r="0.7"/></g>
+    </g>
+  </g>
+</svg>
