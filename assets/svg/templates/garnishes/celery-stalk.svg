@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Celery Stalk">
+  <title>Celery Stalk</title>
+  <!-- GARNISH TEMPLATE: celery stalk (~8 x 50), vertical, origin = centre: pale green ribbed stalk widening at the base, leafy top. Stand it in a tall drink.
+       Copy the inner <g id="celery-stalk"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(2.2)">
+    <g id="celery-stalk">
+      <path d="M-3 25 C-3.6 10 -2.6 -6 -1.8 -17 H1.8 C2.6 -6 3.6 10 3 25 Z" fill="#B8D884" stroke="#5E8A2E" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M-1 24 C-1.4 10 -0.8 -4 -0.4 -16 M1.2 24 C1.4 10 1 -4 0.6 -16" fill="none" stroke="#8DB85A" stroke-width="0.7"/>
+      <g fill="#5FA83A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"><path d="M-1 -17 C-4 -20 -5 -23 -3 -25 C-2 -22 -1 -20 -1 -17 Z"/><path d="M1 -18 C4 -21 5 -24 3 -26 C2 -23 1 -21 1 -18 Z"/><path d="M0 -20 C-1.7999999999999998 -23 -2.4 -26 -1.2 -28 C-0.6 -25 0 -23 0 -20 Z"/><path d="M0.5 -21 C2.9000000000000004 -24 3.7 -27 2.1 -29 C1.3 -26 0.5 -24 0.5 -21 Z"/></g>
+    </g>
+  </g>
+</svg>

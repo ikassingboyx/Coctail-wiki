@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Jalapeño Slice">
+  <title>Jalapeño Slice</title>
+  <!-- GARNISH TEMPLATE: jalapeño ring (r5): dark green skin, pale green flesh, white pith and seeds; origin = centre. Float it on the drink or slit onto the rim.
+       Copy the inner <g id="jalapeno-slice"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(8)">
+    <g id="jalapeno-slice">
+      <circle r="5" fill="#3E7A22" stroke="#244E12" stroke-width="0.9"/>
+      <circle r="3.8" fill="#B9D98C"/>
+      <circle r="2.6" fill="#E9F2D6" stroke="#CFE3B0" stroke-width="0.5"/>
+      <g fill="#FFFBEA" stroke="#C9C2A6" stroke-width="0.3"><ellipse cx="0" cy="-1.8" rx="0.6" ry="0.9" transform="rotate(0 0 -1.8)"/><ellipse cx="1.7" cy="-0.5" rx="0.6" ry="0.9" transform="rotate(70 1.7 -0.5)"/><ellipse cx="1" cy="1.5" rx="0.6" ry="0.9" transform="rotate(140 1 1.5)"/><ellipse cx="-1" cy="1.5" rx="0.6" ry="0.9" transform="rotate(220 -1 1.5)"/><ellipse cx="-1.7" cy="-0.5" rx="0.6" ry="0.9" transform="rotate(290 -1.7 -0.5)"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Three Dots and a Dash">
+  <title>Three Dots and a Dash</title>
+  <!-- Built from templates/glasses/tiki-mug ("Tiki glass", opaque: #liquid is the surface ellipse). Shaken rhum agricole, aged rum, falernum, allspice dram, honey, lime, orange, Angostura, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: amber at the surface; garnish: three cherries on a pick (templates/garnishes/maraschino-cherry — the "three dots") and a pineapple spear standing in the ice (templates/garnishes/pineapple-spear — the "dash"). -->
+  <defs>
+    <clipPath id="three-dots-and-a-dash-mound-clip">
+      <path d="M41.6 26 C45 16 55 13 64 13 C73 13 83 16 86.4 26 Z"/>
+    </clipPath>
+    <g id="three-dots-and-a-dash-ice-chip">
+      <path d="M-3.6 -2.4 L2.4 -3.3 L3.7 1.6 L-1.2 3.3 L-3.8 0.8 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#9FC3D6" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M-2.4 -1.6 L1 -2.2" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-body" d="M41.6 26 H86.4 L89 113 C89 116.5 87 118 84 118 H44 C41 118 39 116.5 39 113 Z" fill="#A8703F" stroke="#6B3F1F" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="45" y="32" width="4" height="74" rx="2" fill="#FFFFFF" opacity="0.3"/>
+  <path d="M48 40 H80" stroke="#6B3F1F" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="55" cy="50" rx="6" ry="4" fill="#6B3F1F"/><ellipse cx="73" cy="50" rx="6" ry="4" fill="#6B3F1F"/>
+  <path d="M64 52 L58 74 H70 Z" fill="#8E5A2E" stroke="#6B3F1F" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="51" y="82" width="26" height="12" rx="3" fill="#6B3F1F"/>
+  <path d="M57 82 V94 M64 82 V94 M71 82 V94" stroke="#A8703F" stroke-width="2"/>
+  <path d="M44 104 H85" stroke="#6B3F1F" stroke-width="2.5"/>
+  <ellipse id="glass-rim" cx="64" cy="26" rx="22" ry="3.5" fill="#6B3F1F" stroke="#6B3F1F" stroke-width="3"/>
+  <ellipse id="liquid" cx="64" cy="26.5" rx="19" ry="2" fill="#D8893A"/>
+  <g id="ice">
+    <g transform="translate(52 18) rotate(-8) scale(0.72)">
+      <path d="M-3.4 -17 H1.6 V17 H-3.4 Z" fill="#F9D65C" stroke="#C29A12" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M1.6 -17 H3.6 V17 H1.6 Z" fill="#C58A3A" stroke="#6B4A1A" stroke-width="0.9" stroke-linejoin="round"/>
+      <g stroke="#6B4A1A" stroke-width="0.5"><path d="M1.6 -16 L3.4 -14.4 M3.4 -16 L1.6 -14.4"/><path d="M1.6 -13 L3.4 -11.4 M3.4 -13 L1.6 -11.4"/><path d="M1.6 -10 L3.4 -8.4 M3.4 -10 L1.6 -8.4"/><path d="M1.6 -7 L3.4 -5.4 M3.4 -7 L1.6 -5.4"/><path d="M1.6 -4 L3.4 -2.4 M3.4 -4 L1.6 -2.4"/><path d="M1.6 -1 L3.4 0.6000000000000001 M3.4 -1 L1.6 0.6000000000000001"/><path d="M1.6 2 L3.4 3.6 M3.4 2 L1.6 3.6"/><path d="M1.6 5 L3.4 6.6 M3.4 5 L1.6 6.6"/><path d="M1.6 8 L3.4 9.6 M3.4 8 L1.6 9.6"/><path d="M1.6 11 L3.4 12.6 M3.4 11 L1.6 12.6"/><path d="M1.6 14 L3.4 15.6 M3.4 14 L1.6 15.6"/></g>
+      <path d="M-2 -14 V14" stroke="#FFF0A8" stroke-width="1" stroke-linecap="round"/>
+      <path d="M0 -17 C-1 -21 -3 -23 -5 -24 C-3 -21 -2 -19 -1.5 -17 Z M1 -17 C1.5 -21 3 -24 5 -25 C4 -22 3 -19 2.4 -17 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+    <path d="M41.6 26 C45 16 55 13 64 13 C73 13 83 16 86.4 26 Z" fill="#E8F2F7"/>
+    <path d="M44 26.5 C52 23 76 23 84 26.5" fill="none" stroke="#D8893A" stroke-width="2" opacity="0.6"/>
+    <g clip-path="url(#three-dots-and-a-dash-mound-clip)">
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(40.1 12.2) rotate(189) scale(1.32)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(46.9 12.3) rotate(310) scale(0.96)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(54.2 11.1) rotate(119) scale(1.03)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(59.8 12.1) rotate(281) scale(1.14)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(65.5 10.7) rotate(325) scale(1.01)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(72.5 11.6) rotate(7) scale(1.22)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(75.4 12.9) rotate(302) scale(0.97)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(84.0 13.2) rotate(137) scale(1.14)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(44.8 18.5) rotate(218) scale(1.11)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(51.1 16.9) rotate(68) scale(1.30)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(54.6 15.8) rotate(111) scale(1.05)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(62.6 18.1) rotate(154) scale(1.12)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(69.2 17.4) rotate(273) scale(1.18)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(74.3 18.6) rotate(349) scale(1.32)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(78.3 16.3) rotate(310) scale(1.22)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(84.8 18.4) rotate(277) scale(1.31)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(41.2 23.0) rotate(108) scale(1.20)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(48.8 21.4) rotate(63) scale(0.98)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(54.3 24.0) rotate(45) scale(1.09)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(57.4 23.6) rotate(10) scale(1.07)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(66.0 23.5) rotate(22) scale(1.19)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(71.9 21.8) rotate(300) scale(1.08)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(78.4 23.9) rotate(258) scale(1.04)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(81.3 20.4) rotate(55) scale(1.19)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(42.3 26.2) rotate(208) scale(1.07)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(49.1 28.0) rotate(173) scale(1.08)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(57.7 28.7) rotate(193) scale(1.10)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(63.3 26.9) rotate(304) scale(1.22)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(66.6 29.0) rotate(259) scale(1.06)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(74.5 28.1) rotate(154) scale(1.12)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(79.1 26.6) rotate(173) scale(0.95)"/>
+      <use href="#three-dots-and-a-dash-ice-chip" transform="translate(85.7 27.6) rotate(10) scale(1.10)"/>
+    </g>
+  </g>
+  <g id="garnish-front">
+    <g id="cherry-pick">
+      <path d="M68 26 L90 9" stroke="#A0703F" stroke-width="1.8" stroke-linecap="round"/>
+      <g transform="translate(86 14) rotate(-20) scale(0.6)">
+        <path d="M0.5 -5 C1 -10 4 -14 9 -16" fill="none" stroke="#5A3A1A" stroke-width="1.4" stroke-linecap="round"/>
+        <circle r="5.5" fill="#8E0B1F" stroke="#5A0612" stroke-width="1.4"/>
+        <path d="M-1.5 -4.5 C0 -5.5 1 -5.5 1.5 -4.5" fill="none" stroke="#5A0612" stroke-width="1"/>
+        <ellipse cx="-2.2" cy="-1.6" rx="1.3" ry="2" transform="rotate(30 -2.2 -1.6)" fill="#FFFFFF" opacity="0.6"/>
+      </g>
+      <g transform="translate(80.5 18.2) rotate(-20) scale(0.6)">
+        <path d="M0.5 -5 C1 -10 4 -14 9 -16" fill="none" stroke="#5A3A1A" stroke-width="1.4" stroke-linecap="round"/>
+        <circle r="5.5" fill="#8E0B1F" stroke="#5A0612" stroke-width="1.4"/>
+        <path d="M-1.5 -4.5 C0 -5.5 1 -5.5 1.5 -4.5" fill="none" stroke="#5A0612" stroke-width="1"/>
+        <ellipse cx="-2.2" cy="-1.6" rx="1.3" ry="2" transform="rotate(30 -2.2 -1.6)" fill="#FFFFFF" opacity="0.6"/>
+      </g>
+      <g transform="translate(75 22.4) rotate(-20) scale(0.6)">
+        <path d="M0.5 -5 C1 -10 4 -14 9 -16" fill="none" stroke="#5A3A1A" stroke-width="1.4" stroke-linecap="round"/>
+        <circle r="5.5" fill="#8E0B1F" stroke="#5A0612" stroke-width="1.4"/>
+        <path d="M-1.5 -4.5 C0 -5.5 1 -5.5 1.5 -4.5" fill="none" stroke="#5A0612" stroke-width="1"/>
+        <ellipse cx="-2.2" cy="-1.6" rx="1.3" ry="2" transform="rotate(30 -2.2 -1.6)" fill="#FFFFFF" opacity="0.6"/>
+      </g>
+    </g>
+  </g>
+</svg>

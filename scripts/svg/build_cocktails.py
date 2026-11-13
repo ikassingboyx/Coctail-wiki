@@ -1094,7 +1094,176 @@ def batch13():
           layers='<g id="frozen-texture" fill="#FFFFFF" opacity="0.7"><circle cx="40" cy="50" r="0.8"/><circle cx="60" cy="56" r="0.8"/><circle cx="84" cy="50" r="0.8"/><circle cx="70" cy="62" r="0.7"/></g>')
 
 
-BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13}
+def make_templates_batch14():
+    petals = ''.join(f'<ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate({a})"/>' for a in range(0, 360, 60))
+    inner = ''.join(f'<ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate({a})"/>' for a in range(30, 390, 60))
+    write_garnish_template('gardenia', 'Gardenia',
+                           'gardenia flower seen from above (~22 across): two rings of creamy white petals, pale yellow centre; origin = centre. Float it on the drink or ice (squash y ~0.7 for a side view).',
+                           f'<g fill="#FFFDF4" stroke="#C9C2A6" stroke-width="0.8">{petals}</g>\n'
+                           f'<g fill="#FBF6E2" stroke="#D6CFB0" stroke-width="0.6">{inner}</g>\n'
+                           '<circle r="2" fill="#F2DC7A" stroke="#C9A93A" stroke-width="0.6"/>', sc=4.5)
+    seeds = ''.join(f'<ellipse cx="{x}" cy="{y}" rx="0.6" ry="0.9" transform="rotate({a} {x} {y})"/>' for x, y, a in [(0, -1.8, 0), (1.7, -0.5, 70), (1, 1.5, 140), (-1, 1.5, 220), (-1.7, -0.5, 290)])
+    write_garnish_template('jalapeno-slice', 'Jalapeño Slice',
+                           'jalapeño ring (r5): dark green skin, pale green flesh, white pith and seeds; origin = centre. Float it on the drink or slit onto the rim.',
+                           '<circle r="5" fill="#3E7A22" stroke="#244E12" stroke-width="0.9"/>\n'
+                           '<circle r="3.8" fill="#B9D98C"/>\n'
+                           '<circle r="2.6" fill="#E9F2D6" stroke="#CFE3B0" stroke-width="0.5"/>\n'
+                           f'<g fill="#FFFBEA" stroke="#C9C2A6" stroke-width="0.3">{seeds}</g>', sc=8)
+
+
+TB_MOUND = 'M16 54 C24 40 44 33 64 33 C84 33 104 40 112 54 Z'
+
+
+def batch14():
+    chip = 'scorpion-ice-chip'
+    defs = (f'<clipPath id="scorpion-mound-clip">\n  <path d="{TB_MOUND}"/>\n</clipPath>\n'
+            f'<g id="{chip}">\n{indent(garnish("crushed-ice-chip"), 2)}\n</g>')
+    mound = (f'<path d="{TB_MOUND}" fill="#E8F2F7"/>\n'
+             f'<g clip-path="url(#scorpion-mound-clip)">\n  <path d="M18 54 C30 49 98 49 110 54 V56 H18 Z" fill="#F0A848" opacity="0.75"/>\n'
+             f'{indent(chips(chip, 16, 112, 32, 56, 7, 4), 2)}\n</g>')
+    build_opaque('scorpion', 'Scorpion', 'tiki-bowl',
+                 'Built from templates/glasses/tiki-bowl ("Tiki bowl or Highball", opaque: #liquid is the surface ellipse). White rum, brandy, orange, lemon, orgeat briefly blended with crushed ice: hazy orange under a mound of crushed ice (templates/garnishes/crushed-ice-chip, multiplied); garnish: gardenia floating on the ice (templates/garnishes/gardenia), the first option of "gardenia or mint".',
+                 '#F0A848', defs=defs, ice=mound, front=place('gardenia', 70, 38, 0, 1.1, sx=1.25))
+    build('shandy', 'Shandy', 'pint-glass',
+          'Built from templates/glasses/pint-glass. Lager topped with sparkling lemonade: pale golden with rising bubbles and a white head; garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel), behind #glass-outline.',
+          '#EED27A', y=26, froth=('#FBF6E4', 6), rim=place('lemon-wheel', 86, 18, 10, 0.95),
+          layers=bubbles([(54, 44, 0.9), (70, 52, 0.8), (60, 66, 0.9), (74, 78, 0.8), (58, 90, 0.8), (68, 102, 0.7), (64, 112, 0.7), (50, 58, 0.7)]))
+
+    defs, ice, mound = hb_crushed('sherry-cobbler')
+    build('sherry-cobbler', 'Sherry Cobbler', 'highball',
+          'Built from templates/glasses/highball. Amontillado and palo cortado sherry, sugar and pressed citrus, poured over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: clear sherry amber; garnish: orange and lemon wheels standing in the ice (templates/garnishes/orange-half-slice, lemon-wheel) and berries on the ice mound (templates/garnishes/raspberry, blackberry).',
+          '#C88A3A', y=31, defs=defs, ice=ice,
+          above_rim=place('lemon-wheel', 54, 20, -10, 0.9) + '\n' + place('orange-half-slice', 74, 22, 180, 0.95) + '\n' + mound,
+          front=place('raspberry', 58, 20, -10, 0.7) + '\n' + place('blackberry', 67, 19, 15, 0.65) + '\n' + place('raspberry', 76, 21, 10, 0.7))
+    build('siesta', 'Siesta', 'coupe',
+          'Built from templates/glasses/coupe. Shaken tequila blanco, Campari, lime, grapefruit, sugar: hazy coral pink with shaken froth; garnish: grapefruit zest draped over the rim (templates/garnishes/grapefruit-zest).',
+          '#EA7862', froth=('#F6B8A8', 2.5), front=place('grapefruit-zest', 103, 37, -35))
+    build('snowball', 'Snowball', 'highball',
+          'Built from templates/glasses/highball. Advocaat and lime over ice topped with sparkling lemonade: opaque creamy pale yellow with a light froth and bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#F4E4A0', froth=('#FBF4D6', 3), ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25),
+          layers=bubbles([(48, 60, 0.9), (80, 74, 0.8), (54, 96, 0.8)]))
+    build('spicy-margarita', 'Spicy Margarita', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned ("Rocks glass"). Muddled jalapeño, tequila blanco, Cointreau, lime, agave, double-strained over ice: hazy pale lime with thin froth, overlapping cubes (templates/garnishes/ice-cube); garnish: jalapeño slice floating on the drink (templates/garnishes/jalapeno-slice) and a lime wheel slit onto the rim (templates/garnishes/lime-wheel).',
+          '#D8DC94', froth=('#ECEEC0', 2), ice=cubes(OF_ICE), rim=place('lime-wheel', 96, 50, 12, 0.95),
+          front=place('jalapeno-slice', 56, 66.5, 0, 1.0, sx=1.3))
+    build('spritzer', 'Spritzer', 'wine-glass',
+          'Built from templates/glasses/wine-glass. Dry white wine over ice topped with soda: clear pale straw with bubbles, overlapping cubes (templates/garnishes/ice-cube). Recipe has no garnish.',
+          '#F2E8B4', y=34, ice=cubes(WINE_ICE),
+          layers=bubbles([(46, 44, 1), (82, 46, 0.9), (64, 66, 0.8), (52, 58, 0.8), (77, 60, 1), (86, 38, 0.8)]))
+
+    defs, ice, mound = crushed_old_fashioned('stinger-modern')
+    build('stinger-modern', 'Stinger (Modern)', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken cognac and white crème de menthe strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: clear warm amber; garnish: mint sprig standing in the ice (templates/garnishes/mint-sprig).',
+          '#D4A25C', y=57, defs=defs, ice=ice, above_rim=place('mint-sprig', 70, 50, 6, 0.75) + '\n' + mound)
+    build('strawberry-margarita', 'Strawberry Margarita', 'margarita-glass',
+          'Built from templates/glasses/margarita-glass. Shaken tequila blanco, triple sec, lime, strawberry purée: opaque strawberry pink-red with a pale froth; garnish: strawberry slit onto the rim (templates/garnishes/strawberry-slice).',
+          '#E2506A', froth=('#F4A8B6', 2.5), rim=place('strawberry-slice', 104, 25, 18, 1.15))
+    stick = place('cinnamon-stick', 52, 34, -12, 1.0)
+    build('szarlotka', 'Szarlotka', 'highball',
+          'Built from templates/glasses/highball. Żubrówka and cloudy apple juice over ice: hazy golden apple, overlapping cubes (templates/garnishes/ice-cube); garnish: apple slice slit onto the rim (templates/garnishes/red-apple-slice) and a cinnamon stick standing in the drink (templates/garnishes/cinnamon-stick; the part under the surface is veiled, the part above the rim is clipped).',
+          '#E2B860', ice=cubes(HB_ICE), in_glass=stick, veil=True,
+          defs='<clipPath id="szarlotka-above-rim">\n  <rect x="0" y="0" width="128" height="28"/>\n</clipPath>',
+          above_rim=f'<g id="cinnamon-above-rim" clip-path="url(#szarlotka-above-rim)">\n{indent(stick, 2)}\n</g>',
+          rim=place('red-apple-slice', 84, 30, 14, 0.9))
+
+
+def make_templates_batch15():
+    hatch = ''.join(f'<path d="M1.6 {y} L3.4 {y + 1.6} M3.4 {y} L1.6 {y + 1.6}"/>' for y in range(-16, 16, 3))
+    write_garnish_template('pineapple-spear', 'Pineapple Spear',
+                           'long pineapple spear (~7 x 34), vertical, origin = centre: pale yellow flesh, rind strip with hatching on the right, small leaves at the top. Stand it in the ice.',
+                           '<path d="M-3.4 -17 H1.6 V17 H-3.4 Z" fill="#F9D65C" stroke="#C29A12" stroke-width="1" stroke-linejoin="round"/>\n'
+                           '<path d="M1.6 -17 H3.6 V17 H1.6 Z" fill="#C58A3A" stroke="#6B4A1A" stroke-width="0.9" stroke-linejoin="round"/>\n'
+                           f'<g stroke="#6B4A1A" stroke-width="0.5">{hatch}</g>\n'
+                           '<path d="M-2 -14 V14" stroke="#FFF0A8" stroke-width="1" stroke-linecap="round"/>\n'
+                           '<path d="M0 -17 C-1 -21 -3 -23 -5 -24 C-3 -21 -2 -19 -1.5 -17 Z M1 -17 C1.5 -21 3 -24 5 -25 C4 -22 3 -19 2.4 -17 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>', sc=3)
+    leaves = ''.join(f'<path d="M{x} {y} C{x + d * 3} {y - 3} {x + d * 4} {y - 6} {x + d * 2} {y - 8} C{x + d} {y - 5} {x} {y - 3} {x} {y} Z"/>' for x, y, d in [(-1, -17, -1), (1, -18, 1), (0, -20, -0.6), (0.5, -21, 0.8)])
+    write_garnish_template('celery-stalk', 'Celery Stalk',
+                           'celery stalk (~8 x 50), vertical, origin = centre: pale green ribbed stalk widening at the base, leafy top. Stand it in a tall drink.',
+                           '<path d="M-3 25 C-3.6 10 -2.6 -6 -1.8 -17 H1.8 C2.6 -6 3.6 10 3 25 Z" fill="#B8D884" stroke="#5E8A2E" stroke-width="1" stroke-linejoin="round"/>\n'
+                           '<path d="M-1 24 C-1.4 10 -0.8 -4 -0.4 -16 M1.2 24 C1.4 10 1 -4 0.6 -16" fill="none" stroke="#8DB85A" stroke-width="0.7"/>\n'
+                           f'<g fill="#5FA83A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round">{leaves}</g>', sc=2.2)
+
+
+def batch15():
+    chip = 'three-dots-and-a-dash-ice-chip'
+    defs = (f'<clipPath id="three-dots-and-a-dash-mound-clip">\n  <path d="{TM_MOUND}"/>\n</clipPath>\n'
+            f'<g id="{chip}">\n{indent(garnish("crushed-ice-chip"), 2)}\n</g>')
+    mound = (f'<path d="{TM_MOUND}" fill="#E8F2F7"/>\n'
+             f'<path d="M44 26.5 C52 23 76 23 84 26.5" fill="none" stroke="#D8893A" stroke-width="2" opacity="0.6"/>\n'
+             f'<g clip-path="url(#three-dots-and-a-dash-mound-clip)">\n{indent(chips(chip, 41, 87, 12, 28, 6, 3), 2)}\n</g>')
+    cherries = ('<g id="cherry-pick">\n  <path d="M68 26 L90 9" stroke="#A0703F" stroke-width="1.8" stroke-linecap="round"/>\n'
+                + '\n'.join(indent(place('maraschino-cherry', x, y, -20, 0.6), 2) for x, y in [(86, 14), (80.5, 18.2), (75, 22.4)]) + '\n</g>')
+    build_opaque('three-dots-and-a-dash', 'Three Dots and a Dash', 'tiki-mug',
+                 'Built from templates/glasses/tiki-mug ("Tiki glass", opaque: #liquid is the surface ellipse). Shaken rhum agricole, aged rum, falernum, allspice dram, honey, lime, orange, Angostura, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: amber at the surface; garnish: three cherries on a pick (templates/garnishes/maraschino-cherry — the "three dots") and a pineapple spear standing in the ice (templates/garnishes/pineapple-spear — the "dash").',
+                 '#D8893A', defs=defs, ice=place('pineapple-spear', 52, 18, -8, 0.72) + '\n' + mound, front=cherries)
+    build('toronto', 'Toronto', 'cocktail-glass',
+          f'Built from {CG}. Stirred rye, Fernet-Branca, sugar, Angostura: clear deep amber-brown, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#8C4822', front=place('orange-zest', 99, 25, -38))
+    build('twentieth-century', 'Twentieth Century', 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, Lillet Blanc, white crème de cacao, lemon: hazy pale straw with shaken froth; garnish: lemon zest draped over the rim (templates/garnishes/lemon-zest).',
+          '#E8DAA8', froth=('#F6EDCC', 2.5), front=place('lemon-zest', 103, 37, -35))
+    build('vampiro', 'Vampiro', 'highball',
+          'Built from templates/glasses/highball. Shaken tequila blanco, tomato, orange, lime, honey, Tabasco, salt, strained over fresh ice: opaque tomato red-orange, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#C8442E', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25))
+    build('velvet-hammer', 'Velvet Hammer', 'cocktail-glass',
+          f'Built from {CG}. Shaken Cointreau, white crème de cacao, cream: opaque creamy ivory with a cream froth. Recipe has no garnish.',
+          '#F2E6CC', y=31, froth=('#FBF6EA', 4))
+    stick = place('celery-stalk', 54, 44, -8, 1.15)
+    build('virgin-mary', 'Virgin Mary', 'highball',
+          'Built from templates/glasses/highball. Tomato juice, lemon, Worcestershire, Tabasco, celery salt, pepper stirred and strained over fresh ice (no alcohol): opaque tomato red with pepper specks, overlapping cubes (templates/garnishes/ice-cube); garnish: celery stalk standing in the drink (templates/garnishes/celery-stalk; the part under the surface is veiled, the part above the rim is clipped) and a lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#B42A1E', ice=cubes(HB_ICE), in_glass=stick, veil=True,
+          defs='<clipPath id="virgin-mary-above-rim">\n  <rect x="0" y="0" width="128" height="28"/>\n</clipPath>',
+          layers='<g id="pepper-specks" fill="#2A1408" opacity="0.8"><circle cx="48" cy="44" r="0.6"/><circle cx="72" cy="52" r="0.5"/><circle cx="82" cy="66" r="0.6"/><circle cx="56" cy="78" r="0.5"/><circle cx="76" cy="92" r="0.5"/></g>',
+          above_rim=f'<g id="celery-above-rim" clip-path="url(#virgin-mary-above-rim)">\n{indent(stick, 2)}\n</g>',
+          rim=place('lemon-wedge', 86, 32, 25))
+    dome = ('<g id="frozen-dome">\n'
+            '  <path d="M44.5 22.5 C46 11 82 11 83.5 22.5 Z" fill="#F6ECC4" stroke="#DCCE96" stroke-width="1" stroke-linejoin="round"/>\n'
+            '  <g fill="#FFFFFF" opacity="0.8"><circle cx="52" cy="19" r="0.7"/><circle cx="62" cy="14" r="0.7"/><circle cx="74" cy="17" r="0.6"/></g>\n'
+            '</g>')
+    build('virgin-pina-colada', 'Virgin Piña Colada', 'hurricane',
+          'Built from templates/glasses/hurricane. Blended pineapple juice, cream of coconut, lime with ice (no alcohol): thick opaque creamy pale yellow with ice-crystal specks, domed above the rim; garnish: pineapple wedge slit onto the rim (templates/garnishes/pineapple-wedge).',
+          '#F6ECC4', y=23, above_rim=dome, rim=place('pineapple-wedge', 81, 31, 15, 0.72),
+          layers='<g id="frozen-texture" fill="#FFFFFF" opacity="0.8"><circle cx="56" cy="40" r="0.8"/><circle cx="70" cy="50" r="0.7"/><circle cx="62" cy="64" r="0.8"/><circle cx="52" cy="80" r="0.7"/><circle cx="76" cy="84" r="0.8"/><circle cx="64" cy="94" r="0.7"/></g>')
+    build('vodka-martini', 'Vodka Martini', 'martini-glass',
+          'Built from templates/glasses/martini-glass. Stirred vodka and dry vermouth: near-clear, no froth; garnish: lemon twist hooked over the rim, hanging into the drink (templates/garnishes/lemon-twist).',
+          '#EEF1E6', front=place('lemon-twist', 95, 36, 0, 0.85))
+    build('vodka-sour', 'Vodka Sour', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Vodka, lemon, sugar, egg white, dry-shaken then shaken, strained over ice: pale cloudy lemon with a thick egg-white foam over the cubes (templates/garnishes/ice-cube); garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel), behind #glass-outline.',
+          '#E4D898', ice=cubes(OF_ICE), froth=('#FBF7E6', 6), rim=place('lemon-wheel', 96, 50, 12, 0.95))
+    build('ward-eight', 'Ward Eight', 'coupe',
+          'Built from templates/glasses/coupe. Shaken rye, lemon, orange, grenadine: hazy rosy amber with shaken froth; garnish: cherry dropped into the drink, resting at the bottom of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#D86A44', froth=('#F0AE92', 2.5), in_glass=place('maraschino-cherry', 64, 58, 0, 0.85), veil=True)
+
+
+def batch16():
+    defs, ice, mound = crushed_old_fashioned('whiskey-smash')
+    build('whiskey-smash', 'Whiskey Smash', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Bourbon shaken with muddled lemon, sugar and mint, double-strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: hazy lemony amber; garnish: mint sprig standing in the ice (templates/garnishes/mint-sprig).',
+          '#D2A04E', y=57, defs=defs, ice=ice, above_rim=place('mint-sprig', 70, 50, 6, 0.75) + '\n' + mound)
+    build('whisky-highball', 'Whisky Highball', 'highball',
+          'Built from templates/glasses/highball. Scotch over ice topped with very cold soda: clear pale amber with lots of fine bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon zest draped over the rim (templates/garnishes/lemon-zest).',
+          '#E0B468', ice=cubes(HB_ICE), front=place('lemon-zest', 86, 31, -45, 0.85),
+          layers=bubbles([(46, 48, 1), (80, 56, 0.9), (50, 70, 0.8), (82, 76, 1), (58, 92, 0.8), (76, 100, 0.9), (64, 62, 0.7), (48, 100, 0.8), (70, 42, 0.8)]))
+    build('white-negroni', 'White Negroni', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred gin, Suze, Lillet Blanc, strained over one large cube resting on the base (templates/garnishes/big-ice-cube): clear pale golden yellow; garnish: lemon zest draped over the rim (templates/garnishes/lemon-zest).',
+          '#ECDC8E', ice=place('big-ice-cube', 67, 83.6, 0, 1.1), front=place('lemon-zest', 92, 56, -30))
+    build('woo-woo', 'Woo Woo', 'highball',
+          'Built from templates/glasses/highball. Shaken vodka, peach schnapps, cranberry, strained over fresh ice: bright cranberry pink-red, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#D23E56', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25))
+    build('wsciekly-pies-mad-dog', 'Wściekły Pies (Mad Dog)', 'shot-glass',
+          'Built from templates/glasses/shot-glass. Layered: raspberry syrup at the bottom, clear vodka floated on top, Tabasco drops sinking through the vodka with faint red trails. Recipe has no garnish.',
+          '#F1F3EA', y=78,
+          layers='<rect id="layer-raspberry" x="0" y="94" width="128" height="12" fill="#B0122E"/>\n'
+                 '<rect id="layer-boundary" x="0" y="93" width="128" height="1.4" fill="#C8405A" opacity="0.7"/>\n'
+                 '<g id="tabasco-drops">\n'
+                 '  <path d="M60 80 C60.5 83 59.5 85 60 88" fill="none" stroke="#D8341E" stroke-width="0.7" opacity="0.5"/>\n'
+                 '  <path d="M68 80 C67.5 82 68.5 83 68 85" fill="none" stroke="#D8341E" stroke-width="0.7" opacity="0.5"/>\n'
+                 '  <path d="M64 80 C64.5 84 63.5 87 64 91" fill="none" stroke="#D8341E" stroke-width="0.7" opacity="0.5"/>\n'
+                 '  <g fill="#D8341E"><circle cx="60" cy="89" r="1.2"/><circle cx="68" cy="86" r="1.1"/><circle cx="64" cy="92" r="1.2"/></g>\n'
+                 '</g>')
+
+
+BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16}
 
 if __name__ == '__main__':
     make_templates()
@@ -1107,6 +1276,8 @@ if __name__ == '__main__':
     make_templates_batch10()
     make_templates_batch11()
     make_templates_batch12()
+    make_templates_batch14()
+    make_templates_batch15()
     for fn in BATCHES.values():
         fn()
     print('ok')

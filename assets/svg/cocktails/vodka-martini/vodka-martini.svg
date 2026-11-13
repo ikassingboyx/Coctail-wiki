@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Vodka Martini">
+  <title>Vodka Martini</title>
+  <!-- Built from templates/glasses/martini-glass. Stirred vodka and dry vermouth: near-clear, no froth; garnish: lemon twist hooked over the rim, hanging into the drink (templates/garnishes/lemon-twist). -->
+  <defs>
+    <clipPath id="vodka-martini-clip">
+      <path d="M22 22 H106 L66 70 H62 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="26" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62.25" y="69" width="3.5" height="45" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M22 22 H106 L66 70 H62 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#vodka-martini-clip)">
+    <rect id="liquid" x="0" y="30" width="128" height="98" fill="#EEF1E6"/>
+    <rect id="liquid-surface" x="0" y="30" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M33 28 L56 56 L59 53 L39 28 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M22 22 H106 L66 70 H62 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <g id="garnish-front">
+    <g transform="translate(95 36) scale(0.85)">
+      <path d="M-6 -13 C6 -13 6 -6 0 -5 C-6 -4 -6 3 0 3 C6 3 6 10 -6 12" fill="none" stroke="#B08F00" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-6 -13 C6 -13 6 -6 0 -5 C-6 -4 -6 3 0 3 C6 3 6 10 -6 12" fill="none" stroke="#F2CF1D" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
