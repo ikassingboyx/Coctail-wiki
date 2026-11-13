@@ -1263,7 +1263,24 @@ def batch16():
                  '</g>')
 
 
-BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16}
+def make_templates_whiskey_sour():
+    drops = [(-9, 0.2, 1.5), (-3, -0.8, 1.2), (3.5, 0.4, 1.6), (9.5, -0.4, 1.1)]
+    body = ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{r * 1.6:g}" ry="{r * 0.7:g}" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/>'
+                   f'<ellipse cx="{x - r * 0.4:g}" cy="{y - r * 0.2:g}" rx="{r * 0.5:g}" ry="{r * 0.2:g}" fill="#C0503A" opacity="0.8"/>'
+                   for x, y, r in drops)
+    write_garnish_template('bitters-drops', 'Angostura Bitters Drops',
+                           'a few drops of aromatic bitters dotted on foam, seen at a low angle (flattened ellipses, ~24 wide); origin = centre. '
+                           'Place on the #foam surface (examples: whiskey-sour).', body, sc=4)
+
+
+def batch_whiskey_sour():
+    build('whiskey-sour', 'Whiskey Sour', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Bourbon, lemon, sugar, egg white and Angostura, dry-shaken then shaken, double-strained over fresh ice: hazy golden whiskey with a thick white egg-white foam over the cubes (templates/garnishes/ice-cube); garnish: Angostura bitters drops on the foam (templates/garnishes/bitters-drops) and a maraschino cherry resting on the foam (templates/garnishes/maraschino-cherry).',
+          '#D8AE5C', y=60, ice=cubes(OF_ICE), froth=('#FBF7EA', 9),
+          front=place('bitters-drops', 56, 63, 0, 0.9) + '\n' + place('maraschino-cherry', 79, 59, -12, 0.8))
+
+
+BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour}
 
 if __name__ == '__main__':
     make_templates()
@@ -1278,6 +1295,7 @@ if __name__ == '__main__':
     make_templates_batch12()
     make_templates_batch14()
     make_templates_batch15()
+    make_templates_whiskey_sour()
     for fn in BATCHES.values():
         fn()
     print('ok')

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Whiskey Sour">
+  <title>Whiskey Sour</title>
+  <!-- Built from templates/glasses/old-fashioned. Bourbon, lemon, sugar, egg white and Angostura, dry-shaken then shaken, double-strained over fresh ice: hazy golden whiskey with a thick white egg-white foam over the cubes (templates/garnishes/ice-cube); garnish: Angostura bitters drops on the foam (templates/garnishes/bitters-drops) and a maraschino cherry resting on the foam (templates/garnishes/maraschino-cherry). -->
+  <defs>
+    <clipPath id="whiskey-sour-clip">
+      <path d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#whiskey-sour-clip)">
+    <rect id="liquid" x="0" y="60" width="128" height="44" fill="#D8AE5C"/>
+    <rect id="liquid-surface" x="0" y="60" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice">
+      <g transform="translate(57 70) rotate(18) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(74 69) rotate(-6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(45 83) rotate(-12) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(61 84) rotate(9) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(78 82) rotate(-4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(42 95) rotate(4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(56 95) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(71 95) rotate(6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(85 95) rotate(-3) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+    <rect id="foam" x="0" y="60" width="128" height="9" fill="#FBF7EA"/>
+    <path id="glass-highlight" d="M38 62 H43 V104 H39 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M33.5 104 H94.5" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+  <g id="garnish-front">
+    <g transform="translate(56 63) scale(0.9)">
+      <ellipse cx="-9" cy="0.2" rx="2.4" ry="1.05" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="-9.6" cy="-0.1" rx="0.75" ry="0.3" fill="#C0503A" opacity="0.8"/><ellipse cx="-3" cy="-0.8" rx="1.92" ry="0.84" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="-3.48" cy="-1.04" rx="0.6" ry="0.24" fill="#C0503A" opacity="0.8"/><ellipse cx="3.5" cy="0.4" rx="2.56" ry="1.12" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="2.86" cy="0.08" rx="0.8" ry="0.32" fill="#C0503A" opacity="0.8"/><ellipse cx="9.5" cy="-0.4" rx="1.76" ry="0.77" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="9.06" cy="-0.62" rx="0.55" ry="0.22" fill="#C0503A" opacity="0.8"/>
+    </g>
+    <g transform="translate(79 59) rotate(-12) scale(0.8)">
+      <path d="M0.5 -5 C1 -10 4 -14 9 -16" fill="none" stroke="#5A3A1A" stroke-width="1.4" stroke-linecap="round"/>
+      <circle r="5.5" fill="#8E0B1F" stroke="#5A0612" stroke-width="1.4"/>
+      <path d="M-1.5 -4.5 C0 -5.5 1 -5.5 1.5 -4.5" fill="none" stroke="#5A0612" stroke-width="1"/>
+      <ellipse cx="-2.2" cy="-1.6" rx="1.3" ry="2" transform="rotate(30 -2.2 -1.6)" fill="#FFFFFF" opacity="0.6"/>
+    </g>
+  </g>
+</svg>
