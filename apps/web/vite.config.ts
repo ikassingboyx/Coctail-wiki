@@ -9,6 +9,11 @@ export default defineConfig({
         target: 'http://localhost:3000',
         changeOrigin: true,
       },
+      // Drink and ingredient SVGs are served by the API (assets/svg/).
+      '/svg': {
+        target: 'http://localhost:3000',
+        changeOrigin: true,
+      },
     },
   },
 })

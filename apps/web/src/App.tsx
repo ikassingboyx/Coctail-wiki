@@ -1,57 +1,29 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import './App.css'
-
-type CocktailIngredient = {
-  name: string
-  amount: string
-}
-
-type Cocktail = {
-  id: string
-  name: string
-  slug: string
-  difficulty?: string
-  preparationMethod?: string
-  glassware?: string
-  garnish?: string
-  ingredients?: CocktailIngredient[]
-  steps?: string[]
-  tags?: string[]
-}
+import { CocktailCard } from './CocktailCard'
+import { ingredientSvgUrl, useCocktails } from './cocktails'
+import { preloadInBackground } from './ingredientPreloader'
+import { SearchBar } from './SearchBar'
+import { searchByName } from './searchCocktails'
 
 function App() {
-  const [cocktails, setCocktails] = useState<Cocktail[]>([])
-  const [isLoading, setIsLoading] = useState(false)
-  const [error, setError] = useState('')
+  const navigate = useNavigate()
+  const { data: cocktails = [], isFetching, error, refetch } = useCocktails()
+  const [query, setQuery] = useState('')
 
-  const fetchCocktails = async () => {
-    setIsLoading(true)
-    setError('')
-
-    try {
-      const response = await fetch('/api/v1/cocktails')
-
-      if (!response.ok) {
-        throw new Error(`Request failed with status ${response.status}`)
-      }
-
-      const data = await response.json()
-      setCocktails(Array.isArray(data?.cocktails) ? data.cocktails : data)
-    } catch (loadError) {
-      setCocktails([])
-      setError(
-        loadError instanceof Error
-          ? loadError.message
-          : 'Unable to load cocktails right now.',
-      )
-    } finally {
-      setIsLoading(false)
-    }
-  }
-
+  // Approach C: once the list is here, warm the cache with every ingredient SVG in the background.
   useEffect(() => {
-    void fetchCocktails()
-  }, [])
+    preloadInBackground(
+      cocktails.flatMap((cocktail) => (cocktail.ingredients ?? []).map((i) => ingredientSvgUrl(i.name))),
+    )
+  }, [cocktails])
+
+  // Typed text -> every match; empty -> all drinks. Picking a suggestion opens its page.
+  const visibleCocktails = useMemo(
+    () => (query.trim() ? searchByName(cocktails, query) : cocktails),
+    [cocktails, query],
+  )
 
   return (
     <main className="cocktail-app">
@@ -61,47 +33,26 @@ function App() {
           <h1>Discover drinks</h1>
         </div>
 
-        <button type="button" onClick={() => void fetchCocktails()} disabled={isLoading}>
-          {isLoading ? 'Loading...' : 'Load cocktails'}
+        <button type="button" onClick={() => void refetch()} disabled={isFetching}>
+          {isFetching ? 'Loading...' : 'Load cocktails'}
         </button>
       </header>
 
-      {error ? <p className="error">{error}</p> : null}
+      <SearchBar
+        items={cocktails}
+        onQueryChange={setQuery}
+        onSelect={(cocktail) => navigate(`/cocktails/${cocktail.slug}`)}
+      />
 
-      {!isLoading && cocktails.length === 0 && !error ? (
+      {error ? <p className="error">{error.message}</p> : null}
+
+      {!isFetching && visibleCocktails.length === 0 && !error ? (
         <p className="empty">No cocktails found.</p>
       ) : null}
 
       <section className="cocktail-grid">
-        {cocktails.map((cocktail) => (
-          <article key={cocktail.id} className="cocktail-card">
-            <div className="card-header">
-              <span className="pill">{cocktail.difficulty ?? 'Classic'}</span>
-              <span className="pill">{cocktail.preparationMethod ?? 'Build'}</span>
-            </div>
-
-            <h2>{cocktail.name}</h2>
-            <p className="meta">
-              {cocktail.glassware ?? 'Any glass'} · {cocktail.garnish ?? 'No garnish'}
-            </p>
-
-            <ul className="ingredient-list">
-              {(cocktail.ingredients ?? []).map((ingredient) => (
-                <li key={`${cocktail.slug}-${ingredient.name}`}>
-                  <span>{ingredient.name}</span>
-                  <strong>{ingredient.amount}</strong>
-                </li>
-              ))}
-            </ul>
-
-            {cocktail.steps?.length ? (
-              <ol className="steps">
-                {cocktail.steps.map((step, index) => (
-                  <li key={`${cocktail.slug}-step-${index}`}>{step}</li>
-                ))}
-              </ol>
-            ) : null}
-          </article>
+        {visibleCocktails.map((cocktail) => (
+          <CocktailCard key={cocktail.id} cocktail={cocktail} linkName />
         ))}
       </section>
     </main>
