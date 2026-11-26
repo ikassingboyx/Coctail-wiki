@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Blender Lid">
+  <title>Blender Lid</title>
+  <!-- BAR TOOL TEMPLATE: Blender lid with centre cap, 64 wide. Origin = bottom centre of the lid; put it on blender-jar at (0 -88).
+       Copy the inner <g id="blender-lid"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 70) scale(1.4)">
+    <g id="blender-lid">
+      <path d="M-32 0 H32 V-5 C32 -7 31 -8 29 -8 H-29 C-31 -8 -32 -7 -32 -5 Z" fill="#3A4A5A" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="-9" y="-14" width="18" height="7" rx="2" fill="#52606D" stroke="#1F2933" stroke-width="2"/>
+      <path d="M-26 -5 H-10" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+    </g>
+  </g>
+</svg>

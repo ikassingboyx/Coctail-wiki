@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Fine Strainer">
+  <title>Fine Strainer</title>
+  <!-- BAR TOOL TEMPLATE: Conical fine-mesh strainer for double straining, rim half-width 16, tip at y=22, handle to the right. Origin = centre of the rim; hold it just above the serving glass rim.
+       Copy the inner <g id="fine-strainer"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(40 52) scale(1.5)">
+    <g id="fine-strainer">
+      <path d="M-16 0 C-14 12 -5 22 0 22 C5 22 14 12 16 0 Z" fill="#E3E9EE" opacity="0.85"/>
+      <path d="M-12 0 L-4.00 20 M-8 0 L-2.67 20 M-4 0 L-1.33 20 M0 0 L0.00 20 M4 0 L1.33 20 M8 0 L2.67 20 M12 0 L4.00 20 M-14 7 H14 M-10 14 H10" stroke="#6B7B8C" stroke-width="0.7" opacity="0.7"/>
+      <path d="M-16 0 C-14 12 -5 22 0 22 C5 22 14 12 16 0 Z" fill="none" stroke="#6B7B8C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 0 L48 -6 C50 -6.4 51 -5 50 -3.5 L18 3 Z" fill="#D3DCE4" stroke="#6B7B8C" stroke-width="2" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="16" ry="2.5" fill="#BCC7D1" stroke="#6B7B8C" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

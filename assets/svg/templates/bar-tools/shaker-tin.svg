@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Shaker Tin">
+  <title>Shaker Tin</title>
+  <!-- BAR TOOL TEMPLATE: Boston-shaker tin, 100 tall, mouth half-width 29, base half-width 22. Origin = bottom centre, mouth up. To cap a shaker-glass: rotate(180) with origin at glass rim - 80 (20 px overlap). #shaker-tin-frost fades in when chilled.
+       Copy the inner <g id="shaker-tin"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 118) scale(1.05)">
+    <g id="shaker-tin">
+      <path id="shaker-tin-body" d="M-29 -100 H29 L22.4 -3 C22.2 -1 21 0 19 0 H-19 C-21 0 -22.2 -1 -22.4 -3 Z" fill="#D3DCE4"/>
+      <path d="M14 -97 H25 L19.5 -3 H11 Z" fill="#AEBBC6" opacity="0.7"/>
+      <path d="M-29 -100 H29 L28.5 -92 H-28.5 Z" fill="#BCC7D1"/>
+      <path d="M-22.2 -8 H22.2" stroke="#6B7B8C" stroke-width="1.5" opacity="0.6"/>
+      <path d="M-21 -86 H-16 L-14.5 -12 H-18.5 Z" fill="#FFFFFF" opacity="0.7"/>
+      <path d="M-8 -86 H-6 L-5.5 -12 H-7.5 Z" fill="#FFFFFF" opacity="0.45"/>
+      <g id="shaker-tin-frost" opacity="0">
+        <path d="M-29 -100 H29 L22.4 -3 C22.2 -1 21 0 19 0 H-19 C-21 0 -22.2 -1 -22.4 -3 Z" fill="#FFFFFF" opacity="0.45"/>
+        <g fill="#FFFFFF"><circle cx="-12" cy="-70" r="1.4"/><circle cx="4" cy="-60" r="1.1"/><circle cx="-4" cy="-40" r="1.5"/><circle cx="10" cy="-28" r="1.2"/><circle cx="-14" cy="-22" r="1"/><circle cx="14" cy="-78" r="1.2"/><circle cx="0" cy="-84" r="0.9"/></g>
+      </g>
+      <path id="shaker-tin-outline" d="M-29 -100 H29 L22.4 -3 C22.2 -1 21 0 19 0 H-19 C-21 0 -22.2 -1 -22.4 -3 Z" fill="none" stroke="#6B7B8C" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

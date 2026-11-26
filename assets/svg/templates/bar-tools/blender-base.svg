@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Blender Base">
+  <title>Blender Base</title>
+  <!-- BAR TOOL TEMPLATE: Blender motor base, 26 tall (top y=-26 is where blender-jar stands), with a dial and two buttons. Origin = bottom centre.
+       Copy the inner <g id="blender-base"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 90) scale(1.6)">
+    <g id="blender-base">
+      <path d="M-28 0 H28 L24 -24 C23.7 -25.3 22.8 -26 21.5 -26 H-21.5 C-22.8 -26 -23.7 -25.3 -24 -24 Z" fill="#3A4A5A" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="-20" y="-30" width="40" height="5" rx="1.5" fill="#52606D" stroke="#1F2933" stroke-width="2"/>
+      <circle cx="0" cy="-12" r="5.5" fill="#C9D3DC" stroke="#1F2933" stroke-width="1.8"/>
+      <path d="M0 -12 L0 -16" stroke="#1F2933" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="-14" cy="-12" r="2.4" fill="#7BC47F" stroke="#1F2933" stroke-width="1.2"/>
+      <circle cx="14" cy="-12" r="2.4" fill="#E26D5A" stroke="#1F2933" stroke-width="1.2"/>
+      <path d="M-24 -3 H24" stroke="#1F2933" stroke-width="1.2" opacity="0.5"/>
+    </g>
+  </g>
+</svg>

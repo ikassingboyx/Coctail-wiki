@@ -22,7 +22,7 @@
   <path d="M44 104 H85" stroke="#6B3F1F" stroke-width="2.5"/>
   <ellipse id="glass-rim" cx="64" cy="26" rx="22" ry="3.5" fill="#6B3F1F" stroke="#6B3F1F" stroke-width="3"/>
   <ellipse id="liquid" cx="64" cy="26.5" rx="19" ry="2" fill="#D8893A"/>
-  <g id="ice">
+  <g id="garnish-spear">
     <g transform="translate(52 18) rotate(-8) scale(0.72)">
       <path d="M-3.4 -17 H1.6 V17 H-3.4 Z" fill="#F9D65C" stroke="#C29A12" stroke-width="1" stroke-linejoin="round"/>
       <path d="M1.6 -17 H3.6 V17 H1.6 Z" fill="#C58A3A" stroke="#6B4A1A" stroke-width="0.9" stroke-linejoin="round"/>
@@ -30,6 +30,8 @@
       <path d="M-2 -14 V14" stroke="#FFF0A8" stroke-width="1" stroke-linecap="round"/>
       <path d="M0 -17 C-1 -21 -3 -23 -5 -24 C-3 -21 -2 -19 -1.5 -17 Z M1 -17 C1.5 -21 3 -24 5 -25 C4 -22 3 -19 2.4 -17 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
     </g>
+  </g>
+  <g id="ice">
     <path d="M41.6 26 C45 16 55 13 64 13 C73 13 83 16 86.4 26 Z" fill="#E8F2F7"/>
     <path d="M44 26.5 C52 23 76 23 84 26.5" fill="none" stroke="#D8893A" stroke-width="2" opacity="0.6"/>
     <g clip-path="url(#three-dots-and-a-dash-mound-clip)">

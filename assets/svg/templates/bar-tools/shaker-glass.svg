@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Shaker Glass">
+  <title>Shaker Glass</title>
+  <!-- BAR TOOL TEMPLATE: Boston-shaker mixing glass, 86 tall, rim half-width 25, inner bottom y=-7. Origin = bottom centre. Rim-left (pour lip) = (-25 -86). Ingredients are built in it; the shaker tin caps it.
+       Copy the inner <g id="shaker-glass"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 116) scale(1.2)">
+    <g id="shaker-glass">
+      <clipPath id="shaker-glass-clip"><path d="M-25 -86 H25 L19.86 -7 H-19.86 Z"/></clipPath>
+      <path id="shaker-glass-bowl" d="M-25 -86 H25 L19.6 -3 C19.4 -1 18.3 0 16.5 0 H-16.5 C-18.3 0 -19.4 -1 -19.6 -3 Z" fill="#EEF7FB"/>
+      <g id="shaker-glass-contents"></g>
+      <path id="shaker-glass-highlight" d="M-20 -80 H-16 L-13.5 -11 H-16.5 Z" fill="#FFFFFF" opacity="0.6"/>
+      <path id="shaker-glass-outline" d="M-25 -86 H25 L19.6 -3 C19.4 -1 18.3 0 16.5 0 H-16.5 C-18.3 0 -19.4 -1 -19.6 -3 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-19.6 -7 H19.6" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+      <path d="M-24.4 -80 H24.4" stroke="#6E98AE" stroke-width="1.5" opacity="0.5"/>
+    </g>
+  </g>
+</svg>
