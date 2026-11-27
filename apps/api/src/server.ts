@@ -37,6 +37,16 @@ await app.register(fastifyStatic, {
   allowedPath: (pathName) => pathName.startsWith("/cocktails/") || pathName.startsWith("/ingredients/"),
 });
 
+/** Step-by-step making-of animations: /animations/<slug>/<slug>.svg (assets/animations/). */
+const animationsRoot = fileURLToPath(new URL("../../../assets/animations/", import.meta.url));
+await app.register(fastifyStatic, {
+  root: animationsRoot,
+  prefix: "/animations/",
+  decorateReply: false,
+  maxAge: "1d",
+  allowedPath: (pathName) => pathName.endsWith(".svg"),
+});
+
 await cocktailStore.reload();
 
 /** Short browser cache; after that the browser revalidates and gets a 304 if nothing changed. */

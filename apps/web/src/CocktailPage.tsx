@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 
 import { CocktailCard } from './CocktailCard'
-import { useCocktail } from './cocktails'
+import { cocktailAnimationUrl, useCocktail } from './cocktails'
 
 /** /cocktails/:slug - instant when the list is cached, otherwise one ~1 KB request. */
 export function CocktailPage() {
@@ -19,6 +19,15 @@ export function CocktailPage() {
       {cocktail ? (
         <section className="cocktail-grid">
           <CocktailCard cocktail={cocktail} showIngredientIcons />
+          <img
+            src={cocktailAnimationUrl(cocktail.slug)}
+            alt={`How to make a ${cocktail.name}`}
+            width={320}
+            height={280}
+            onError={(event) => {
+              event.currentTarget.hidden = true
+            }}
+          />
         </section>
       ) : null}
     </main>

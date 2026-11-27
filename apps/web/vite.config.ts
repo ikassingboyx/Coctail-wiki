@@ -14,6 +14,11 @@ export default defineConfig({
         target: 'http://localhost:3000',
         changeOrigin: true,
       },
+      // Making-of animations (assets/animations/).
+      '/animations': {
+        target: 'http://localhost:3000',
+        changeOrigin: true,
+      },
     },
   },
 })

@@ -58,6 +58,10 @@ export function cocktailSvgUrl(slug: string): string {
   return `/svg/cocktails/${slug}/${slug}.svg`
 }
 
+export function cocktailAnimationUrl(slug: string): string {
+  return `/animations/${slug}/${slug}.svg`
+}
+
 const EXTRA: Record<string, string> = { ł: 'l', Ł: 'L', ø: 'o', Ø: 'O', æ: 'ae', Æ: 'AE', ß: 'ss', œ: 'oe', Œ: 'OE', đ: 'd', Đ: 'D' }
 
 /** Same rule as slugify() in apps/api/src/recipes.ts and scripts/pipeline/check_new.py. */
