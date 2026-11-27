@@ -6,6 +6,7 @@ Checks (all recipe sources: data/recipes/cocktails/*.json, data/recipes/allrec.j
   3. ingredient without assets/svg/ingredients/<slug>/<slug>.svg
   4. cocktail without assets/svg/cocktails/<slug>/<slug>.svg
   5. recipe glassware not mapped in assets/svg/templates/glasses/glasses.json (glasswareToGlass)
+  6. cocktail without its making-of animation assets/animations/<slug>/<slug>.svg
 
 Usage:
   python3 scripts/pipeline/check_new.py          human report, exit 1 when something is missing
@@ -27,6 +28,7 @@ ING_LIST = os.path.join(ROOT, 'data', 'ingredients', 'ingredients.json')
 ALIASES = os.path.join(ROOT, 'data', 'ingredients', 'aliases.json')
 SVG = os.path.join(ROOT, 'assets', 'svg')
 GLASSES = os.path.join(SVG, 'templates', 'glasses', 'glasses.json')
+ANIM = os.path.join(ROOT, 'assets', 'animations')
 
 _EXTRA = {'ł': 'l', 'Ł': 'L', 'ø': 'o', 'Ø': 'O', 'æ': 'ae', 'Æ': 'AE', 'ß': 'ss', 'œ': 'oe', 'Œ': 'OE', 'đ': 'd', 'Đ': 'D'}
 
@@ -69,7 +71,7 @@ def check():
     aliases = _load(ALIASES, {})
     g2g = _load(GLASSES, {}).get('glasswareToGlass', {})
 
-    report = {'recipe_files': [], 'new_ingredients': {}, 'ingredient_svgs': [], 'cocktail_svgs': [], 'unmapped_glassware': {}}
+    report = {'recipe_files': [], 'new_ingredients': {}, 'ingredient_svgs': [], 'cocktail_svgs': [], 'unmapped_glassware': {}, 'animations': []}
     for slug, (r, src) in sorted(recs.items()):
         if not os.path.isfile(os.path.join(REC_DIR, slug + '.json')):
             report['recipe_files'].append({'slug': slug, 'source': src})
@@ -79,6 +81,8 @@ def check():
                 report['new_ingredients'].setdefault(n, []).append(slug)
         if not os.path.isfile(os.path.join(SVG, 'cocktails', slug, slug + '.svg')):
             report['cocktail_svgs'].append(slug)
+        if not os.path.isfile(os.path.join(ANIM, slug, slug + '.svg')):
+            report['animations'].append(slug)
         gw = r.get('glassware')
         if gw and gw not in g2g:
             report['unmapped_glassware'].setdefault(gw, []).append(slug)
@@ -112,8 +116,10 @@ def text(rep, hook=False):
                      '; '.join(f"\"{g}\" (used by {', '.join(s)})" for g, s in sorted(rep['unmapped_glassware'].items())))
     if rep['cocktail_svgs']:
         lines.append('- Cocktail SVGs missing: ' + ', '.join(rep['cocktail_svgs']))
+    if rep['animations']:
+        lines.append('- Making-of animations missing (build after the cocktail SVG): ' + ', '.join(rep['animations']))
     if not hook and is_clean(rep):
-        lines.append('All recipes, ingredients and SVGs are complete.')
+        lines.append('All recipes, ingredients, SVGs and animations are complete.')
     return '\n'.join(lines)
 
 
