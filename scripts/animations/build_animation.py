@@ -313,11 +313,16 @@ def lighten(c, k):
 
 
 # ----------------------------------------------------------------------------- ingredients
+ALIASES = json.load(open(os.path.join(ROOT, 'data', 'ingredients', 'aliases.json'), encoding='utf-8'))
+
+
 class Ingredient:
-    """An existing ingredient SVG, plus what the animation needs to pour it."""
+    """An existing ingredient SVG, plus what the animation needs to pour it.
+    The recipe name goes through data/ingredients/aliases.json first ("Fresh Lime Juice" -> Lime Juice),
+    the same as scripts/pipeline/check_new.py, so slug, SVG and colour rules use the canonical ingredient."""
 
     def __init__(self, name, amount):
-        self.name, self.amount, self.slug = name, amount, slugify(name)
+        self.name, self.amount, self.slug = name, amount, slugify(ALIASES.get(name, name))
         path = os.path.join(SVG, 'ingredients', self.slug, self.slug + '.svg')
         if not os.path.exists(path):
             raise FileNotFoundError(f'{path} missing - draw the ingredient SVG first (add-cocktail skill)')

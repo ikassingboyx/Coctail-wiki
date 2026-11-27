@@ -234,9 +234,11 @@ def make_templates_batch4():
                            '<ellipse cx="-1.4" cy="-1.5" rx="0.6" ry="1.3" fill="#FFFFFF" opacity="0.3"/>', sc=8)
 
 
-def build_opaque(slug, name, glass, comment, liquid, surface='', ice='', rim='', front='', defs=''):
+def build_opaque(slug, name, glass, comment, liquid, surface='', ice='', rim='', front='', defs='', spear=''):
     """Opaque vessels (clay cup, copper mug, tiki): #liquid is the surface ellipse at the rim.
     surface  markup drawn on the liquid surface (bubbles); ice  cube tops poking above the surface;
+    spear    garnish standing in the ice (#garnish-spear, drawn just before #ice so the ice hides its foot;
+             kept out of #ice so the animation can add it at the garnish step);
     rim      garnish slit onto the rim (after the liquid); front  garnish on top of everything."""
     s = open(os.path.join(SVG, 'templates', 'glasses', glass, glass + '.svg')).read()
     gname = re.search(r'<title>(.*?)</title>', s).group(1)
@@ -248,6 +250,8 @@ def build_opaque(slug, name, glass, comment, liquid, surface='', ice='', rim='',
     extra = ''
     if surface:
         extra += '  <g id="liquid-texture">\n' + indent(surface, 4) + '\n  </g>\n'
+    if spear:
+        extra += '  <g id="garnish-spear">\n' + indent(spear, 4) + '\n  </g>\n'
     extra += '  <g id="ice">' + ('\n' + indent(ice, 4) + '\n  ' if ice else '') + '</g>\n'
     if rim:
         extra += '  <g id="garnish-rim">\n' + indent(rim, 4) + '\n  </g>\n'
@@ -1195,7 +1199,7 @@ def batch15():
                 + '\n'.join(indent(place('maraschino-cherry', x, y, -20, 0.6), 2) for x, y in [(86, 14), (80.5, 18.2), (75, 22.4)]) + '\n</g>')
     build_opaque('three-dots-and-a-dash', 'Three Dots and a Dash', 'tiki-mug',
                  'Built from templates/glasses/tiki-mug ("Tiki glass", opaque: #liquid is the surface ellipse). Shaken rhum agricole, aged rum, falernum, allspice dram, honey, lime, orange, Angostura, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: amber at the surface; garnish: three cherries on a pick (templates/garnishes/maraschino-cherry — the "three dots") and a pineapple spear standing in the ice (templates/garnishes/pineapple-spear — the "dash").',
-                 '#D8893A', defs=defs, ice=place('pineapple-spear', 52, 18, -8, 0.72) + '\n' + mound, front=cherries)
+                 '#D8893A', defs=defs, spear=place('pineapple-spear', 52, 18, -8, 0.72), ice=mound, front=cherries)
     build('toronto', 'Toronto', 'cocktail-glass',
           f'Built from {CG}. Stirred rye, Fernet-Branca, sugar, Angostura: clear deep amber-brown, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
           '#8C4822', front=place('orange-zest', 99, 25, -38))
@@ -1280,7 +1284,14 @@ def batch_whiskey_sour():
           front=place('bitters-drops', 56, 63, 0, 0.9) + '\n' + place('maraschino-cherry', 79, 59, -12, 0.8))
 
 
-BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour}
+def batch_singapore_sling():
+    build('singapore-sling', 'Singapore Sling', 'highball',
+          'Built from templates/glasses/highball. Gin, Cherry Heering, Cointreau, Bénédictine, pineapple, lime, grenadine and Angostura, shaken and strained over fresh ice: hazy coral pink-red with a thin pale pink pineapple froth, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: pineapple slice slit onto the rim (templates/garnishes/pineapple-wedge) with a maraschino cherry beside it (templates/garnishes/maraschino-cherry).',
+          '#E0605E', ice=cubes(HB_ICE), froth=('#F4B8AE', 3), rim=place('pineapple-wedge', 80, 37, 6, 0.8),
+          front=place('maraschino-cherry', 70, 27, -12, 0.75))
+
+
+BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling}
 
 if __name__ == '__main__':
     make_templates()

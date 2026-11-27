@@ -1,0 +1,56 @@
+{
+  "id": "7c3e9a52-4f1b-5d8e-a6c2-9b0f3e1d8a47",
+  "name": "Singapore Sling",
+  "slug": "singapore-sling",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball glass",
+  "garnish": "Pineapple slice and maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cherry Liqueur (Cherry Heering)",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "DOM Bénédictine",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Fresh Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Combine all ingredients in a cocktail shaker filled with ice.",
+    "Shake hard until well chilled, about 10–15 seconds.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Garnish with a pineapple slice and a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "shaken",
+    "gin",
+    "fruity",
+    "long drink"
+  ]
+}

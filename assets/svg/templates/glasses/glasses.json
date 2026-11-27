@@ -24,7 +24,8 @@
     "Tiki mug": "tiki-mug",
     "Tiki glass": "tiki-mug",
     "Tiki bowl or Highball": "tiki-bowl",
-    "Clay cup or Highball": "clay-cup"
+    "Clay cup or Highball": "clay-cup",
+    "Highball glass": "highball"
   },
   "glasses": [
     {
@@ -225,7 +226,8 @@
       "defaultLiquidY": 38,
       "description": "Straight tall tumbler with a thick base.",
       "aliases": [
-        "Highball"
+        "Highball",
+        "Highball glass"
       ],
       "cocktails": [
         "arnold-palmer",
@@ -252,6 +254,7 @@
         "rum-swizzle",
         "safe-sex-on-the-beach",
         "sherry-cobbler",
+        "singapore-sling",
         "snowball",
         "szarlotka",
         "vampiro",
