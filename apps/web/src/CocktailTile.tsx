@@ -1,17 +1,7 @@
 import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
-import drinkColors from 'virtual:drink-colors'
 
-import { type Cocktail, cocktailSvgUrl } from './cocktails'
-
-/** Lamplight: used for drinks the pipeline hasn't drawn yet. */
-const FALLBACK_COLOR = '#C27A35'
-
-/** "Wściekły Pies (Mad Dog)" -> ["Wściekły Pies", "(Mad Dog)"], so the aside can be set quieter. */
-function splitName(name: string): [main: string, aside?: string] {
-  const match = name.match(/^(.+?)\s*(\([^)]*\))$/)
-  return match ? [match[1], match[2]] : [name]
-}
+import { type Cocktail, cocktailSvgUrl, drinkColor, splitName } from './cocktails'
 
 type CocktailTileProps = {
   cocktail: Cocktail
@@ -30,7 +20,7 @@ export function CocktailTile({ cocktail, index, headingLevel = 3 }: CocktailTile
   const ingredients = (cocktail.ingredients ?? []).map((ingredient) => ingredient.name).join(', ')
   const Heading = headingLevel === 4 ? 'h4' : 'h3'
   const style = {
-    '--drink': drinkColors[cocktail.slug] ?? FALLBACK_COLOR,
+    '--drink': drinkColor(cocktail.slug),
     '--i': index,
   } as CSSProperties
 

@@ -1,11 +1,16 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile } from "node:fs/promises";
 
-import { cocktailsDir } from "./recipes.js";
+import { cocktailsDir, loadIngredientNames, slugify } from "./recipes.js";
 
 export type CocktailIngredient = {
   name: string;
   amount: string;
+  /**
+   * The registered ingredient's slug: its picture is /svg/ingredients/<slug>/<slug>.svg. The name keeps the
+   * recipe's own wording ("Cherry Liqueur (Cherry Heering)"), the slug follows the alias ("cherry-heering").
+   */
+  slug: string;
 };
 
 export type Cocktail = {
@@ -36,6 +41,7 @@ function etagOf(value: unknown): string {
 
 async function readAll(): Promise<Cocktail[]> {
   const entries = await readdir(cocktailsDir, { withFileTypes: true });
+  const registeredName = await loadIngredientNames();
 
   const files = entries
     .filter((entry) => entry.isFile() && entry.name.endsWith(".json"))
@@ -55,7 +61,11 @@ async function readAll(): Promise<Cocktail[]> {
         preparationMethod: cocktail.preparationMethod,
         glassware: cocktail.glassware,
         garnish: cocktail.garnish,
-        ingredients: cocktail.ingredients ?? [],
+        ingredients: (cocktail.ingredients ?? []).map(({ name, amount }) => ({
+          name,
+          amount,
+          slug: slugify(registeredName(name)),
+        })),
         steps: cocktail.steps ?? [],
         tags: cocktail.tags ?? [],
       } satisfies Cocktail;
@@ -64,7 +74,8 @@ async function readAll(): Promise<Cocktail[]> {
 }
 
 /**
- * In-memory copy of data/recipes/cocktails/. Files are read once at startup and again only when
+ * In-memory copy of data/recipes/cocktails/ (ingredient slugs through loadIngredientNames(), the pipeline's rule).
+ * Files are read once at startup and again only when
  * reload() is called (after the admin POST saves a recipe). Editing a JSON file by hand needs an
  * API restart to show up.
  */

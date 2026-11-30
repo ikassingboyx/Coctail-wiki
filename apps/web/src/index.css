@@ -53,6 +53,11 @@
   box-sizing: border-box;
 }
 
+/* `hidden` wins over component `display` rules (a drink or bottle image that failed to load hides itself). */
+[hidden] {
+  display: none !important;
+}
+
 html {
   background: var(--night);
 }

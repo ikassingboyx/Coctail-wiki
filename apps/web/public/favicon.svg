@@ -1,18 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 128 128" role="img" aria-label="Cocktail Wiki">
   <title>Cocktail Wiki</title>
-  <!-- The coupe from assets/svg/templates/glasses/coupe.svg on a black tile, lit from below like the home-page niches. -->
+  <!-- The coupe from assets/svg/templates/glasses/coupe.svg on a transparent ground, so it sits on the page's
+       dark background and on light or dark browser tabs alike. Scaled to fill the canvas; thick outline for 16 px. -->
   <defs>
-    <radialGradient id="favicon-glow" cx="64" cy="132" r="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#C27A35" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#C27A35" stop-opacity="0"/>
-    </radialGradient>
     <clipPath id="favicon-bowl-clip">
       <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"/>
     </clipPath>
   </defs>
-  <rect width="128" height="128" rx="28" fill="#000000"/>
-  <rect width="128" height="128" rx="28" fill="url(#favicon-glow)"/>
-  <g transform="translate(64 64) scale(1.1) translate(-64 -78)">
+  <g transform="translate(64 64) scale(1.34) translate(-64 -77)">
     <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="5"/>
     <rect x="61.5" y="67" width="5" height="47" rx="1.5" fill="#EEF7FB" stroke="#6E98AE" stroke-width="4"/>
     <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB"/>

@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
-import { useNavigate, useSearchParams } from 'react-router-dom'
+import { useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 
 import './App.css'
 import { type Cocktail, cocktailSvgUrl, ingredientSvgUrl, useCocktails } from './cocktails'
 import { CocktailTile } from './CocktailTile'
+import { EmptyCoupe } from './EmptyCoupe'
 import { FilterMenu } from './FilterMenu'
 import { describeResults, groupByDifficulty, METHODS, SORTS, SPIRITS } from './filters'
 import { preloadInBackground } from './ingredientPreloader'
+import { rememberListUrl } from './listLocation'
 import { SearchBar } from './SearchBar'
 import { matchRange, searchByName } from './searchCocktails'
 
@@ -19,6 +21,7 @@ type ParamKey = 'q' | 'spirit' | 'method' | 'sort'
 
 function App() {
   const navigate = useNavigate()
+  const { search } = useLocation()
   const [params, setParams] = useSearchParams()
   const spirit = SPIRITS.find((s) => s.id === params.get('spirit'))
   const method = METHODS.find((m) => m.id === params.get('method'))
@@ -30,10 +33,12 @@ function App() {
   const { data: cocktails = [], isPending, isFetching, error, refetch } = useCocktails()
   const [lightsOn, setLightsOn] = useState(() => !lightsOnPlayed)
 
+  useEffect(() => rememberListUrl(search), [search])
+
   // Approach C: once the list is here, warm the cache with every ingredient SVG in the background.
   useEffect(() => {
     preloadInBackground(
-      cocktails.flatMap((cocktail) => (cocktail.ingredients ?? []).map((i) => ingredientSvgUrl(i.name))),
+      cocktails.flatMap((cocktail) => (cocktail.ingredients ?? []).map(ingredientSvgUrl)),
     )
   }, [cocktails])
 
@@ -95,7 +100,7 @@ function App() {
   const filtered = Boolean(spirit || method || sort.id !== 'name')
 
   return (
-    <div className="home">
+    <div className="page">
       <div className="backdrop" aria-hidden="true" />
 
       <header className="masthead wrap">
@@ -271,26 +276,6 @@ function SuggestionRow({ cocktail, query }: { cocktail: Cocktail; query: string 
         </span>
       </span>
     </>
-  )
-}
-
-/** An empty coupe, drawn from assets/svg/templates/glasses/coupe.svg so it matches the drinks. */
-function EmptyCoupe() {
-  return (
-    <svg className="empty-glass" viewBox="0 0 128 128" width="128" height="128" aria-hidden="true">
-      <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" strokeWidth="3" />
-      <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" strokeWidth="2.5" />
-      <ellipse cx="64" cy="88" rx="4.5" ry="3" fill="#EEF7FB" stroke="#6E98AE" strokeWidth="2" />
-      <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB" />
-      <path d="M30 42 C32 52 40 59 50 62 L51 59 C43 56 37 50 36 42 Z" fill="#FFFFFF" opacity="0.6" />
-      <path
-        d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"
-        fill="none"
-        stroke="#6E98AE"
-        strokeWidth="3"
-        strokeLinejoin="round"
-      />
-    </svg>
   )
 }
 

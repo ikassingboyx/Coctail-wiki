@@ -3,6 +3,8 @@
 Checks (all recipe sources: data/recipes/cocktails/*.json, data/recipes/allrec.json, data/recipes/cocktails-2.json):
   1. recipe in a bulk file without its own data/recipes/cocktails/<slug>.json
   2. recipe ingredient (after data/ingredients/aliases.json) missing from data/ingredients/ingredients.json
+  2b. recipe file whose ingredient wording is not the registered name ("Fresh Lime Juice" -> "Lime Juice");
+      --fix-names rewrites those files
   3. ingredient without assets/svg/ingredients/<slug>/<slug>.svg
   4. cocktail without assets/svg/cocktails/<slug>/<slug>.svg
   5. recipe glassware not mapped in assets/svg/templates/glasses/glasses.json (glasswareToGlass)
@@ -11,6 +13,7 @@ Checks (all recipe sources: data/recipes/cocktails/*.json, data/recipes/allrec.j
 Usage:
   python3 scripts/pipeline/check_new.py          human report, exit 1 when something is missing
   python3 scripts/pipeline/check_new.py --json   machine-readable report
+  python3 scripts/pipeline/check_new.py --fix-names   rewrite recipe files to the registered ingredient names, then report
   python3 scripts/pipeline/check_new.py --hook   for the UserPromptSubmit hook: prints nothing when all is done,
                                                  otherwise a short task list for Claude (always exits 0)
 Workflow that fixes what this reports: .claude/skills/add-cocktail/SKILL.md
@@ -48,6 +51,34 @@ def _load(path, default):
         return default
 
 
+def name_resolver():
+    """Recipe wording -> registered ingredient name, or None when the wording stands for several ingredients.
+
+    Same rule as resolveIngredientName() in apps/api/src/recipes.ts (the API applies it when a recipe is posted):
+      1. data/ingredients/aliases.json, by exact wording, then ignoring case, accents and punctuation;
+      2. the registered name with the same slug ("maraschino liqueur" -> "Maraschino Liqueur");
+      3. otherwise the wording itself: a new ingredient, to be registered by the add-cocktail workflow.
+    An alias whose value is a list ("Orange, Lemon and Apple") splits one line into several ingredients; how to
+    share the amount is a person's call, so those return None and are never rewritten automatically."""
+    names = _load(ING_LIST, [])
+    aliases = _load(ALIASES, {})
+    by_slug = {slugify(n): n for n in names}
+    alias_by_slug = {slugify(k): v for k, v in aliases.items()}
+
+    def resolve(wording):
+        target = aliases[wording] if wording in aliases else alias_by_slug.get(slugify(wording), wording)
+        if isinstance(target, list):
+            return None
+        return by_slug.get(slugify(target), target)
+
+    def targets(wording):
+        """Every registered (or new) ingredient a recipe line stands for."""
+        target = aliases[wording] if wording in aliases else alias_by_slug.get(slugify(wording), wording)
+        return [resolve(t) or t for t in target] if isinstance(target, list) else [resolve(wording)]
+
+    return resolve, targets
+
+
 def recipes():
     """slug -> (recipe, source). The per-cocktail file wins over the bulk files."""
     out = {}
@@ -68,17 +99,25 @@ def recipes():
 def check():
     recs = recipes()
     names = set(_load(ING_LIST, []))
-    aliases = _load(ALIASES, {})
     g2g = _load(GLASSES, {}).get('glasswareToGlass', {})
 
-    report = {'recipe_files': [], 'new_ingredients': {}, 'ingredient_svgs': [], 'cocktail_svgs': [], 'unmapped_glassware': {}, 'animations': []}
+    resolve, targets = name_resolver()
+
+    report = {'recipe_files': [], 'new_ingredients': {}, 'ingredient_names': [], 'ingredient_svgs': [], 'cocktail_svgs': [],
+              'unmapped_glassware': {}, 'animations': []}
     for slug, (r, src) in sorted(recs.items()):
-        if not os.path.isfile(os.path.join(REC_DIR, slug + '.json')):
+        has_file = os.path.isfile(os.path.join(REC_DIR, slug + '.json'))
+        if not has_file:
             report['recipe_files'].append({'slug': slug, 'source': src})
         for ing in r.get('ingredients', []):
-            n = aliases.get(ing.get('name', ''), ing.get('name', ''))
-            if n and n not in names:
-                report['new_ingredients'].setdefault(n, []).append(slug)
+            wording = ing.get('name', '')
+            for n in targets(wording):
+                if n and n not in names:
+                    report['new_ingredients'].setdefault(n, []).append(slug)
+            if has_file:
+                registered = resolve(wording)
+                if registered != wording:
+                    report['ingredient_names'].append({'recipe': slug, 'from': wording, 'to': registered})
         if not os.path.isfile(os.path.join(SVG, 'cocktails', slug, slug + '.svg')):
             report['cocktail_svgs'].append(slug)
         if not os.path.isfile(os.path.join(ANIM, slug, slug + '.svg')):
@@ -109,6 +148,16 @@ def text(rep, hook=False):
     if rep['new_ingredients']:
         lines.append('- New ingredients (not in data/ingredients/ingredients.json, not an alias): ' +
                      '; '.join(f"{n} (used by {', '.join(s)})" for n, s in sorted(rep['new_ingredients'].items())))
+    if rep['ingredient_names']:
+        auto = [x for x in rep['ingredient_names'] if x['to']]
+        manual = [x for x in rep['ingredient_names'] if not x['to']]
+        if auto:
+            lines.append('- Recipe ingredient names that are not the registered name (fix with '
+                         '`python3 scripts/pipeline/check_new.py --fix-names`, then rebuild those animations): ' +
+                         '; '.join(f"{x['recipe']}: \"{x['from']}\" -> \"{x['to']}\"" for x in auto))
+        if manual:
+            lines.append('- Recipe lines that stand for several ingredients (split them by hand, sharing the amount): ' +
+                         '; '.join(f"{x['recipe']}: \"{x['from']}\"" for x in manual))
     if rep['ingredient_svgs']:
         lines.append('- Ingredient SVGs missing: ' + ', '.join(f"{x['name']} -> assets/svg/ingredients/{x['slug']}/{x['slug']}.svg" for x in rep['ingredient_svgs']))
     if rep['unmapped_glassware']:
@@ -123,8 +172,36 @@ def text(rep, hook=False):
     return '\n'.join(lines)
 
 
+def fix_names():
+    """Rewrites data/recipes/cocktails/*.json so every ingredient uses its registered name. Key order, 2-space
+    indent and the file's final newline (or its absence) are kept. Returns [(recipe, from, to)]."""
+    resolve, _ = name_resolver()
+    changed = []
+    for fn in sorted(os.listdir(REC_DIR)) if os.path.isdir(REC_DIR) else []:
+        if not fn.endswith('.json'):
+            continue
+        path = os.path.join(REC_DIR, fn)
+        raw = open(path, encoding='utf-8').read()
+        recipe = json.loads(raw)
+        edits = []
+        for ing in recipe.get('ingredients', []):
+            registered = resolve(ing.get('name', ''))
+            if registered and registered != ing['name']:
+                edits.append((fn[:-5], ing['name'], registered))
+                ing['name'] = registered
+        if edits:
+            out = json.dumps(recipe, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else '')
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(out)
+            changed += edits
+    return changed
+
+
 def main():
     args = sys.argv[1:]
+    if '--fix-names' in args:
+        for recipe, old, new in fix_names():
+            print(f'{recipe}: "{old}" -> "{new}"')
     if '--hook' in args:
         try:
             rep = check()

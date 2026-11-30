@@ -8,36 +8,29 @@ export type Spirit = {
   withPhrase?: string
   /** Goes before "cocktails" in the results heading, e.g. "alcohol-free". */
   adjective?: string
+  /** Ingredient names that count as this spirit (not set for alcohol-free, which goes by tags). */
+  pattern?: RegExp
   matches: (cocktail: Cocktail) => boolean
 }
 
-const containsIngredient =
-  (pattern: RegExp) =>
-  (cocktail: Cocktail): boolean =>
-    (cocktail.ingredients ?? []).some((ingredient) => pattern.test(ingredient.name))
+/** A spirit recognised by its ingredient names, e.g. /whiske?y|bourbon|scotch/ for whiskey. */
+function bySpiritName(id: string, label: string, withPhrase: string, pattern: RegExp): Spirit {
+  return {
+    id,
+    label,
+    withPhrase,
+    pattern,
+    matches: (cocktail) => (cocktail.ingredients ?? []).some((ingredient) => pattern.test(ingredient.name)),
+  }
+}
 
 export const SPIRITS: Spirit[] = [
-  { id: 'gin', label: 'Gin', withPhrase: 'with gin', matches: containsIngredient(/\bgin\b/i) },
-  { id: 'rum', label: 'Rum', withPhrase: 'with rum', matches: containsIngredient(/\brum\b/i) },
-  {
-    id: 'whiskey',
-    label: 'Whiskey',
-    withPhrase: 'with whiskey',
-    matches: containsIngredient(/whiske?y|bourbon|scotch/i),
-  },
-  { id: 'vodka', label: 'Vodka', withPhrase: 'with vodka', matches: containsIngredient(/vodka/i) },
-  {
-    id: 'tequila',
-    label: 'Tequila & mezcal',
-    withPhrase: 'with tequila or mezcal',
-    matches: containsIngredient(/tequila|mezcal/i),
-  },
-  {
-    id: 'brandy',
-    label: 'Brandy',
-    withPhrase: 'with brandy',
-    matches: containsIngredient(/brandy|cognac|calvados|pisco|armagnac/i),
-  },
+  bySpiritName('gin', 'Gin', 'with gin', /\bgin\b/i),
+  bySpiritName('rum', 'Rum', 'with rum', /\brum\b/i),
+  bySpiritName('whiskey', 'Whiskey', 'with whiskey', /whiske?y|bourbon|scotch/i),
+  bySpiritName('vodka', 'Vodka', 'with vodka', /vodka/i),
+  bySpiritName('tequila', 'Tequila & mezcal', 'with tequila or mezcal', /tequila|mezcal/i),
+  bySpiritName('brandy', 'Brandy', 'with brandy', /brandy|cognac|calvados|pisco|armagnac/i),
   {
     id: 'alcohol-free',
     label: 'Alcohol-free',
@@ -109,4 +102,57 @@ export function describeResults(count: number, { query, spirit, method, sort }: 
   if (q) words.push(count === 1 ? 'matches' : 'match', `“${q}”`)
   const text = words.join(' ')
   return sort?.phrase ? `${text}, ${sort.phrase}` : text
+}
+
+/**
+ * The spirit a drink is built on: alcohol-free if it is, otherwise the spirit of its first ingredient that
+ * is one (recipes list the base first), e.g. brandy for a Between the Sheets (brandy, rum, triple sec).
+ */
+export function baseSpirit(cocktail: Cocktail): Spirit | undefined {
+  const alcoholFree = SPIRITS.find((spirit) => !spirit.pattern && spirit.matches(cocktail))
+  if (alcoholFree) return alcoholFree
+  for (const ingredient of cocktail.ingredients ?? []) {
+    const spirit = SPIRITS.find((s) => s.pattern?.test(ingredient.name))
+    if (spirit) return spirit
+  }
+  return undefined
+}
+
+export type Similar = {
+  /** Set when the list is "more with gin"; then `total` is how many drinks the gin filter shows. */
+  spirit?: Spirit
+  total: number
+  cocktails: Cocktail[]
+}
+
+/**
+ * Drinks to offer after a recipe (SPEC user story 5): others with the same base spirit, those sharing
+ * the most tags and the same method first. Without a base spirit, the closest drinks by tags.
+ */
+export function similarCocktails(cocktail: Cocktail, all: Cocktail[], count = 4): Similar {
+  const spirit = baseSpirit(cocktail)
+  const pool = (spirit ? all.filter(spirit.matches) : all).filter((other) => other.slug !== cocktail.slug)
+  const tags = new Set(cocktail.tags ?? [])
+  const score = (other: Cocktail) =>
+    (other.tags ?? []).filter((tag) => tags.has(tag)).length +
+    (other.preparationMethod === cocktail.preparationMethod ? 1 : 0)
+  const ranked = pool
+    .map((other) => ({ other, score: score(other) }))
+    .filter((entry) => spirit || entry.score > 0)
+    .sort((a, b) => b.score - a.score || a.other.name.localeCompare(b.other.name))
+  return { spirit, total: pool.length + 1, cocktails: ranked.slice(0, count).map((entry) => entry.other) }
+}
+
+/** "Easy", "Medium", "Hard" for a recipe's difficulty. */
+export function difficultyLabel(difficulty?: string): string | undefined {
+  return DIFFICULTIES.find((level) => level.id === difficulty)?.label
+}
+
+/** "Shaken", "Stirred"… for a recipe's `preparationMethod`; unknown methods are shown as written. */
+export function methodLabel(preparationMethod?: string): string | undefined {
+  if (!preparationMethod) return undefined
+  return (
+    METHODS.find((method) => method.id === preparationMethod)?.label ??
+    preparationMethod.charAt(0).toUpperCase() + preparationMethod.slice(1)
+  )
 }

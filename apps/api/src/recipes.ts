@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 
 import { z } from "zod";
 
@@ -64,17 +64,51 @@ export function cocktailId(slug: string): string {
   return uuidV5(`cocktail:${slug}`, NAMESPACE_URL);
 }
 
+const ingredientsFile = new URL("../../../data/ingredients/ingredients.json", import.meta.url);
+const aliasesFile = new URL("../../../data/ingredients/aliases.json", import.meta.url);
+
+async function readJson<T>(url: URL, fallback: T): Promise<T> {
+  try {
+    return JSON.parse(await readFile(url, "utf8")) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+/**
+ * Recipe wording -> registered ingredient name. Same rule as name_resolver() in scripts/pipeline/check_new.py:
+ * 1. data/ingredients/aliases.json, by exact wording, then ignoring case, accents and punctuation
+ *    ("Fresh Lime Juice" -> "Lime Juice"); 2. the registered name with the same slug ("maraschino liqueur" ->
+ * "Maraschino Liqueur"); 3. otherwise the wording itself (a new ingredient for the pipeline to register).
+ * Aliases that stand for several ingredients (a list) are left as written: splitting the amount is a person's call.
+ * Read from disk on every call, so a new alias or ingredient counts at once.
+ */
+export async function loadIngredientNames(): Promise<(wording: string) => string> {
+  const names = await readJson<string[]>(ingredientsFile, []);
+  const aliases = await readJson<Record<string, string | string[]>>(aliasesFile, {});
+  const bySlug = new Map(names.map((name) => [slugify(name), name]));
+  const aliasBySlug = new Map(Object.entries(aliases).map(([wording, target]) => [slugify(wording), target]));
+  return (wording) => {
+    const target = Object.hasOwn(aliases, wording) ? aliases[wording] : (aliasBySlug.get(slugify(wording)) ?? wording);
+    if (Array.isArray(target)) return wording;
+    return bySlug.get(slugify(target)) ?? target;
+  };
+}
+
 export class RecipeExistsError extends Error {}
 
 /**
- * Writes data/recipes/cocktails/<slug>.json. Fails with RecipeExistsError when the file already exists
- * (the "wx" flag makes the existence check and the write one atomic step).
+ * Writes data/recipes/cocktails/<slug>.json with every ingredient under its registered name (loadIngredientNames),
+ * so the recipe, its pictures and its animation all use one name. Unknown ingredients are kept as written; the
+ * pipeline registers them. Fails with RecipeExistsError when the file already exists (the "wx" flag makes the
+ * existence check and the write one atomic step).
  */
 export async function saveCocktail(input: NewCocktail): Promise<NewCocktail & { id: string; slug: string }> {
   const slug = input.slug ?? cocktailSlug(input.name);
   if (!SLUG_RE.test(slug)) {
     throw new z.ZodError([{ code: "custom", path: ["name"], message: "name must contain letters or digits", input: input.name }]);
   }
+  const registeredName = await loadIngredientNames();
   const recipe = {
     id: input.id ?? cocktailId(slug),
     name: input.name,
@@ -83,7 +117,7 @@ export async function saveCocktail(input: NewCocktail): Promise<NewCocktail & { 
     preparationMethod: input.preparationMethod,
     glassware: input.glassware,
     garnish: input.garnish,
-    ingredients: input.ingredients,
+    ingredients: input.ingredients.map((ingredient) => ({ ...ingredient, name: registeredName(ingredient.name) })),
     steps: input.steps,
     tags: input.tags,
   };
