@@ -1,13 +1,52 @@
 :root {
-  font-family: Inter, 'Segoe UI', sans-serif;
+  /* Night: deepest ground. Tobacco: the room's base tone. Lamplight, Oxblood and Verdigris: only in the
+     background gradient. Bone and Smoke: text. */
+  --night: #000000;
+  --tobacco: #130d0a;
+  --lamplight: #c27a35;
+  --oxblood: #6e1c20;
+  --verdigris: #1e544e;
+  --bone: #f1e9da;
+  --smoke: #a39886;
+  --line: rgb(241 233 218 / 0.1);
+  --line-strong: rgb(241 233 218 / 0.2);
+  --surface: #15100d;
+
+  /* Marcellus: flared Roman capitals with a lowercase, like an engraved bar sign. One weight (400). */
+  --font-display: 'Marcellus', Optima, Candara, 'Palatino Linotype', Georgia, serif;
+  --font-ui: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Shape rule: cards and menus 16px (cards arched on top), rows inside a menu 10px, controls are pills. */
+  --radius: 16px;
+  --radius-inner: 10px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+  --gutter: 24px;
+  --content: 1240px;
+
+  color-scheme: dark;
+  font-family: var(--font-ui);
   line-height: 1.5;
   font-weight: 400;
-  color: #e2e8f0;
-  background: #020817;
+  color: var(--bone);
+  background: var(--night);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --gutter: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 * {
@@ -15,14 +54,13 @@
 }
 
 html {
-  background: #020817;
+  background: var(--night);
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  background: radial-gradient(circle at top, rgba(59, 130, 246, 0.2), transparent 30%),
-    #020817;
+  background: var(--night);
 }
 
 button,
@@ -30,6 +68,7 @@ input,
 textarea,
 select {
   font: inherit;
+  color: inherit;
 }
 
 #root {
@@ -42,4 +81,26 @@ p,
 ul,
 ol {
   margin-top: 0;
+}
+
+::selection {
+  background: rgb(194 122 53 / 0.45);
+  color: var(--bone);
+}
+
+:focus-visible {
+  outline: 2px solid var(--bone);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }

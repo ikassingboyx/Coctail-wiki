@@ -1,42 +1,870 @@
+/* ==========================================================================
+   Home page (App.tsx): a back bar after dark. Every drink stands in its own
+   arched niche, lit in the colour of what is in the glass (--drink, read from
+   the cocktail SVG). The interface itself stays bone on a dark ground.
+   ========================================================================== */
+
+/* Own stacking context, so the fixed backdrop (z-index -1) paints above body's black but behind the page. */
+.home {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.wrap {
+  position: relative;
+  width: min(var(--content), 100% - 2 * var(--gutter));
+  margin-inline: auto;
+}
+
+/* The room: tobacco-dark ground with dim lamplight and oxblood at the top and a little verdigris low
+   in the corners. Fixed to the viewport, so every part of the page has it. The grain is blended with
+   `overlay`, so it only shows where there is colour, and it stops the dark gradient from banding. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(55% 48% at 12% 0%, rgb(194 122 53 / 0.15), transparent 70%),
+    radial-gradient(42% 52% at 92% 0%, rgb(110 28 32 / 0.24), transparent 72%),
+    radial-gradient(60% 60% at 100% 100%, rgb(30 84 78 / 0.24), transparent 72%),
+    radial-gradient(45% 45% at 0% 100%, rgb(110 28 32 / 0.1), transparent 70%),
+    linear-gradient(180deg, var(--tobacco) 0%, #0b0807 50%, #060505 100%);
+}
+
+.backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  opacity: 0.3;
+}
+
+/* ---------- Masthead ---------- */
+
+.masthead {
+  padding: clamp(32px, 4vw, 56px) 0 36px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark {
+  flex: none;
+  width: 48px;
+  height: 48px;
+}
+
+.wordmark {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 1.4rem + 1.8vw, 2.75rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--bone);
+}
+
+.lead {
+  margin: 22px 0;
+  max-width: 40ch;
+  font-size: 1.125rem;
+  line-height: 1.45;
+  color: var(--smoke);
+}
+
+/* ---------- Search and filters ---------- */
+
+.search-row {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+  max-width: 760px;
+}
+
+.search {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Search field and Filters button share one soft, translucent pill look, so they sit in the room
+   rather than on top of it. */
+.search-field,
+.filter-button {
+  height: 56px;
+  border: 1px solid rgb(241 233 218 / 0.1);
+  border-radius: 999px;
+  background: rgb(241 233 218 / 0.05);
+  box-shadow:
+    inset 0 1px 0 rgb(241 233 218 / 0.05),
+    0 14px 32px -20px rgb(0 0 0 / 0.9);
+  transition:
+    background-color 200ms var(--ease-out),
+    border-color 200ms var(--ease-out),
+    box-shadow 200ms var(--ease-out);
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px 0 20px;
+}
+
+.search-field:hover,
+.filter-button:hover {
+  background: rgb(241 233 218 / 0.07);
+  border-color: rgb(241 233 218 / 0.18);
+}
+
+.search-field:focus-within {
+  background: rgb(241 233 218 / 0.08);
+  border-color: rgb(241 233 218 / 0.36);
+  box-shadow:
+    0 0 0 4px rgb(241 233 218 / 0.06),
+    0 14px 32px -20px rgb(0 0 0 / 0.9);
+}
+
+.search-icon {
+  flex: none;
+  fill: none;
+  stroke: var(--smoke);
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
+.search-field input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 1.0625rem;
+  color: var(--bone);
+}
+
+.search-field input::placeholder {
+  color: var(--smoke);
+  opacity: 1;
+}
+
+.search-field input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.search-key {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-right: 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font: 500 0.8125rem/1 var(--font-ui);
+  color: var(--smoke);
+}
+
+.search-clear {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--smoke);
+  cursor: pointer;
+}
+
+.search-clear svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
+.search-clear:hover {
+  color: var(--bone);
+  background: rgb(241 233 218 / 0.08);
+}
+
+.search-list {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: 0 28px 56px -16px rgb(0 0 0 / 0.85);
+  max-height: min(440px, 60vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.search-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px 6px 6px;
+  border-radius: var(--radius-inner);
+  cursor: pointer;
+}
+
+.search-option[aria-selected='true'] {
+  background: rgb(241 233 218 / 0.08);
+}
+
+.search-thumb {
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+
+.search-text {
+  display: grid;
+  min-width: 0;
+}
+
+.search-name,
+.search-ingredients {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-name {
+  font-weight: 500;
+  color: var(--bone);
+}
+
+.search-name mark {
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+
+.search-ingredients {
+  font-size: 0.8125rem;
+  color: var(--smoke);
+}
+
+.search-none {
+  padding: 12px 10px;
+  color: var(--smoke);
+}
+
+.filter-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 20px 0 18px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--bone);
+  cursor: pointer;
+}
+
+.filter-button[aria-expanded='true'] {
+  background: rgb(241 233 218 / 0.1);
+  border-color: rgb(241 233 218 / 0.36);
+}
+
+.filter-icon {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
+.filter-badge {
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--bone);
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--night);
+}
+
+/* Anchored to the search row: right-aligned under the button, full width on phones. */
+.filter-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(440px, 100%);
+  max-height: min(72vh, 560px);
+  padding: 20px 20px 14px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: 0 28px 56px -16px rgb(0 0 0 / 0.85);
+}
+
+.filter-group {
+  min-width: 0;
+  margin: 0 0 18px;
+  padding: 0;
+  border: 0;
+}
+
+.filter-group legend {
+  margin-bottom: 10px;
+  padding: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--smoke);
+}
+
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-option {
+  position: relative;
+}
+
+/* The radio stays focusable and keyboard-operable; the pill next to it is what you see. */
+.filter-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.filter-option > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--bone);
+  cursor: pointer;
+  transition:
+    background-color 120ms var(--ease-out),
+    border-color 120ms var(--ease-out),
+    color 120ms var(--ease-out);
+}
+
+.filter-option:hover > span {
+  border-color: rgb(241 233 218 / 0.42);
+}
+
+.filter-option input:checked + span {
+  background: var(--bone);
+  border-color: var(--bone);
+  color: var(--night);
+}
+
+.filter-option input:focus-visible + span {
+  outline: 2px solid var(--bone);
+  outline-offset: 2px;
+}
+
+.filter-count {
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color: var(--smoke);
+}
+
+.filter-option input:checked + span .filter-count {
+  color: rgb(0 0 0 / 0.62);
+}
+
+/* Nothing matches with this option and the current search: still selectable, but quieter. */
+.filter-option[data-empty] > span {
+  border-color: var(--line);
+  color: var(--smoke);
+}
+
+.filter-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Results ---------- */
+
+.results {
+  padding-bottom: 96px;
+}
+
+.results-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  min-height: 1.5em;
+  margin: 0 0 24px;
+}
+
+.results-title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--smoke);
+}
+
+/* Sorted by difficulty: Easy / Medium / Hard, each with its own grid. */
+.group + .group {
+  margin-top: 64px;
+}
+
+.group-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 22px;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--bone);
+}
+
+.group-count {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--smoke);
+}
+
+.group-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 248px), 1fr));
+  gap: 40px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The tile is a size container, so the card can arch to exactly half its width (50cqi). */
+.tile {
+  --glow: var(--drink);
+  position: relative;
+  display: flex;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+/* Lift dark drinks (coffee, stout, mulled wine) so their light still shows; keep the hue.
+   The guard tests the exact expression, so a browser without max() in relative colours keeps the raw colour. */
+@supports (color: oklch(from red max(l, 0.72) c h)) {
+  .tile {
+    --glow: oklch(from var(--drink) max(l, 0.72) c h);
+  }
+}
+
+/* One arched frame around the niche and the caption. */
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid color-mix(in oklab, var(--glow) 24%, transparent);
+  border-radius: 50cqi 50cqi var(--radius) var(--radius);
+  background: rgb(0 0 0 / 0.42);
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    border-color 240ms var(--ease-out),
+    transform 120ms var(--ease-out);
+}
+
+.tile-niche {
+  position: relative;
+  display: grid;
+  place-items: end center;
+  aspect-ratio: 1;
+}
+
+/* The drink's own light, rising from the bar top. */
+.tile-niche::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(80% 62% at 50% 100%, color-mix(in oklab, var(--glow) 74%, transparent), transparent 78%),
+    linear-gradient(to top, color-mix(in oklab, var(--glow) 26%, transparent), transparent 88%);
+  opacity: 0.75;
+  transition: opacity 240ms var(--ease-out);
+}
+
+.tile-drink {
+  display: block;
+  width: 64%;
+  height: auto;
+  margin-bottom: 11%;
+  /* A polished bar top. Chromium and Safari only; elsewhere the drink simply has no reflection.
+     The negative offset tucks the reflection under the glass foot (the SVGs stand on y = 120 of 128). */
+  -webkit-box-reflect: below -14px linear-gradient(transparent 74%, rgb(255 255 255 / 0.22));
+}
+
+/* The bar top: a lit edge in the drink's colour, and its light spilling onto the caption. */
+.tile-caption {
+  flex: 1;
+  padding: 16px 18px 18px;
+  border-top: 1px solid color-mix(in oklab, var(--glow) 36%, transparent);
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--glow) 11%, transparent), transparent 75%);
+}
+
+.tile:hover .card,
+.tile:focus-within .card {
+  border-color: color-mix(in oklab, var(--glow) 52%, transparent);
+}
+
+.tile:hover .tile-niche::before,
+.tile:focus-within .tile-niche::before {
+  opacity: 1;
+}
+
+.tile:active .card {
+  transform: scale(0.985);
+}
+
+.tile-name {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.tile-name a {
+  color: var(--bone);
+  text-decoration: none;
+}
+
+/* The whole tile is the link's hit area; the accessible name stays just the drink's name.
+   Its arched top (50cqi = half the tile's width) makes the focus ring follow the card. */
+.tile-name a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50cqi 50cqi var(--radius) var(--radius);
+}
+
+.tile-name a:focus-visible {
+  outline: none;
+}
+
+.tile-name a:focus-visible::after {
+  outline: 2px solid var(--bone);
+  outline-offset: 5px;
+}
+
+.tile-aside {
+  color: var(--smoke);
+}
+
+.tile-ingredients {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--smoke);
+}
+
+/* Opening time: the niches light up one after another, once per visit. */
+@keyframes lights-on {
+  from {
+    opacity: 0;
+  }
+}
+
+.is-lighting .tile-niche::before {
+  animation: lights-on 900ms var(--ease-out) backwards;
+  animation-delay: calc(120ms + min(var(--i), 12) * 70ms);
+}
+
+/* Loading placeholders keep the final card's shape. */
+.tile-placeholder .card {
+  border-color: var(--line);
+  background: rgb(241 233 218 / 0.025);
+}
+
+.tile-placeholder .tile-caption {
+  border-top-color: var(--line);
+  background: none;
+}
+
+.placeholder-line {
+  display: block;
+  width: 70%;
+  height: 12px;
+  border-radius: 999px;
+  background: rgb(241 233 218 / 0.08);
+}
+
+.placeholder-line-short {
+  width: 45%;
+  margin-top: 10px;
+}
+
+@keyframes placeholder-pulse {
+  to {
+    opacity: 0.45;
+  }
+}
+
+/* ---------- Empty, error, buttons ---------- */
+
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: 18px;
+  max-width: 46ch;
+  padding: 8px 0 48px;
+}
+
+.empty-glass {
+  width: 112px;
+  height: 112px;
+}
+
+.empty-hint {
+  margin: 0;
+  color: var(--smoke);
+}
+
+.notice {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  max-width: 52ch;
+  margin-bottom: 32px;
+  padding: 20px 24px;
+  border: 1px solid rgb(226 92 76 / 0.45);
+  border-radius: var(--radius);
+  background: rgb(226 92 76 / 0.08);
+}
+
+.notice-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.notice-detail {
+  margin: 0 0 10px;
+  color: var(--smoke);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 22px;
+  border: 1px solid var(--bone);
+  border-radius: 999px;
+  background: var(--bone);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--night);
+  cursor: pointer;
+  transition:
+    background-color 120ms var(--ease-out),
+    transform 120ms var(--ease-out);
+}
+
+.button:hover {
+  background: #fff;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.text-button {
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--smoke);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.text-button:hover {
+  color: var(--bone);
+  text-decoration-color: currentColor;
+}
+
+.text-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+  text-decoration-color: transparent;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 28px 0 44px;
+  border-top: 1px solid var(--line);
+}
+
+.footer-mark {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (hover: none) {
+  .search-key {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .brand {
+    gap: 12px;
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lead {
+    margin: 16px 0 18px;
+    font-size: 1rem;
+  }
+
+  .search-row {
+    gap: 8px;
+  }
+
+  .search-field,
+  .filter-button {
+    height: 52px;
+  }
+
+  .search-field {
+    padding-left: 16px;
+  }
+
+  .filter-button {
+    padding: 0 16px 0 14px;
+  }
+
+  .filter-panel {
+    left: 0;
+    width: auto;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+
+  .group-title {
+    font-size: 1.5rem;
+  }
+
+  .tile-caption {
+    padding: 12px 12px 14px;
+  }
+
+  .tile-name {
+    font-size: 1.125rem;
+  }
+
+  .tile-ingredients {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tile-placeholder {
+    animation: placeholder-pulse 1.6s ease-in-out infinite alternate;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-lighting .tile-niche::before {
+    animation: none;
+  }
+
+  .card,
+  .tile-niche::before,
+  .search-field,
+  .filter-button,
+  .filter-option > span,
+  .button {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Recipe card and drink page (CocktailCard, CocktailPage). Unchanged for now.
+   ========================================================================== */
+
 .cocktail-app {
   width: min(1200px, calc(100% - 32px));
   margin: 0 auto;
   padding: 32px 0 48px;
-}
-
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.eyebrow {
-  margin: 0 0 8px;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  font-size: 0.72rem;
-  color: #fbbf24;
-}
-
-.topbar h1 {
-  margin: 0;
-}
-
-.topbar button {
-  border: none;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #fbbf24, #f97316);
-  color: #1f2937;
-  font-weight: 700;
-  padding: 0.85rem 1.4rem;
-  cursor: pointer;
-}
-
-.topbar button:disabled {
-  opacity: 0.7;
-  cursor: wait;
 }
 
 .cocktail-grid {
@@ -109,31 +937,13 @@
   margin-bottom: 0.6rem;
 }
 
-.error,
-.empty {
+.error {
   margin-bottom: 20px;
   padding: 0.8rem 1rem;
   border-radius: 12px;
   background: rgba(239, 68, 68, 0.1);
   border: 1px solid rgba(239, 68, 68, 0.2);
   color: #fecaca;
-}
-
-.empty {
-  background: rgba(59, 130, 246, 0.08);
-  border-color: rgba(59, 130, 246, 0.22);
-  color: #bfdbfe;
-}
-
-@media (max-width: 640px) {
-  .topbar {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .topbar button {
-    width: 100%;
-  }
 }
 
 .cocktail-image {

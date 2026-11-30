@@ -8,6 +8,28 @@ export function normalize(text: string): string {
 }
 
 /**
+ * Where the query first matches inside `text`, as [start, end) in the original string, using the same
+ * folding as normalize() ("pina" -> the "Piña" in "Piña Colada"). Null when it doesn't match.
+ */
+export function matchRange(text: string, query: string): [start: number, end: number] | null {
+  const q = normalize(query)
+  if (!q) return null
+
+  // Fold one character at a time so every folded position points back at the character it came from.
+  let folded = ''
+  const origin: number[] = []
+  for (let i = 0; i < text.length; i++) {
+    const piece = text[i].normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
+    folded += piece
+    for (let k = 0; k < piece.length; k++) origin.push(i)
+  }
+
+  const at = folded.indexOf(q)
+  if (at === -1) return null
+  return [origin[at], origin[at + q.length - 1] + 1]
+}
+
+/**
  * Rank items whose name contains the query:
  * 0 = name starts with query, 1 = a word starts with query, 2 = substring anywhere.
  * Ties are broken alphabetically. Returns at most `limit` items.
