@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cobbler Shaker">
+  <title>Cobbler Shaker</title>
+  <!-- BAR TOOL TEMPLATE: Three-piece cobbler shaker, 104 tall. Origin = bottom centre. Parts: #cobbler-shaker-body (tin, mouth y=-66), #cobbler-shaker-top (built-in strainer, spout up), #cobbler-shaker-cap. Remove cap/top by moving those sub-groups.
+       Copy the inner <g id="cobbler-shaker"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 118) scale(1.05)">
+    <g id="cobbler-shaker">
+      <g id="cobbler-shaker-body">
+        <path d="M-27 -66 H27 L22.4 -3 C22.2 -1 21 0 19 0 H-19 C-21 0 -22.2 -1 -22.4 -3 Z" fill="#D3DCE4"/>
+        <path d="M12 -64 H24 L19.5 -3 H10 Z" fill="#AEBBC6" opacity="0.7"/>
+        <path d="M-19 -58 H-14 L-13 -10 H-17 Z" fill="#FFFFFF" opacity="0.7"/>
+        <g id="cobbler-shaker-frost" opacity="0"><path d="M-27 -66 H27 L22.4 -3 C22.2 -1 21 0 19 0 H-19 C-21 0 -22.2 -1 -22.4 -3 Z" fill="#FFFFFF" opacity="0.45"/></g>
+        <path d="M-27 -66 H27 L22.4 -3 C22.2 -1 21 0 19 0 H-19 C-21 0 -22.2 -1 -22.4 -3 Z" fill="none" stroke="#6B7B8C" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+      <g id="cobbler-shaker-top">
+        <path d="M-28 -64 H28 V-70 C28 -80 12 -84 11 -92 H-11 C-12 -84 -28 -80 -28 -70 Z" fill="#BCC7D1" stroke="#6B7B8C" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M-28 -70 H28" stroke="#6B7B8C" stroke-width="1.5" opacity="0.6"/>
+        <path d="M-20 -75 C-16 -79 -12 -81 -9 -86" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      </g>
+      <g id="cobbler-shaker-cap">
+        <path d="M-12 -91 H12 V-100 C12 -103 10 -104 8 -104 H-8 C-10 -104 -12 -103 -12 -100 Z" fill="#D3DCE4" stroke="#6B7B8C" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M-8 -100 V-95" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Bushwacker">
+  <title>Bushwacker</title>
+  <!-- Built from templates/glasses/hurricane. Blended dark rum, coffee liqueur, dark crème de cacao, cream of coconut, milk with ice: thick opaque frozen mocha with ice-crystal specks, domed above the rim; garnish: chocolate syrup drizzled over the top and running down the inside of the glass (drink-specific, no template). -->
+  <defs>
+    <clipPath id="bushwacker-clip">
+      <path d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="60" y="100" width="8" height="14" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#bushwacker-clip)">
+    <rect id="liquid" x="0" y="23" width="128" height="105" fill="#B88A68"/>
+    <rect id="liquid-surface" x="0" y="23" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="chocolate-drizzle-inside" fill="none" stroke="#3B1D0E" stroke-width="2" stroke-linecap="round" opacity="0.85">
+      <path d="M47 24 C46 34 52 42 51 52 C50 62 44 68 44 80"/>
+      <path d="M81 24 C82 34 76 42 77 52 C78 62 84 70 83 82"/>
+      <path d="M58 24 C57 30 60 34 59 40"/>
+      <path d="M70 24 C71 31 68 36 69 44"/>
+    </g>
+    <g id="frozen-texture" fill="#FFFFFF" opacity="0.6"><circle cx="56" cy="50" r="0.8"/><circle cx="70" cy="58" r="0.7"/><circle cx="62" cy="72" r="0.8"/><circle cx="52" cy="84" r="0.7"/><circle cx="76" cy="86" r="0.8"/><circle cx="64" cy="94" r="0.7"/><circle cx="66" cy="40" r="0.6"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M 48 28.7 C 50 38.7 54 43.7 54 52 C 54 60.3 45 68.7 46 83.7 L 50 83.7 C 49 70.3 58 62 58 52 C 58 42 54 37 53 28.7 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="frozen-dome">
+    <path d="M44.5 22.5 C46 11 82 11 83.5 22.5 Z" fill="#B88A68" stroke="#957056" stroke-width="1" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" opacity="0.6"><circle cx="52" cy="19" r="0.7"/><circle cx="62" cy="14" r="0.7"/><circle cx="77" cy="19.5" r="0.6"/></g>
+  </g>
+  <path id="glass-outline" d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <g id="garnish-front">
+    <g id="chocolate-drizzle">
+      <path d="M48 19.5 C51 15 54 20 57 15.5 C60 12.5 63 18.5 66 14 C69 12 72 18 75 15 C77.5 13.5 79.5 17.5 80 20" fill="none" stroke="#3B1D0E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M47 22 C46.5 24 47.5 25 47 27 M81 22 C81.5 24 80.5 25.5 81 28" fill="none" stroke="#3B1D0E" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

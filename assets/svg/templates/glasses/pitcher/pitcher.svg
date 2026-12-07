@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pitcher">
+  <title>Pitcher</title>
+  <!-- GLASS TEMPLATE (placeholder): Glass pitcher with spout on the left and handle on the right (pour direction: left).
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=128; default y=38), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="pitcher-clip">
+      <path d="M22 14 C27 17 31 20 34 22 H90 L87 112 C87 116 84 118 80 118 H42 C38 118 35 116 35 112 L33 32 C30 26 26 20 22 14 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <path d="M89 34 C108 34 110 42 110 64 C110 88 106 96 87 96" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+    <path d="M89 34 C108 34 110 42 110 64 C110 88 106 96 87 96" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path id="glass-bowl" d="M22 14 C27 17 31 20 34 22 H90 L87 112 C87 116 84 118 80 118 H42 C38 118 35 116 35 112 L33 32 C30 26 26 20 22 14 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#pitcher-clip)">
+    <rect id="liquid" x="0" y="38" width="128" height="90" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M40 36 H45 V108 H41 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M22 14 C27 17 31 20 34 22 H90 L87 112 C87 116 84 118 80 118 H42 C38 118 35 116 35 112 L33 32 C30 26 26 20 22 14 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  
+  <g id="garnish"/>
+</svg>

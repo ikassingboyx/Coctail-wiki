@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pineapple Spear">
+  <title>Pineapple Spear</title>
+  <!-- GARNISH TEMPLATE: long pineapple spear (~7 x 34), vertical, origin = centre: pale yellow flesh, rind strip with hatching on the right, small leaves at the top. Stand it in the ice.
+       Copy the inner <g id="pineapple-spear"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(3)">
+    <g id="pineapple-spear">
+      <path d="M-3.4 -17 H1.6 V17 H-3.4 Z" fill="#F9D65C" stroke="#C29A12" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M1.6 -17 H3.6 V17 H1.6 Z" fill="#C58A3A" stroke="#6B4A1A" stroke-width="0.9" stroke-linejoin="round"/>
+      <g stroke="#6B4A1A" stroke-width="0.5"><path d="M1.6 -16 L3.4 -14.4 M3.4 -16 L1.6 -14.4"/><path d="M1.6 -13 L3.4 -11.4 M3.4 -13 L1.6 -11.4"/><path d="M1.6 -10 L3.4 -8.4 M3.4 -10 L1.6 -8.4"/><path d="M1.6 -7 L3.4 -5.4 M3.4 -7 L1.6 -5.4"/><path d="M1.6 -4 L3.4 -2.4 M3.4 -4 L1.6 -2.4"/><path d="M1.6 -1 L3.4 0.6000000000000001 M3.4 -1 L1.6 0.6000000000000001"/><path d="M1.6 2 L3.4 3.6 M3.4 2 L1.6 3.6"/><path d="M1.6 5 L3.4 6.6 M3.4 5 L1.6 6.6"/><path d="M1.6 8 L3.4 9.6 M3.4 8 L1.6 9.6"/><path d="M1.6 11 L3.4 12.6 M3.4 11 L1.6 12.6"/><path d="M1.6 14 L3.4 15.6 M3.4 14 L1.6 15.6"/></g>
+      <path d="M-2 -14 V14" stroke="#FFF0A8" stroke-width="1" stroke-linecap="round"/>
+      <path d="M0 -17 C-1 -21 -3 -23 -5 -24 C-3 -21 -2 -19 -1.5 -17 Z M1 -17 C1.5 -21 3 -24 5 -25 C4 -22 3 -19 2.4 -17 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

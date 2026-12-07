@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Olive on Pick">
+  <title>Olive on Pick</title>
+  <!-- GARNISH TEMPLATE: green olive with pimento on a wooden cocktail pick; origin = olive centre, pick runs up-right.
+       Copy the inner <g id="olive-pick"> into a cocktail #garnish group and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       Geometry is drawn around origin (0,0). See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(52 76) scale(2.2)">
+    <g id="olive-pick">
+      <path d="M-3 6 L17 -34" stroke="#A0703F" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="17" cy="-34" r="2.2" fill="#C1121F" stroke="#7F0A14" stroke-width="1"/>
+      <ellipse rx="8" ry="6" transform="rotate(-63)" fill="#8DA33B" stroke="#5B6E1E" stroke-width="1.8"/>
+      <circle cx="3" cy="-6" r="2.3" fill="#D7301F" stroke="#8F1C12" stroke-width="0.8"/>
+      <ellipse cx="-3" cy="1" rx="1.4" ry="2.6" transform="rotate(-25 -3 1)" fill="#FFFFFF" opacity="0.55"/>
+    </g>
+  </g>
+</svg>

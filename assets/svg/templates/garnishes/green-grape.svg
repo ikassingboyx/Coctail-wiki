@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Green Grape">
+  <title>Green Grape</title>
+  <!-- GARNISH TEMPLATE: single green grape (~10 x 11) with a stem nub on top; origin = grape centre. Spear on a pick or drop into the drink.
+       Copy the inner <g id="green-grape"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(7)">
+    <g id="green-grape">
+      <ellipse rx="5" ry="5.6" fill="#B9D46A" stroke="#6E8A2A" stroke-width="1.1"/>
+      <ellipse cx="1.4" cy="1.2" rx="2.6" ry="3.2" fill="#A3C152" opacity="0.7"/>
+      <ellipse cx="-1.8" cy="-2" rx="1.2" ry="1.9" transform="rotate(-25 -1.8 -2)" fill="#FFFFFF" opacity="0.6"/>
+      <path d="M0 -5.4 L0.4 -7.2" stroke="#6B4A1A" stroke-width="1" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

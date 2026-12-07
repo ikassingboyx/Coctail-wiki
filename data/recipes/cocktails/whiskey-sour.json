@@ -1,0 +1,44 @@
+{
+  "id": "01c22d28-1664-530f-ac12-fafcc547e1e5",
+  "name": "Whiskey Sour",
+  "slug": "whiskey-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Maraschino cherry and Angostura bitters drops",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1 (30 ml)"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add bourbon, lemon juice, sugar syrup, egg white and Angostura bitters to a shaker without ice.",
+    "Dry-shake hard for about 15 seconds to build the foam.",
+    "Add ice and shake hard again for 10–15 seconds until well chilled.",
+    "Double-strain into an old fashioned glass over fresh ice.",
+    "Let the foam settle, then garnish with a maraschino cherry and a few drops of Angostura bitters on the foam."
+  ],
+  "tags": [
+    "sour",
+    "classic",
+    "foamy",
+    "whiskey"
+  ]
+}

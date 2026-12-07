@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Hot Toddy">
+  <title>Hot Toddy</title>
+  <!-- Built from templates/glasses/heatproof-mug. Whisky, honey, lemon topped with hot water: clear warm golden amber, steam rising; garnish: lemon wheel studded with cloves (templates/garnishes/lemon-wheel + templates/garnishes/clove), slit onto the rim, behind #glass-outline. -->
+  <defs>
+    <clipPath id="hot-toddy-clip">
+      <path d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="60" y="95" width="8" height="19" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <path d="M89 34 C104 34 106 40 106 52 C106 66 102 72 87 72" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+    <path d="M89 34 C104 34 106 40 106 52 C106 66 102 72 87 72" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path id="glass-bowl" d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#hot-toddy-clip)">
+    <rect id="liquid" x="0" y="30" width="128" height="98" fill="#D99A3E"/>
+    <rect id="liquid-surface" x="0" y="30" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M45 30 H50 L50 82 H47 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="steam" fill="none" stroke="#B9CAD4" stroke-width="2" stroke-linecap="round" opacity="0.75"><path d="M52 20 C49.5 15 54.5 11 52 6 C49.5 2 54.5 0 52 -2" /><path d="M64 20 C66.5 15 61.5 11 64 6 C66.5 2 61.5 0 64 -2" /></g>
+  <g id="garnish-rim">
+    <g transform="translate(85 22) rotate(10) scale(0.95)">
+      <circle r="11" fill="#E8C21A"/>
+      <circle r="9.6" fill="#FFF8D6"/>
+      <circle r="8.4" fill="#F7E27A"/>
+      <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+      <circle r="1.4" fill="#FFF8D6"/>
+      <circle r="11" fill="none" stroke="#B08F00" stroke-width="1.6"/>
+    </g>
+    <g transform="translate(80.5 19)">
+      <path d="M0 -1.8 L0.7 -0.7 L1.8 0 L0.7 0.7 L0 1.8 L-0.7 0.7 L-1.8 0 L-0.7 -0.7 Z" fill="#5A2E14" stroke="#2E160A" stroke-width="0.4" stroke-linejoin="round"/>
+      <circle r="0.7" fill="#8A4E26"/>
+    </g>
+    <g transform="translate(88.5 17.5)">
+      <path d="M0 -1.8 L0.7 -0.7 L1.8 0 L0.7 0.7 L0 1.8 L-0.7 0.7 L-1.8 0 L-0.7 -0.7 Z" fill="#5A2E14" stroke="#2E160A" stroke-width="0.4" stroke-linejoin="round"/>
+      <circle r="0.7" fill="#8A4E26"/>
+    </g>
+    <g transform="translate(89.5 25)">
+      <path d="M0 -1.8 L0.7 -0.7 L1.8 0 L0.7 0.7 L0 1.8 L-0.7 0.7 L-1.8 0 L-0.7 -0.7 Z" fill="#5A2E14" stroke="#2E160A" stroke-width="0.4" stroke-linejoin="round"/>
+      <circle r="0.7" fill="#8A4E26"/>
+    </g>
+    <g transform="translate(81.5 26.5)">
+      <path d="M0 -1.8 L0.7 -0.7 L1.8 0 L0.7 0.7 L0 1.8 L-0.7 0.7 L-1.8 0 L-0.7 -0.7 Z" fill="#5A2E14" stroke="#2E160A" stroke-width="0.4" stroke-linejoin="round"/>
+      <circle r="0.7" fill="#8A4E26"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

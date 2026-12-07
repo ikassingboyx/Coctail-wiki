@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Brandy Eggnog">
+  <title>Brandy Eggnog</title>
+  <!-- Built from templates/glasses/wine-glass. Shaken brandy, milk, cream, sugar, egg yolk: creamy pale yellow with a thick froth; garnish: grated nutmeg on the froth (templates/garnishes/nutmeg-dust). -->
+  <defs>
+    <clipPath id="brandy-eggnog-clip">
+      <path d="M40 12 H88 C96 32 96 52 88 62 C82 68 74 72 64 72 C54 72 46 68 40 62 C32 52 32 32 40 12 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="71" width="4" height="43" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M40 12 H88 C96 32 96 52 88 62 C82 68 74 72 64 72 C54 72 46 68 40 62 C32 52 32 32 40 12 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#brandy-eggnog-clip)">
+    <rect id="liquid" x="0" y="34" width="128" height="94" fill="#F2E3B3"/>
+    <rect id="liquid-surface" x="0" y="34" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="34" width="128" height="4.5" fill="#FBF4DE"/>
+    <path id="glass-highlight" d="M42 26 C38 40 40 52 46 60 L49 58 C44 50 43 40 47 26 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M40 12 H88 C96 32 96 52 88 62 C82 68 74 72 64 72 C54 72 46 68 40 62 C32 52 32 32 40 12 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <g id="garnish-front">
+    <g transform="translate(64 36.5) scale(0.95)">
+      <g fill="#7A4A22"><circle cx="-26" cy="0.5" r="0.9"/><circle cx="-19" cy="-1" r="1.1"/><circle cx="-12" cy="1" r="0.8"/><circle cx="-6" cy="-0.5" r="1.2"/><circle cx="1" cy="1.2" r="0.9"/><circle cx="7" cy="-1" r="1.1"/><circle cx="13" cy="0.6" r="0.8"/><circle cx="19" cy="-0.6" r="1.2"/><circle cx="25" cy="0.8" r="0.9"/></g>
+      <g fill="#A06A38"><circle cx="-22" cy="1.2" r="0.7"/><circle cx="-15" cy="-0.4" r="0.7"/><circle cx="-2" cy="-1.2" r="0.7"/><circle cx="4" cy="0.2" r="0.6"/><circle cx="10" cy="1.3" r="0.7"/><circle cx="16" cy="-1.3" r="0.6"/><circle cx="22" cy="0.4" r="0.7"/></g>
+    </g>
+  </g>
+</svg>

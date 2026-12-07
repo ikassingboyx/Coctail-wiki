@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Clay Cup">
+  <title>Clay Cup</title>
+  <!-- GLASS TEMPLATE (placeholder): Round-bellied terracotta cup (cantarito). Opaque: #liquid is the surface ellipse.
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, set #liquid fill,
+       optionally add ice to #ice and garnish to #garnish. Do not change vessel geometry. See assets/SVGSPEC.md section 7. -->
+  <g id="glass-back">
+    
+  </g>
+  <path id="glass-body" d="M38 36 C36 48 26 58 26 78 C26 104 44 118 64 118 C84 118 102 104 102 78 C102 58 92 48 90 36 Z" fill="#C46A3A" stroke="#8A3F1E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M34 64 C30 74 32 92 40 102" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+  <path d="M33 60 C50 64 78 64 95 60" fill="none" stroke="#F4ECD8" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#F4ECD8"><circle cx="44" cy="72" r="2.5"/><circle cx="56" cy="74" r="2.5"/><circle cx="68" cy="74" r="2.5"/><circle cx="80" cy="72" r="2.5"/></g>
+  <ellipse id="glass-rim" cx="64" cy="36" rx="26" ry="4" fill="#8A3F1E" stroke="#8A3F1E" stroke-width="3"/>
+  <ellipse id="liquid" cx="64" cy="36.5" rx="23" ry="2.5" fill="#F2C14E"/>
+  <g id="ice"/>
+  <g id="garnish"/>
+</svg>

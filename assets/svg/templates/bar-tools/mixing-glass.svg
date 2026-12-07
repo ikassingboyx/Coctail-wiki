@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Mixing Glass">
+  <title>Mixing Glass</title>
+  <!-- BAR TOOL TEMPLATE: Cut-crystal mixing glass for stirred drinks, 78 tall, half-width 30, spout points left (pour lip = (-34 -78)), inner bottom y=-8. Origin = bottom centre.
+       Copy the inner <g id="mixing-glass"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 112) scale(1.25)">
+    <g id="mixing-glass">
+      <clipPath id="mixing-glass-clip"><path d="M-30 -78 H30 V-8 H-30 Z"/></clipPath>
+      <path id="mixing-glass-bowl" d="M-30 -76 C-33 -78 -35 -80 -36 -82 H30 V-4 C30 -1.5 28.5 0 26 0 H-26 C-28.5 0 -30 -1.5 -30 -4 Z" fill="#EEF7FB"/>
+      <g id="mixing-glass-contents"></g>
+      <path d="M-30 -8 L-22.5 -30 L-15 -8 M-15 -8 L-7.5 -30 L0 -8 M0 -8 L7.5 -30 L15 -8 M15 -8 L22.5 -30 L30 -8" fill="none" stroke="#6E98AE" stroke-width="1.2" opacity="0.55"/>
+      <path d="M-30 -30 H30" stroke="#6E98AE" stroke-width="1.2" opacity="0.55"/>
+      <path id="mixing-glass-highlight" d="M-25 -70 H-21 V-36 H-25 Z" fill="#FFFFFF" opacity="0.6"/>
+      <path id="mixing-glass-outline" d="M-30 -76 C-33 -78 -35 -80 -36 -82 H30 V-4 C30 -1.5 28.5 0 26 0 H-26 C-28.5 0 -30 -1.5 -30 -4 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-30 -8 H30" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

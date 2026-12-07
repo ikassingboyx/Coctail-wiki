@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Gardenia">
+  <title>Gardenia</title>
+  <!-- GARNISH TEMPLATE: gardenia flower seen from above (~22 across): two rings of creamy white petals, pale yellow centre; origin = centre. Float it on the drink or ice (squash y ~0.7 for a side view).
+       Copy the inner <g id="gardenia"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(4.5)">
+    <g id="gardenia">
+      <g fill="#FFFDF4" stroke="#C9C2A6" stroke-width="0.8"><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(0)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(60)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(120)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(180)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(240)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(300)"/></g>
+      <g fill="#FBF6E2" stroke="#D6CFB0" stroke-width="0.6"><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(30)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(90)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(150)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(210)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(270)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(330)"/></g>
+      <circle r="2" fill="#F2DC7A" stroke="#C9A93A" stroke-width="0.6"/>
+    </g>
+  </g>
+</svg>

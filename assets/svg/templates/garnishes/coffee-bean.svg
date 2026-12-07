@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Coffee Bean">
+  <title>Coffee Bean</title>
+  <!-- GARNISH TEMPLATE: roasted coffee bean (~6 x 8.5) seen from the flat side with its S-shaped crease; origin = centre. Usually three float on crema or foam.
+       Copy the inner <g id="coffee-bean"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(8)">
+    <g id="coffee-bean">
+      <ellipse rx="3" ry="4.2" fill="#4A2814" stroke="#24120A" stroke-width="0.8"/>
+      <path d="M0.3 -3.6 C-1.6 -1.2 1.6 1.2 -0.3 3.6" fill="none" stroke="#1A0C05" stroke-width="0.9" stroke-linecap="round"/>
+      <ellipse cx="-1.4" cy="-1.5" rx="0.6" ry="1.3" fill="#FFFFFF" opacity="0.3"/>
+    </g>
+  </g>
+</svg>

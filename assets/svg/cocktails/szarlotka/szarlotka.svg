@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Szarlotka">
+  <title>Szarlotka</title>
+  <!-- Built from templates/glasses/highball. Żubrówka and cloudy apple juice over ice: hazy golden apple, overlapping cubes (templates/garnishes/ice-cube); garnish: apple slice slit onto the rim (templates/garnishes/red-apple-slice) and a cinnamon stick standing in the drink (templates/garnishes/cinnamon-stick; the part under the surface is veiled, the part above the rim is clipped). -->
+  <defs>
+    <clipPath id="szarlotka-clip">
+      <path d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z"/>
+    </clipPath>
+    <clipPath id="szarlotka-above-rim">
+      <rect x="0" y="0" width="128" height="28"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#szarlotka-clip)">
+    <rect id="liquid" x="0" y="38" width="128" height="68" fill="#E2B860"/>
+    <rect id="liquid-surface" x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice">
+      <g transform="translate(57 46) rotate(10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(74 47) rotate(-6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(65 59) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.44" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(53 72) rotate(5) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(75 73) rotate(11) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(63 85) rotate(7) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.51" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(53 96) rotate(-9) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(75 97) rotate(4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+    <g id="garnish-in-glass">
+      <g transform="translate(52 34) rotate(-12)">
+        <rect x="-2.6" y="-17" width="5.2" height="34" rx="1.6" fill="#9A5228" stroke="#5E2E12" stroke-width="1"/>
+        <path d="M-0.6 -16 V16" stroke="#C07040" stroke-width="1" opacity="0.8"/>
+        <path d="M1.4 -15 V15" stroke="#6E3816" stroke-width="0.6" opacity="0.8"/>
+        <path d="M-2 -10 H2 M-2 -2 H2 M-2 7 H2" stroke="#6E3816" stroke-width="0.5" opacity="0.6"/>
+        <ellipse cx="0" cy="-17" rx="2.6" ry="1.1" fill="#7A3E1A" stroke="#5E2E12" stroke-width="0.6"/>
+        <path d="M-1.4 -17 C-0.6 -17.8 1 -17.6 1 -16.8" fill="none" stroke="#C07040" stroke-width="0.6"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="39" width="128" height="67" fill="#E2B860" opacity="0.35"/>
+    <path id="glass-highlight" d="M47 35 H52 V104 H48 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="cinnamon-above-rim" clip-path="url(#szarlotka-above-rim)">
+    <g transform="translate(52 34) rotate(-12)">
+      <rect x="-2.6" y="-17" width="5.2" height="34" rx="1.6" fill="#9A5228" stroke="#5E2E12" stroke-width="1"/>
+      <path d="M-0.6 -16 V16" stroke="#C07040" stroke-width="1" opacity="0.8"/>
+      <path d="M1.4 -15 V15" stroke="#6E3816" stroke-width="0.6" opacity="0.8"/>
+      <path d="M-2 -10 H2 M-2 -2 H2 M-2 7 H2" stroke="#6E3816" stroke-width="0.5" opacity="0.6"/>
+      <ellipse cx="0" cy="-17" rx="2.6" ry="1.1" fill="#7A3E1A" stroke="#5E2E12" stroke-width="0.6"/>
+      <path d="M-1.4 -17 C-0.6 -17.8 1 -17.6 1 -16.8" fill="none" stroke="#C07040" stroke-width="0.6"/>
+    </g>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(84 30) rotate(14) scale(0.9)">
+      <path d="M-12 0 C-12 -8 -7 -12 0 -12 C7 -12 12 -8 12 0 Z" fill="#F6F2D0"/>
+      <path d="M-5 0 C-5 -5 -2.5 -7 0 -7 C2.5 -7 5 -5 5 0" fill="none" stroke="#E2D9A6" stroke-width="1"/>
+      <ellipse cx="-2.2" cy="-3.2" rx="1.1" ry="1.9" transform="rotate(-15 -2.2 -3.2)" fill="#5A3A1A"/>
+      <ellipse cx="2.2" cy="-3.2" rx="1.1" ry="1.9" transform="rotate(15 2.2 -3.2)" fill="#5A3A1A"/>
+      <path d="M-12 0 C-12 -8 -7 -12 0 -12 C7 -12 12 -8 12 0 Z" fill="none" stroke="#C0262E" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-12.5 0 H12.5" stroke="#B9AE73" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.3 106 H85.7" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

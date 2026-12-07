@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Ice Cube">
+  <title>Ice Cube</title>
+  <!-- GARNISH TEMPLATE: translucent ice cube, 16x16, origin = centre. Place inside the glass #ice group (inside the clipPath).
+       Copy the inner <g id="ice-cube"> into a cocktail #garnish group and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       Geometry is drawn around origin (0,0). See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(3.5)">
+    <g id="ice-cube">
+      <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/>
+      <path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/>
+    </g>
+  </g>
+</svg>

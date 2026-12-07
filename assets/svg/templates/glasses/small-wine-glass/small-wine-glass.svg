@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Small Wine Glass">
+  <title>Small Wine Glass</title>
+  <!-- GLASS TEMPLATE (placeholder): Small tulip-shaped wine glass (e.g. Brandy Crusta).
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=128; default y=42), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="small-wine-glass-clip">
+      <path d="M42 30 H86 C90 48 86 66 64 72 C42 66 38 48 42 30 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="18" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="71" width="4" height="43" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M42 30 H86 C90 48 86 66 64 72 C42 66 38 48 42 30 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#small-wine-glass-clip)">
+    <rect id="liquid" x="0" y="42" width="128" height="86" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="42" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M47 38 C46 50 48 58 54 64 L56 62 C52 56 50 48 51 38 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M42 30 H86 C90 48 86 66 64 72 C42 66 38 48 42 30 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  
+  <g id="garnish"/>
+</svg>

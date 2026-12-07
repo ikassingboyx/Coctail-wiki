@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Angostura Bitters Drops">
+  <title>Angostura Bitters Drops</title>
+  <!-- GARNISH TEMPLATE: a few drops of aromatic bitters dotted on foam, seen at a low angle (flattened ellipses, ~24 wide); origin = centre. Place on the #foam surface (examples: whiskey-sour).
+       Copy the inner <g id="bitters-drops"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(4)">
+    <g id="bitters-drops">
+      <ellipse cx="-9" cy="0.2" rx="2.4" ry="1.05" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="-9.6" cy="-0.1" rx="0.75" ry="0.3" fill="#C0503A" opacity="0.8"/><ellipse cx="-3" cy="-0.8" rx="1.92" ry="0.84" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="-3.48" cy="-1.04" rx="0.6" ry="0.24" fill="#C0503A" opacity="0.8"/><ellipse cx="3.5" cy="0.4" rx="2.56" ry="1.12" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="2.86" cy="0.08" rx="0.8" ry="0.32" fill="#C0503A" opacity="0.8"/><ellipse cx="9.5" cy="-0.4" rx="1.76" ry="0.77" fill="#8A2416" stroke="#5C140C" stroke-width="0.35"/><ellipse cx="9.06" cy="-0.62" rx="0.55" ry="0.22" fill="#C0503A" opacity="0.8"/>
+    </g>
+  </g>
+</svg>

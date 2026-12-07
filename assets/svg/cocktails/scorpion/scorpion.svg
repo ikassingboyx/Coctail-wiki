@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Scorpion">
+  <title>Scorpion</title>
+  <!-- Built from templates/glasses/tiki-bowl ("Tiki bowl or Highball", opaque: #liquid is the surface ellipse). White rum, brandy, orange, lemon, orgeat briefly blended with crushed ice: hazy orange under a mound of crushed ice (templates/garnishes/crushed-ice-chip, multiplied); garnish: gardenia floating on the ice (templates/garnishes/gardenia), the first option of "gardenia or mint". -->
+  <defs>
+    <clipPath id="scorpion-mound-clip">
+      <path d="M16 54 C24 40 44 33 64 33 C84 33 104 40 112 54 Z"/>
+    </clipPath>
+    <g id="scorpion-ice-chip">
+      <path d="M-3.6 -2.4 L2.4 -3.3 L3.7 1.6 L-1.2 3.3 L-3.8 0.8 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#9FC3D6" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M-2.4 -1.6 L1 -2.2" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g id="glass-back">
+    <path d="M46 102 L42 118 H86 L82 102 Z" fill="#4FA39A" stroke="#2B6B63" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <path id="glass-body" d="M16 54 H112 C112 86 92 104 64 104 C36 104 16 86 16 54 Z" fill="#4FA39A" stroke="#2B6B63" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 66 C26 80 34 90 44 96" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+  <path d="M20 72 H108" stroke="#2B6B63" stroke-width="2"/>
+  <path d="M28 72 L34 80 L40 72 L46 80 L52 72 L58 80 L64 72 L70 80 L76 72 L82 80 L88 72 L94 80 L100 72" fill="none" stroke="#2B6B63" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse id="glass-rim" cx="64" cy="54" rx="48" ry="6" fill="#2B6B63" stroke="#2B6B63" stroke-width="3"/>
+  <ellipse id="liquid" cx="64" cy="54.5" rx="45" ry="4.5" fill="#F0A848"/>
+  <g id="ice">
+    <path d="M16 54 C24 40 44 33 64 33 C84 33 104 40 112 54 Z" fill="#E8F2F7"/>
+    <g clip-path="url(#scorpion-mound-clip)">
+      <path d="M18 54 C30 49 98 49 110 54 V56 H18 Z" fill="#F0A848" opacity="0.75"/>
+      <use href="#scorpion-ice-chip" transform="translate(15.0 30.6) rotate(202) scale(1.14)"/>
+      <use href="#scorpion-ice-chip" transform="translate(21.5 30.3) rotate(281) scale(1.32)"/>
+      <use href="#scorpion-ice-chip" transform="translate(31.1 33.0) rotate(113) scale(1.16)"/>
+      <use href="#scorpion-ice-chip" transform="translate(36.5 33.0) rotate(54) scale(1.05)"/>
+      <use href="#scorpion-ice-chip" transform="translate(45.6 30.3) rotate(328) scale(1.27)"/>
+      <use href="#scorpion-ice-chip" transform="translate(52.1 30.9) rotate(158) scale(1.07)"/>
+      <use href="#scorpion-ice-chip" transform="translate(59.3 33.7) rotate(190) scale(0.98)"/>
+      <use href="#scorpion-ice-chip" transform="translate(65.4 32.6) rotate(259) scale(1.05)"/>
+      <use href="#scorpion-ice-chip" transform="translate(71.1 31.2) rotate(280) scale(1.29)"/>
+      <use href="#scorpion-ice-chip" transform="translate(77.2 31.3) rotate(159) scale(1.29)"/>
+      <use href="#scorpion-ice-chip" transform="translate(86.0 31.7) rotate(306) scale(1.07)"/>
+      <use href="#scorpion-ice-chip" transform="translate(92.8 31.0) rotate(132) scale(1.28)"/>
+      <use href="#scorpion-ice-chip" transform="translate(98.4 30.4) rotate(320) scale(1.35)"/>
+      <use href="#scorpion-ice-chip" transform="translate(107.1 32.5) rotate(358) scale(1.09)"/>
+      <use href="#scorpion-ice-chip" transform="translate(21.3 36.9) rotate(211) scale(1.32)"/>
+      <use href="#scorpion-ice-chip" transform="translate(27.0 37.7) rotate(94) scale(1.09)"/>
+      <use href="#scorpion-ice-chip" transform="translate(34.4 37.3) rotate(285) scale(1.03)"/>
+      <use href="#scorpion-ice-chip" transform="translate(39.9 39.2) rotate(117) scale(1.06)"/>
+      <use href="#scorpion-ice-chip" transform="translate(47.8 39.3) rotate(62) scale(1.08)"/>
+      <use href="#scorpion-ice-chip" transform="translate(53.3 37.8) rotate(21) scale(1.09)"/>
+      <use href="#scorpion-ice-chip" transform="translate(60.0 39.6) rotate(146) scale(1.24)"/>
+      <use href="#scorpion-ice-chip" transform="translate(70.2 36.2) rotate(147) scale(1.08)"/>
+      <use href="#scorpion-ice-chip" transform="translate(74.3 38.5) rotate(317) scale(1.22)"/>
+      <use href="#scorpion-ice-chip" transform="translate(81.0 38.4) rotate(227) scale(1.07)"/>
+      <use href="#scorpion-ice-chip" transform="translate(88.6 38.3) rotate(81) scale(1.08)"/>
+      <use href="#scorpion-ice-chip" transform="translate(94.7 36.3) rotate(86) scale(1.10)"/>
+      <use href="#scorpion-ice-chip" transform="translate(104.6 39.7) rotate(292) scale(0.99)"/>
+      <use href="#scorpion-ice-chip" transform="translate(112.2 37.7) rotate(106) scale(1.00)"/>
+      <use href="#scorpion-ice-chip" transform="translate(14.4 44.8) rotate(304) scale(1.22)"/>
+      <use href="#scorpion-ice-chip" transform="translate(21.7 42.2) rotate(251) scale(1.18)"/>
+      <use href="#scorpion-ice-chip" transform="translate(29.4 42.2) rotate(270) scale(1.07)"/>
+      <use href="#scorpion-ice-chip" transform="translate(38.8 44.4) rotate(102) scale(1.14)"/>
+      <use href="#scorpion-ice-chip" transform="translate(43.1 43.6) rotate(18) scale(1.04)"/>
+      <use href="#scorpion-ice-chip" transform="translate(50.8 44.4) rotate(219) scale(1.28)"/>
+      <use href="#scorpion-ice-chip" transform="translate(58.0 42.2) rotate(130) scale(1.05)"/>
+      <use href="#scorpion-ice-chip" transform="translate(65.1 44.9) rotate(213) scale(1.30)"/>
+      <use href="#scorpion-ice-chip" transform="translate(70.7 42.3) rotate(161) scale(1.18)"/>
+      <use href="#scorpion-ice-chip" transform="translate(80.8 43.6) rotate(334) scale(1.21)"/>
+      <use href="#scorpion-ice-chip" transform="translate(87.0 44.8) rotate(253) scale(1.10)"/>
+      <use href="#scorpion-ice-chip" transform="translate(92.7 45.4) rotate(293) scale(1.31)"/>
+      <use href="#scorpion-ice-chip" transform="translate(101.5 43.3) rotate(336) scale(1.14)"/>
+      <use href="#scorpion-ice-chip" transform="translate(108.4 43.2) rotate(215) scale(1.16)"/>
+      <use href="#scorpion-ice-chip" transform="translate(20.1 50.5) rotate(137) scale(1.09)"/>
+      <use href="#scorpion-ice-chip" transform="translate(26.1 49.8) rotate(143) scale(1.33)"/>
+      <use href="#scorpion-ice-chip" transform="translate(34.1 48.2) rotate(317) scale(1.00)"/>
+      <use href="#scorpion-ice-chip" transform="translate(42.2 50.5) rotate(30) scale(1.30)"/>
+      <use href="#scorpion-ice-chip" transform="translate(48.2 49.7) rotate(241) scale(1.25)"/>
+      <use href="#scorpion-ice-chip" transform="translate(56.0 48.8) rotate(1) scale(1.03)"/>
+      <use href="#scorpion-ice-chip" transform="translate(60.3 50.2) rotate(131) scale(1.00)"/>
+      <use href="#scorpion-ice-chip" transform="translate(69.6 50.9) rotate(113) scale(1.17)"/>
+      <use href="#scorpion-ice-chip" transform="translate(76.9 48.8) rotate(343) scale(1.19)"/>
+      <use href="#scorpion-ice-chip" transform="translate(83.6 50.1) rotate(241) scale(1.32)"/>
+      <use href="#scorpion-ice-chip" transform="translate(89.3 48.3) rotate(356) scale(1.19)"/>
+      <use href="#scorpion-ice-chip" transform="translate(96.5 51.2) rotate(311) scale(1.26)"/>
+      <use href="#scorpion-ice-chip" transform="translate(101.8 48.3) rotate(267) scale(1.31)"/>
+      <use href="#scorpion-ice-chip" transform="translate(109.8 49.3) rotate(38) scale(0.98)"/>
+      <use href="#scorpion-ice-chip" transform="translate(16.2 55.4) rotate(159) scale(1.11)"/>
+      <use href="#scorpion-ice-chip" transform="translate(23.9 57.1) rotate(204) scale(0.99)"/>
+      <use href="#scorpion-ice-chip" transform="translate(28.6 56.2) rotate(187) scale(1.15)"/>
+      <use href="#scorpion-ice-chip" transform="translate(36.8 57.1) rotate(227) scale(0.98)"/>
+      <use href="#scorpion-ice-chip" transform="translate(45.4 54.7) rotate(154) scale(1.32)"/>
+      <use href="#scorpion-ice-chip" transform="translate(50.9 54.4) rotate(285) scale(1.02)"/>
+      <use href="#scorpion-ice-chip" transform="translate(59.3 54.6) rotate(76) scale(1.08)"/>
+      <use href="#scorpion-ice-chip" transform="translate(66.3 54.9) rotate(2) scale(1.23)"/>
+      <use href="#scorpion-ice-chip" transform="translate(70.2 55.1) rotate(279) scale(0.99)"/>
+      <use href="#scorpion-ice-chip" transform="translate(80.0 56.2) rotate(269) scale(0.98)"/>
+      <use href="#scorpion-ice-chip" transform="translate(85.1 57.1) rotate(182) scale(1.04)"/>
+      <use href="#scorpion-ice-chip" transform="translate(91.8 57.1) rotate(0) scale(1.22)"/>
+      <use href="#scorpion-ice-chip" transform="translate(100.4 55.1) rotate(239) scale(1.26)"/>
+      <use href="#scorpion-ice-chip" transform="translate(107.2 57.4) rotate(259) scale(1.26)"/>
+    </g>
+  </g>
+  <g id="garnish-front">
+    <g transform="translate(70 38) scale(1.25 1.1)">
+      <g fill="#FFFDF4" stroke="#C9C2A6" stroke-width="0.8"><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(0)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(60)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(120)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(180)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(240)"/><ellipse cx="0" cy="-5.2" rx="3.4" ry="5.6" transform="rotate(300)"/></g>
+      <g fill="#FBF6E2" stroke="#D6CFB0" stroke-width="0.6"><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(30)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(90)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(150)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(210)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(270)"/><ellipse cx="0" cy="-3" rx="2.2" ry="3.4" transform="rotate(330)"/></g>
+      <circle r="2" fill="#F2DC7A" stroke="#C9A93A" stroke-width="0.6"/>
+    </g>
+  </g>
+</svg>

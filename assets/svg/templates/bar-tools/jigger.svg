@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Jigger">
+  <title>Jigger</title>
+  <!-- BAR TOOL TEMPLATE: Double jigger (large cup up, small cup down), 52 tall. Origin = bottom centre. Pour lip of the top cup = (-15 -52).
+       Copy the inner <g id="jigger"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 100) scale(1.4)">
+    <g id="jigger">
+      <path d="M-13 0 H13 L4 -24 H-4 Z" fill="#D3DCE4" stroke="#6B7B8C" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M-4 -28 H4 L15 -52 H-15 Z" fill="#D3DCE4" stroke="#6B7B8C" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="-6" y="-28" width="12" height="4" rx="1.5" fill="#BCC7D1" stroke="#6B7B8C" stroke-width="2"/>
+      <path d="M-10 -48 L-4 -32 M-9 -4 L-4 -20" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+      <path d="M-15 -52 H15 M-13 0 H13" stroke="#6B7B8C" stroke-width="1.2" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

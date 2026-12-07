@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Hawthorne Strainer">
+  <title>Hawthorne Strainer</title>
+  <!-- BAR TOOL TEMPLATE: Hawthorne strainer seen from the side: perforated plate (half-width 30), spring coil underneath, handle to the right. Origin = centre of the plate; set it on a rim at (rim x, rim y).
+       Copy the inner <g id="hawthorne-strainer"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(44 64) scale(1.2)">
+    <g id="hawthorne-strainer">
+      <g fill="none" stroke="#6B7B8C" stroke-width="1.4"><ellipse cx="-22" cy="3.5" rx="3" ry="3.5"/><ellipse cx="-17" cy="3.5" rx="3" ry="3.5"/><ellipse cx="-12" cy="3.5" rx="3" ry="3.5"/><ellipse cx="-7" cy="3.5" rx="3" ry="3.5"/><ellipse cx="-2" cy="3.5" rx="3" ry="3.5"/><ellipse cx="3" cy="3.5" rx="3" ry="3.5"/><ellipse cx="8" cy="3.5" rx="3" ry="3.5"/><ellipse cx="13" cy="3.5" rx="3" ry="3.5"/><ellipse cx="18" cy="3.5" rx="3" ry="3.5"/><ellipse cx="23" cy="3.5" rx="3" ry="3.5"/></g>
+      <path d="M28 -1 L60 6 C62 6.5 63 8 62 9.5 L58 10 L27 3 Z" fill="#D3DCE4" stroke="#6B7B8C" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="-31" y="-4" width="62" height="5" rx="2.5" fill="#BCC7D1" stroke="#6B7B8C" stroke-width="2"/>
+      <path d="M-24 -1.5 H24" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.8"/>
+      <path d="M-12 -4 V-9 H-6 V-4 M6 -4 V-9 H12 V-4" fill="#D3DCE4" stroke="#6B7B8C" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

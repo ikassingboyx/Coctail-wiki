@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Hurricane">
+  <title>Hurricane</title>
+  <!-- GLASS TEMPLATE (placeholder): Tall curvy hurricane glass on a short stem. Rim at y=22 to leave room for rim garnishes.
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=128; default y=32), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="hurricane-clip">
+      <path d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="60" y="100" width="8" height="14" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#hurricane-clip)">
+    <rect id="liquid" x="0" y="32" width="128" height="96" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="32" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M 48 28.7 C 50 38.7 54 43.7 54 52 C 54 60.3 45 68.7 46 83.7 L 50 83.7 C 49 70.3 58 62 58 52 C 58 42 54 37 53 28.7 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  
+  <g id="garnish"/>
+</svg>

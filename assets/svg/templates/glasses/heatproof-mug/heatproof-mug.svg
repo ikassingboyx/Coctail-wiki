@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Heatproof Mug">
+  <title>Heatproof Mug</title>
+  <!-- GLASS TEMPLATE (placeholder): Stemmed heat-proof glass mug (Irish coffee style) with handle on the right.
+       To build a cocktail: copy into assets/svg/cocktails/<cocktail-slug>/, rename clipPath id to <cocktail-slug>-clip,
+       set #liquid fill (and y = fill level, keeping the bottom at y=128; default y=32), optionally add ice to #ice and garnish to #garnish.
+       Do not change glass geometry. See assets/SVGSPEC.md section 7. -->
+  <defs>
+    <clipPath id="heatproof-mug-clip">
+      <path d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="60" y="95" width="8" height="19" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <path d="M89 34 C104 34 106 40 106 52 C106 66 102 72 87 72" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+    <path d="M89 34 C104 34 106 40 106 52 C106 66 102 72 87 72" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path id="glass-bowl" d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#heatproof-mug-clip)">
+    <rect id="liquid" x="0" y="32" width="128" height="96" fill="#F2C14E"/>
+    <rect id="liquid-surface" x="0" y="32" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"/>
+    <path id="glass-highlight" d="M45 30 H50 L50 82 H47 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  
+  <g id="garnish"/>
+</svg>

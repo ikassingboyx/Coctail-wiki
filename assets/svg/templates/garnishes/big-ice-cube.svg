@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Big Ice Cube">
+  <title>Big Ice Cube</title>
+  <!-- ICE TEMPLATE: single large clear cube (36x36), origin = centre. Copy <g id="big-ice-cube"> into #ice; place with translate/rotate.
+       See assets/SVGSPEC.md section 6. -->
+  <rect width="128" height="128" fill="#B3122E" opacity="0.85"/>
+  <g transform="translate(64 64) scale(2.4)">
+    <g id="big-ice-cube">
+      <rect x="-18" y="-18" width="36" height="36" rx="4" fill="#FFFFFF" fill-opacity="0.38" stroke="#A9CBDD" stroke-width="1.8"/>
+      <path d="M-18 -10 L-10 -18 M10 18 L18 10" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.2"/>
+      <path d="M-13 -7 V8 M-13 -12 H2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+    </g>
+  </g>
+</svg>

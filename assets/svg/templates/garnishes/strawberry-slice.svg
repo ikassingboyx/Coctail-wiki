@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Strawberry Slice">
+  <title>Strawberry Slice</title>
+  <!-- GARNISH TEMPLATE: strawberry cut lengthwise (~12 x 14): red edge, pale pink-white core, seeds, green calyx on top; origin = centre.
+       Copy the inner <g id="strawberry-slice"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(6)">
+    <g id="strawberry-slice">
+      <path d="M0 7.5 C-4 6 -6.5 1 -6 -3 C-5.6 -6 -3 -7 0 -6 C3 -7 5.6 -6 6 -3 C6.5 1 4 6 0 7.5 Z" fill="#E0303E" stroke="#9A1220" stroke-width="1"/>
+      <path d="M0 5 C-2.6 3.6 -3.8 0 -3.4 -2.4 C-2.8 -4 -1 -4.2 0 -3.6 C1 -4.2 2.8 -4 3.4 -2.4 C3.8 0 2.6 3.6 0 5 Z" fill="#F7B7BE"/>
+      <path d="M0 -3.4 V3.6" stroke="#FCE3E6" stroke-width="1" stroke-linecap="round"/>
+      <g fill="#F6E27A"><ellipse cx="-3" cy="-3" rx="0.35" ry="0.6" /><ellipse cx="0" cy="-4" rx="0.35" ry="0.6" /><ellipse cx="3" cy="-3" rx="0.35" ry="0.6" /><ellipse cx="-4" cy="0" rx="0.35" ry="0.6" /><ellipse cx="4" cy="0" rx="0.35" ry="0.6" /><ellipse cx="-2.6" cy="3" rx="0.35" ry="0.6" /><ellipse cx="2.6" cy="3" rx="0.35" ry="0.6" /><ellipse cx="0" cy="1" rx="0.35" ry="0.6" /></g>
+      <path d="M-4.5 -6 L-1.4 -5.4 L0 -8.2 L1.4 -5.4 L4.5 -6 L2 -4.4 L0 -5 L-2 -4.4 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

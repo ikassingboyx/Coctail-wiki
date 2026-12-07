@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Dehydrated Pineapple">
+  <title>Dehydrated Pineapple</title>
+  <!-- GARNISH TEMPLATE: dried pineapple wheel (r11): golden, crinkled rim, cored centre; origin = centre. Stand it in the ice or slit it onto the rim.
+       Copy the inner <g id="dehydrated-pineapple"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 64) scale(4)">
+    <g id="dehydrated-pineapple">
+      <circle r="11" fill="#F0C95A" stroke="#A8761E" stroke-width="1.4"/>
+      <circle r="9.4" fill="none" stroke="#C99A34" stroke-width="1.6" stroke-dasharray="2.2 1.4"/>
+      <path d="M0 -8 V-3.4 M5.7 -5.7 L2.4 -2.4 M8 0 H3.4 M5.7 5.7 L2.4 2.4 M0 8 V3.4 M-5.7 5.7 L-2.4 2.4 M-8 0 H-3.4 M-5.7 -5.7 L-2.4 -2.4" stroke="#FBE3A0" stroke-width="1" stroke-linecap="round"/>
+      <circle r="3" fill="#E8F2F7" stroke="#A8761E" stroke-width="1"/>
+      <g fill="#B07A2A" opacity="0.6"><circle cx="-6" cy="-3" r="0.6"/><circle cx="4" cy="6" r="0.6"/><circle cx="6.5" cy="-2" r="0.5"/></g>
+    </g>
+  </g>
+</svg>

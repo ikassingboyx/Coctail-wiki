@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Baby Guinness">
+  <title>Baby Guinness</title>
+  <!-- Built from templates/glasses/shot-glass. Layered: coffee liqueur (dark) with Irish cream floated on top, like a mini stout. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="baby-guinness-clip">
+      <path d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    
+  </g>
+  <path id="glass-bowl" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#baby-guinness-clip)">
+    <rect id="liquid" x="0" y="79" width="128" height="27" fill="#3A2316"/>
+    <rect id="liquid-surface" x="0" y="79" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect id="layer-irish-cream" x="0" y="79" width="128" height="9" fill="#E8D6B5"/>
+    <rect id="layer-boundary" x="0" y="87.4" width="128" height="1.4" fill="#B89A72" opacity="0.6"/>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M51 78 H55 L54 104 H52 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M46 72 H82 L78 115 C78 117 77 118 75 118 H53 C51 118 50 117 50 115 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M49 106 H79" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

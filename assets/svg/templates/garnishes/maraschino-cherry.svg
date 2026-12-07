@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Maraschino Cherry">
+  <title>Maraschino Cherry</title>
+  <!-- GARNISH TEMPLATE: dark maraschino cherry with stem, r=5.5; origin = cherry centre. Dropped in the drink (veiled) or on a rim.
+       Copy the inner <g id="maraschino-cherry"> into a cocktail and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/SVGSPEC.md section 6. -->
+  <g transform="translate(64 72) scale(4)">
+    <g id="maraschino-cherry">
+      <path d="M0.5 -5 C1 -10 4 -14 9 -16" fill="none" stroke="#5A3A1A" stroke-width="1.4" stroke-linecap="round"/>
+      <circle r="5.5" fill="#8E0B1F" stroke="#5A0612" stroke-width="1.4"/>
+      <path d="M-1.5 -4.5 C0 -5.5 1 -5.5 1.5 -4.5" fill="none" stroke="#5A0612" stroke-width="1"/>
+      <ellipse cx="-2.2" cy="-1.6" rx="1.3" ry="2" transform="rotate(30 -2.2 -1.6)" fill="#FFFFFF" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

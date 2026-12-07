@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Muddler">
+  <title>Muddler</title>
+  <!-- BAR TOOL TEMPLATE: Wooden muddler, 92 tall, vertical. Origin = centre of the flat muddling end (bottom). Press down/up 2-3 times.
+       Copy the inner <g id="muddler"> into an animation and place it with transform="translate(x y) [rotate(a)] [scale(s)]".
+       See assets/animationsvg.md section 3. -->
+  <g transform="translate(64 112) scale(1.0)">
+    <g id="muddler">
+      <path d="M-7 0 H7 V-6 C7 -9 5 -10 5 -14 V-84 C5 -88 3 -92 0 -92 C-3 -92 -5 -88 -5 -84 V-14 C-5 -10 -7 -9 -7 -6 Z" fill="#C08A52" stroke="#7A5230" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M-2.5 -18 V-82" stroke="#E2B98A" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-7 -4 H7" stroke="#7A5230" stroke-width="1.5" opacity="0.7"/>
+    </g>
+  </g>
+</svg>

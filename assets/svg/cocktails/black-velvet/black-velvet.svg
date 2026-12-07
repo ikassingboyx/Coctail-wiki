@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Black Velvet">
+  <title>Black Velvet</title>
+  <!-- Built from templates/glasses/champagne-flute. Layered: Champagne (bubbly pale gold) below, stout floated on top with a tan head. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="black-velvet-clip">
+      <path d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="18" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#black-velvet-clip)">
+    <rect id="liquid" x="0" y="18" width="128" height="110" fill="#F1D98A"/>
+    <rect id="liquid-surface" x="0" y="18" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect id="layer-stout" x="0" y="18" width="128" height="26" fill="#2A1A12"/>
+    <rect id="layer-boundary" x="0" y="43.3" width="128" height="1.4" fill="#8A6A3A" opacity="0.7"/>
+    <rect id="layer-stout-head" x="0" y="18" width="128" height="4" fill="#D9BE94"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="58" cy="50" r="0.8"/><circle cx="66" cy="54" r="0.9"/><circle cx="61" cy="58" r="0.7"/><circle cx="69" cy="48" r="0.7"/><circle cx="63" cy="62" r="0.8"/><circle cx="57" cy="46" r="0.7"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M54 14 C53 34 54 50 58 58 L60 56 C57 48 57 34 58 14 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>
