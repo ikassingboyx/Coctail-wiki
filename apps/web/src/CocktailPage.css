@@ -129,15 +129,19 @@
   }
 }
 
+/* --shelf: the alcove's bar top and the ingredient cards' caption band share one height, so with the cards
+   standing on the alcove's bottom edge both lines run straight across the hero. */
 .drink-hero {
+  --shelf: 64px;
+
   display: grid;
   grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
   gap: clamp(40px, 6vw, 96px);
-  align-items: start;
 }
 
 /* A size container, so the frame can arch to exactly half its width (50cqi), like the home cards. */
 .alcove {
+  align-self: start;
   position: sticky;
   top: 32px;
   container-type: inline-size;
@@ -182,18 +186,48 @@
 }
 
 .alcove-bar {
-  height: 56px;
+  height: var(--shelf);
   border-top: 1px solid color-mix(in oklab, var(--glow) 40%, transparent);
   background: linear-gradient(to bottom, color-mix(in oklab, var(--glow) 14%, transparent), transparent 85%);
 }
 
+/* As tall as the alcove at least: the name and facts at the top, the ingredients pushed down to stand on
+   the alcove's bottom edge. */
 .drink-intro {
+  display: flex;
+  flex-direction: column;
   max-width: 680px;
-  padding-top: clamp(8px, 2vw, 32px);
+}
+
+.ingredients {
+  margin-top: auto;
+}
+
+/* A long name ("Lynchburg Lemonade (Pitcher)") pushes the cards lower; while they fit in one row, the
+   alcove grows taller to meet them, so its bottom edge and bar still line up with the cards. A recipe
+   with more cards than a row holds keeps the usual alcove and lets them run on below it. */
+@media (min-width: 1025px) {
+  .drink-hero:not(:has(.ingredient:nth-child(4))) .alcove {
+    align-self: stretch;
+  }
+}
+
+@media (min-width: 1140px) {
+  .drink-hero:not(:has(.ingredient:nth-child(5))) .alcove {
+    align-self: stretch;
+  }
+}
+
+.alcove-frame {
+  height: 100%;
+}
+
+.alcove-niche {
+  flex: 1 0 auto;
 }
 
 .drink-name {
-  margin: 0 0 32px;
+  margin: 0 0 24px;
   font-family: var(--font-display);
   font-size: clamp(2.75rem, 1.5rem + 3.6vw, 4.75rem);
   font-weight: 400;
@@ -217,7 +251,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, max-content));
   gap: 14px clamp(28px, 4vw, 48px);
-  margin: 0 0 56px;
+  margin: 0 0 36px;
 }
 
 .fact dt {
@@ -287,8 +321,10 @@
   flex: 1;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 2px;
-  padding: 10px 12px 12px;
+  min-height: var(--shelf);
+  padding: 8px 12px;
   border-top: 1px solid rgb(194 122 53 / 0.32);
   background: linear-gradient(to bottom, rgb(194 122 53 / 0.08), transparent 80%);
 }
@@ -338,9 +374,12 @@
   overflow: hidden;
 }
 
-/* Keeps the cropped stage's shape (320 × 214) before the file arrives, so the steps don't jump. */
+/* Keeps the cropped stage's shape (320 × 214) before the file arrives, so the steps don't jump. Its own
+   paint layer, so the animation repaints only itself while the page scrolls. */
 .stage-art {
   aspect-ratio: 320 / 214;
+  contain: strict;
+  will-change: transform;
 }
 
 .stage-art svg {
@@ -561,7 +600,7 @@ button.step-row[aria-current='step'] .step-number {
 
   .facts {
     grid-template-columns: repeat(2, minmax(0, max-content));
-    margin-bottom: 44px;
+    margin-bottom: 36px;
   }
 }
 
@@ -602,8 +641,8 @@ button.step-row[aria-current='step'] .step-number {
     margin-bottom: 6%;
   }
 
-  .alcove-bar {
-    height: 36px;
+  .drink-hero {
+    --shelf: 36px;
   }
 
   .drink-name {
@@ -621,6 +660,7 @@ button.step-row[aria-current='step'] .step-number {
   }
 
   .ingredient-caption {
+    min-height: 0;
     padding: 8px 9px 10px;
   }
 

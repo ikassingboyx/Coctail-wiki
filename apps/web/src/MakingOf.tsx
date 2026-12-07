@@ -20,11 +20,9 @@ const finishedAt = (duration: number) => Math.max(0, duration - 1.5)
 /** Just after the 0.5 s fade-in: the opening scene (counter, empty glass), shown until the stage is watched. */
 const OPENING_AT = 0.6
 
-/** How much of the stage must be on screen to count as watched. */
-const IN_VIEW = 0.6
-
-/** Scrolling counts as over this long after the last scroll event. */
-const SCROLL_SETTLE_MS = 250
+/** How much of the stage must be on screen to count as watched: it plays on through scrolling and only
+ * pauses once less than half of it is left in view. */
+const IN_VIEW = 0.5
 
 /**
  * Turns the animation file into an element for the page. It is our own pipeline output (assets/animationsvg.md),
@@ -131,12 +129,11 @@ export function MakingOf({ slug, steps }: { slug: string; steps: string[] }) {
   const { data: markup, isPending } = useCocktailAnimation(slug)
   const artRef = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement | null>(null)
-  /** The viewer's choice (Pause / Play). The animation also waits while it is out of view or the page scrolls. */
+  /** The viewer's choice (Pause / Play). The animation also waits while it is mostly out of view. */
   const [playing, setPlaying] = useState(() => !prefersReducedMotion())
   // Without IntersectionObserver (very old browsers) the stage simply counts as watched.
   const [inView, setInView] = useState(() => typeof IntersectionObserver === 'undefined')
-  const [scrolling, setScrolling] = useState(false)
-  const running = playing && inView && !scrolling
+  const running = playing && inView
   /** The step being shown; null until the animation or the user picks one. */
   const [current, setCurrent] = useState<number | null>(null)
 
@@ -169,7 +166,7 @@ export function MakingOf({ slug, steps }: { slug: string; steps: string[] }) {
     }
   }, [prepared])
 
-  // Watched = most of the stage on screen (or most of the screen, for a stage taller than that).
+  // Watched = at least half the stage on screen (or half the screen, for a stage taller than that).
   useEffect(() => {
     const art = artRef.current
     if (!art || !prepared || typeof IntersectionObserver === 'undefined') return
@@ -178,26 +175,10 @@ export function MakingOf({ slug, steps }: { slug: string; steps: string[] }) {
         setInView(
           entry.intersectionRatio >= IN_VIEW || entry.intersectionRect.height >= window.innerHeight * IN_VIEW,
         ),
-      { threshold: [0, 0.2, 0.4, IN_VIEW, 0.8, 1] },
+      { threshold: [0, 0.25, IN_VIEW, 0.75, 1] },
     )
     observer.observe(art)
     return () => observer.disconnect()
-  }, [prepared])
-
-  // Hold still while the page scrolls up or down; carry on once it stops.
-  useEffect(() => {
-    if (!prepared) return
-    let timer: ReturnType<typeof setTimeout> | undefined
-    const onScroll = () => {
-      setScrolling(true)
-      clearTimeout(timer)
-      timer = setTimeout(() => setScrolling(false), SCROLL_SETTLE_MS)
-    }
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => {
-      window.removeEventListener('scroll', onScroll)
-      clearTimeout(timer)
-    }
   }, [prepared])
 
   useEffect(() => {
