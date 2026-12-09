@@ -1291,7 +1291,17 @@ def batch_singapore_sling():
           front=place('maraschino-cherry', 70, 27, -12, 0.75))
 
 
-BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling}
+
+def batch_moscow_mule():
+    defs, ice = mug_ice('moscow-mule', [(48, 40.5, -10), (68, 41, 10)])
+    build_opaque('moscow-mule', 'Moscow Mule', 'copper-mug',
+                 'Built from templates/glasses/copper-mug (opaque: #liquid is the surface ellipse). Vodka and lime topped with ginger beer over ice: cloudy pale ginger-beer gold with bubbles at the surface, ice cube tops poking up (templates/garnishes/ice-cube, clipped to the opening); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+                 '#E4CB84', defs=defs, ice=ice,
+                 surface='<g fill="none" stroke="#FFFFFF" stroke-width="0.7" opacity="0.8"><circle cx="41" cy="35.2" r="0.8"/><circle cx="58" cy="36" r="0.7"/><circle cx="79" cy="34.6" r="0.9"/><circle cx="74" cy="35.8" r="0.5"/></g>',
+                 rim=place('lime-wedge', 82, 37, 20, 0.85))
+
+
+BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling, 'moscow-mule': batch_moscow_mule}
 
 if __name__ == '__main__':
     make_templates()

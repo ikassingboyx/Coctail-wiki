@@ -11,13 +11,15 @@ type CocktailTileProps = {
   headingLevel?: 3 | 4
   /** Ingredient slugs to set brighter in the caption: the ones the user searched for. */
   highlight?: Set<string>
+  /** Ingredient names (as the recipe writes them) the user doesn't have: set in red ("What I have" search). */
+  missing?: Set<string>
 }
 
 /**
  * Home-page grid card: one arched frame with the drink standing in a niche lit in its own colour, and
  * its name and ingredients on the "bar top" below. The whole card links to the drink's page.
  */
-export function CocktailTile({ cocktail, index, headingLevel = 3, highlight }: CocktailTileProps) {
+export function CocktailTile({ cocktail, index, headingLevel = 3, highlight, missing }: CocktailTileProps) {
   const [name, aside] = splitName(cocktail.name)
   const ingredients = cocktail.ingredients ?? []
   const Heading = headingLevel === 4 ? 'h4' : 'h3'
@@ -27,7 +29,7 @@ export function CocktailTile({ cocktail, index, headingLevel = 3, highlight }: C
   } as CSSProperties
 
   return (
-    <li className="tile" style={style}>
+    <li className={missing?.size ? 'tile tile-short' : 'tile'} style={style}>
       <div className="card">
         <div className="tile-niche">
           <img
@@ -57,7 +59,12 @@ export function CocktailTile({ cocktail, index, headingLevel = 3, highlight }: C
               {ingredients.map((ingredient, i) => (
                 <Fragment key={ingredient.name}>
                   {i > 0 ? ', ' : null}
-                  {ingredient.slug && highlight?.has(ingredient.slug) ? (
+                  {missing?.has(ingredient.name) ? (
+                    <span className="tile-ingredient-missing">
+                      {ingredient.name}
+                      <span className="visually-hidden"> (missing)</span>
+                    </span>
+                  ) : ingredient.slug && highlight?.has(ingredient.slug) ? (
                     <strong className="tile-ingredient-match">{ingredient.name}</strong>
                   ) : (
                     ingredient.name

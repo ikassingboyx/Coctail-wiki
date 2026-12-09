@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Moscow Mule">
+  <title>Moscow Mule</title>
+  <!-- Built from templates/glasses/copper-mug (opaque: #liquid is the surface ellipse). Vodka and lime topped with ginger beer over ice: cloudy pale ginger-beer gold with bubbles at the surface, ice cube tops poking up (templates/garnishes/ice-cube, clipped to the opening); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge). -->
+  <defs>
+    <clipPath id="moscow-mule-surface-clip">
+      <path d="M35 0 H87 V35.6 H35 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <path d="M89 46 C106 46 108 54 108 72 C108 92 104 98 87 98" fill="none" stroke="#8A4A1C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M89 46 C106 46 108 54 108 72 C108 92 104 98 87 98" fill="none" stroke="#D08245" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path id="glass-body" d="M32 34 H90 L88 113 C88 116.5 86 118 83 118 H39 C36 118 34 116.5 34 113 Z" fill="#D08245" stroke="#8A4A1C" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="40" y="42" width="5" height="66" rx="2.5" fill="#FFFFFF" opacity="0.4"/>
+  <g fill="#B0652E" opacity="0.7"><circle cx="54" cy="52" r="2.5"/><circle cx="70" cy="60" r="2.5"/><circle cx="58" cy="74" r="2.5"/><circle cx="76" cy="84" r="2.5"/><circle cx="52" cy="96" r="2.5"/><circle cx="72" cy="104" r="2.5"/><circle cx="80" cy="46" r="2"/></g>
+  <path d="M33.2 44 H89.6" stroke="#8A4A1C" stroke-width="2"/>
+  <ellipse id="glass-rim" cx="61" cy="34" rx="29" ry="4" fill="#8A4A1C" stroke="#8A4A1C" stroke-width="3"/>
+  <ellipse id="liquid" cx="61" cy="34.5" rx="26" ry="2.5" fill="#E4CB84"/>
+  <g id="liquid-texture">
+    <g fill="none" stroke="#FFFFFF" stroke-width="0.7" opacity="0.8"><circle cx="41" cy="35.2" r="0.8"/><circle cx="58" cy="36" r="0.7"/><circle cx="79" cy="34.6" r="0.9"/><circle cx="74" cy="35.8" r="0.5"/></g>
+  </g>
+  <g id="ice">
+    <g clip-path="url(#moscow-mule-surface-clip)">
+      <g transform="translate(48 40.5) rotate(-10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.8" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(68 41) rotate(10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.8" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(82 37) rotate(20) scale(0.85)">
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="#5E8F1F"/>
+      <path d="M0 0 L-9.01 -7.30 A11.6 11.6 0 0 1 9.01 -7.30 Z" fill="#F3F7D9"/>
+      <path d="M0 0 L-8.00 -6.95 A10.6 10.6 0 0 1 8.00 -6.95 Z" fill="#A8D45A"/>
+      <path d="M0 0 L-4.54 -8.91 M0 0 L0.00 -10.00 M0 0 L4.54 -8.91" stroke="#F3F7D9" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="none" stroke="#3F6B12" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -6,12 +6,13 @@ import { type Cocktail, cocktailSvgUrl, ingredientSvgUrl, slugify, useCocktails 
 import { CocktailTile } from './CocktailTile'
 import { EmptyCoupe } from './EmptyCoupe'
 import { FilterMenu } from './FilterMenu'
-import { describeResults, groupByDifficulty, METHODS, SORTS, SPIRITS } from './filters'
+import { describeFromBar, describeResults, groupByDifficulty, groupByMissing, METHODS, SORTS, SPIRITS } from './filters'
 import { preloadInBackground } from './ingredientPreloader'
 import {
   type IngredientSuggestion,
   type IngredientTerm,
   joinNames,
+  useCocktailsFromBar,
   useCocktailsWithIngredients,
   useIngredientSuggestions,
 } from './ingredientSearch'
@@ -26,7 +27,20 @@ const LIGHTS_ON_MS = 2000
 
 type ParamKey = 'q' | 'by' | 'ing' | 'spirit' | 'method' | 'sort'
 
-type Mode = 'name' | 'ingredient'
+/** By name; by ingredient (drinks using every chosen one); what I have (drinks you can make, or nearly). */
+type Mode = 'name' | 'ingredient' | 'bar'
+
+const MODES = [
+  ['name', 'By name'],
+  ['ingredient', 'By ingredient'],
+  ['bar', 'What I have'],
+] as const
+
+const modeFromParams = (params: URLSearchParams): Mode => {
+  const by = params.get('by')
+  if (by === 'bar') return 'bar'
+  return by === 'ingredient' || params.has('ing') ? 'ingredient' : 'name'
+}
 
 /** `?ing=vodka+mint+sugar-syrup` (spaces; commas work too) -> ids, each once. */
 const parseIngredients = (value: string | null) => [...new Set((value ?? '').split(/[\s,]+/).filter(Boolean))]
@@ -47,14 +61,15 @@ function App() {
   const [query, setQuery] = useState(() => params.get('q') ?? '')
   // Ingredient search: the chosen ingredients live in the URL (?by=ingredient&ing=vodka+mint), the text being
   // typed to find the next one does not. Ids are joined with spaces, which the URL shows as "+".
-  const [mode, setMode] = useState<Mode>(() =>
-    params.get('by') === 'ingredient' || params.has('ing') ? 'ingredient' : 'name',
-  )
+  const [mode, setMode] = useState<Mode>(() => modeFromParams(params))
   const [chosen, setChosen] = useState(() => parseIngredients(params.get('ing')))
   const [ingredientQuery, setIngredientQuery] = useState('')
   const { data: cocktails = [], isPending, isFetching, error, refetch } = useCocktails()
-  const hints = useIngredientSuggestions(mode === 'ingredient' ? ingredientQuery : '')
+  const hints = useIngredientSuggestions(mode !== 'name' ? ingredientQuery : '')
   const byIngredients = useCocktailsWithIngredients(mode === 'ingredient' ? chosen : [])
+  const fromBar = useCocktailsFromBar(mode === 'bar' ? chosen : [])
+  // Whichever ingredient search is on; both say how they read each chosen id.
+  const ingredientSearch = mode === 'bar' ? fromBar : byIngredients
   // Names of ingredients picked from the hints, so a new chip is labelled before the search comes back.
   const picked = useRef(new Map<string, IngredientTerm>())
   const [lightsOn, setLightsOn] = useState(() => !lightsOnPlayed)
@@ -69,7 +84,8 @@ function App() {
   const changeModeRef = useRef<(next: Mode) => void>(() => {})
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      const next = event.key === '/' ? 'name' : event.key === '?' ? 'ingredient' : null
+      // "?" keeps "What I have" if that is on: both are ingredient searches.
+      const next = event.key === '/' ? 'name' : event.key === '?' ? (modeRef.current === 'bar' ? 'bar' : 'ingredient') : null
       if (!next || event.metaKey || event.ctrlKey || event.altKey) return
       const target = event.target as HTMLElement | null
       if (target?.isContentEditable || target?.closest('input, textarea, select')) return
@@ -132,8 +148,9 @@ function App() {
       setChosen([])
       updateParams({ by: undefined, ing: undefined })
     } else {
+      // Between the two ingredient searches the chosen ingredients stay.
       setQuery('')
-      updateParams({ by: 'ingredient', q: undefined })
+      updateParams({ by: next, q: undefined })
     }
   }
   changeModeRef.current = changeMode
@@ -141,23 +158,23 @@ function App() {
     setQuery('')
     setIngredientQuery('')
     setChosen([])
-    setParams(mode === 'ingredient' ? { by: 'ingredient' } : {}, { replace: true })
+    setParams(mode === 'name' ? {} : { by: mode }, { replace: true })
   }
 
   // An id from the URL may be a synonym ("whisky" from a drink page): once the API has read it, use its own id.
   useEffect(() => {
-    const read = byIngredients.data?.ingredients
+    const read = ingredientSearch.data?.ingredients
     if (!read) return
     const ids = [...new Set(chosen.map((id) => read.find((entry) => entry.input === id)?.term.id ?? id))]
     if (ids.join(',') !== chosen.join(',')) changeChosen(ids)
     // Only when an answer arrives; `chosen` is read from the same render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [byIngredients.data])
+  }, [ingredientSearch.data])
 
   // The chosen ingredients as the API read them (a synonym in the URL, "whisky", comes back as Whiskey).
   const terms: IngredientTerm[] = chosen.map(
     (id) =>
-      byIngredients.data?.ingredients.find((entry) => entry.input === id)?.term ??
+      ingredientSearch.data?.ingredients.find((entry) => entry.input === id)?.term ??
       picked.current.get(id) ?? {
         id,
         name: nameFromId(id),
@@ -169,22 +186,37 @@ function App() {
   )
   const ingredientNames = terms.map((term) => term.name)
   const highlight = new Set(terms.flatMap((term) => term.members.map(slugify)))
-  const searchingIngredients = mode === 'ingredient' && chosen.length > 0
+  const searchingIngredients = mode !== 'name' && chosen.length > 0
+  const searchingBar = mode === 'bar' && chosen.length > 0
+  // "What I have": per drink, the recipe lines you don't have.
+  const missingBySlug = useMemo(
+    () => new Map((fromBar.data?.cocktails ?? []).map((match) => [match.slug, new Set(match.missing)])),
+    [fromBar.data],
+  )
+  const missingCount = (cocktail: Cocktail) => missingBySlug.get(cocktail.slug)?.size ?? 0
 
   // Name search: every match, best first. Ingredient search: drinks using every chosen ingredient, closest to
   // the selection first. Nothing typed or chosen: all drinks. Then spirit and method.
   const matching = useMemo(() => {
     if (searchingIngredients) {
       const bySlug = new Map(cocktails.map((cocktail) => [cocktail.slug, cocktail]))
-      return (byIngredients.data?.cocktails ?? []).flatMap(({ slug }) => bySlug.get(slug) ?? [])
+      return (ingredientSearch.data?.cocktails ?? []).flatMap(({ slug }) => bySlug.get(slug) ?? [])
     }
     return mode === 'name' && query.trim() ? searchByName(cocktails, query) : cocktails
-  }, [cocktails, query, mode, searchingIngredients, byIngredients.data])
+  }, [cocktails, query, mode, searchingIngredients, ingredientSearch.data])
   const byMethod = (list: Cocktail[]) =>
     method ? list.filter((cocktail) => cocktail.preparationMethod === method.id) : list
   const bySpirit = (list: Cocktail[]) => (spirit ? list.filter(spirit.matches) : list)
   const visible = bySpirit(byMethod(matching))
-  const groups = sort.id === 'name' ? null : groupByDifficulty(visible, sort.id)
+  const groups = searchingBar
+    ? groupByMissing(visible, missingCount, sort.id)
+    : sort.id === 'name'
+      ? null
+      : groupByDifficulty(visible, sort.id)
+  const describeBar = (list: Cocktail[]) => {
+    const ready = list.filter((cocktail) => missingCount(cocktail) === 0).length
+    return describeFromBar(ready, list.length - ready, { spirit, method })
+  }
 
   // Each group's counts assume the other group's choice, so "Gin 4" means 4 results if you pick Gin.
   const withMethod = byMethod(matching)
@@ -197,7 +229,7 @@ function App() {
   }
 
   const listLoaded = !isPending && cocktails.length > 0
-  const ingredientsPending = searchingIngredients && byIngredients.isPending
+  const ingredientsPending = searchingIngredients && ingredientSearch.isPending
   const loading = isPending || ingredientsPending
   const loaded = listLoaded && !ingredientsPending
   const typedQuery = mode === 'name' ? query : ''
@@ -218,12 +250,7 @@ function App() {
 
         <fieldset className="search-mode">
           <legend className="visually-hidden">Search by</legend>
-          {(
-            [
-              ['name', 'By name'],
-              ['ingredient', 'By ingredient'],
-            ] as const
-          ).map(([value, label]) => (
+          {MODES.map(([value, label]) => (
             <label key={value} className="search-mode-option">
               <input
                 type="radio"
@@ -251,7 +278,7 @@ function App() {
           ) : (
             <SearchBar<IngredientSuggestion & { slug: string }>
               key="ingredient"
-              label="Add an ingredient"
+              label={mode === 'bar' ? 'Add what you have' : 'Add an ingredient'}
               items={[]}
               suggestions={(hints.data ?? []).map((hint) => ({ ...hint, slug: hint.id }))}
               loading={hints.isFetching || ingredientQuery.trim() === ''}
@@ -263,16 +290,24 @@ function App() {
               onBackspaceEmpty={() => {
                 if (chosen.length) removeIngredient(chosen[chosen.length - 1])
               }}
-              placeholder={chosen.length ? 'Add another' : 'Gin, mint, lime…'}
+              placeholder={chosen.length ? 'Add another' : mode === 'bar' ? 'What’s in your bar? Vodka, lime…' : 'Gin, mint, lime…'}
               emptyText={(typed) => `No ingredient called “${typed}”`}
               renderOption={(hint) => <IngredientRow hint={hint} chosen={chosen.includes(hint.id)} />}
               shortcut="?"
               shortcutHint={
-                <>
-                  <span className="search-key-tip-title">Find drinks by what you have</span>
-                  Type an ingredient, like gin or mint, and pick it from the list. Add more to see the drinks that
-                  use all of them. “Rum” covers every rum. Press ? anywhere to come back here.
-                </>
+                mode === 'bar' ? (
+                  <>
+                    <span className="search-key-tip-title">What can I make?</span>
+                    Add everything you have. Drinks you can make come first, then the ones up to three ingredients
+                    short, with what you’re missing in red. Press ? anywhere to come back here.
+                  </>
+                ) : (
+                  <>
+                    <span className="search-key-tip-title">Find drinks by ingredient</span>
+                    Type an ingredient, like gin or mint, and pick it from the list. Add more to see the drinks that
+                    use all of them. “Rum” covers every rum. Press ? anywhere to come back here.
+                  </>
+                )
               }
             />
           )}
@@ -287,7 +322,7 @@ function App() {
           />
         </div>
 
-        {mode === 'ingredient' && chosen.length ? (
+        {mode !== 'name' && chosen.length ? (
           <div className="chips">
             <ul className="chip-list" aria-label="Chosen ingredients">
               {terms.map((term) => (
@@ -333,7 +368,9 @@ function App() {
             <h2 className="results-title" aria-live="polite">
               {loading
                 ? 'Loading cocktails…'
-                : describeResults(visible.length, { ...resultFilters, spirit, method, sort })}
+                : searchingBar
+                  ? describeBar(visible)
+                  : describeResults(visible.length, { ...resultFilters, spirit, method, sort })}
             </h2>
             {loaded && filtered ? (
               <button type="button" className="text-button" onClick={resetFilters}>
@@ -388,6 +425,7 @@ function App() {
                           index={offset + i}
                           headingLevel={4}
                           highlight={searchingIngredients ? highlight : undefined}
+                          missing={searchingBar ? missingBySlug.get(cocktail.slug) : undefined}
                         />
                       ))}
                     </ul>
@@ -402,6 +440,7 @@ function App() {
                     cocktail={cocktail}
                     index={index}
                     highlight={searchingIngredients ? highlight : undefined}
+                    missing={searchingBar ? missingBySlug.get(cocktail.slug) : undefined}
                   />
                 ))}
               </ul>
@@ -416,7 +455,9 @@ function App() {
               // The search found drinks, but the filters hide all of them.
               <>
                 <p className="empty-hint">
-                  {typedQuery.trim() || searchingIngredients
+                  {searchingBar
+                    ? `Without the filters: ${describeBar(matching)}.`
+                    : typedQuery.trim() || searchingIngredients
                     ? `Without the filters, ${describeResults(matching.length, resultFilters)}.`
                     : 'No cocktail fits this combination of filters.'}
                 </p>
@@ -424,10 +465,15 @@ function App() {
                   Reset filters
                 </button>
               </>
+            ) : searchingBar && !fromBar.data?.unknown.length ? (
+              <p className="empty-hint">
+                Nothing is within three ingredients of this yet. Add more of what you have: juices, syrups and mixers
+                open up the most drinks.
+              </p>
             ) : searchingIngredients ? (
               <NoDrinkUsesAll
                 terms={terms}
-                unknown={(byIngredients.data?.unknown ?? []).map((entry) => entry.input)}
+                unknown={(ingredientSearch.data?.unknown ?? []).map((entry) => entry.input)}
                 withoutEach={byIngredients.data?.withoutEach ?? []}
                 onRemove={removeIngredient}
               />

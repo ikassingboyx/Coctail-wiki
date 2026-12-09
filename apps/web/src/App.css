@@ -840,6 +840,18 @@
   color: var(--bone);
 }
 
+/* "What I have": what the drink still needs, in a lifted oxblood that reads on the dark bar top. */
+.tile-ingredient-missing {
+  font-weight: 500;
+  color: var(--missing);
+}
+
+/* A drink you're short for shows its whole list, so nothing missing hides behind the two-line clamp. */
+.tile-short .tile-ingredients {
+  display: block;
+  overflow: visible;
+}
+
 /* Opening time: the niches light up one after another, once per visit. */
 @keyframes lights-on {
   from {

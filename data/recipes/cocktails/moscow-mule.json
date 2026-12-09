@@ -1,0 +1,36 @@
+{
+  "id": "7c86bd31-7212-56e3-a2fb-214d5d701612",
+  "name": "Moscow Mule",
+  "slug": "moscow-mule",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Copper mug",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Fill a copper mug with ice.",
+    "Add vodka and lime juice.",
+    "Top with ginger beer and stir gently.",
+    "Garnish with lime wedge."
+  ],
+  "tags": [
+    "refreshing",
+    "spicy",
+    "highball",
+    "vodka",
+    "iba"
+  ]
+}

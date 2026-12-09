@@ -11,6 +11,8 @@
   --line: rgb(241 233 218 / 0.1);
   --line-strong: rgb(241 233 218 / 0.2);
   --surface: #15100d;
+  /* Oxblood lifted to read as text: ingredients you don't have ("What I have" search). */
+  --missing: #e8736a;
 
   /* Marcellus: flared Roman capitals with a lowercase, like an engraved bar sign. One weight (400). */
   --font-display: 'Marcellus', Optima, Candara, 'Palatino Linotype', Georgia, serif;

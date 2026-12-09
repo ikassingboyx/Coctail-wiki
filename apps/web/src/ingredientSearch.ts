@@ -80,6 +80,44 @@ export function useCocktailsWithIngredients(ids: string[]) {
   })
 }
 
+/** "What I have" shows drinks you can make now and those at most this many ingredients short. */
+export const MAX_MISSING = 3
+
+/** One drink in a "what I have" search. */
+export type BarMatch = {
+  slug: string
+  /** Ids of the chosen ingredients the drink uses. */
+  matched: string[]
+  /** Recipe lines (ingredient names as the recipe writes them) not covered by what you have. */
+  missing: string[]
+  missingCount: number
+  /** Share of the recipe covered, 0–1. */
+  matchScore: number
+}
+
+type FromBarResponse = Omit<ByIngredientsResponse, 'withoutEach' | 'cocktails'> & {
+  canMakeNow: number
+  /** Best first: share of the recipe covered, then fewest missing. */
+  cocktails: BarMatch[]
+}
+
+/**
+ * "What I have": drinks using some of the ingredients (ids) and at most MAX_MISSING others. Unknown ids are
+ * skipped and listed in `unknown`.
+ */
+export function useCocktailsFromBar(ids: string[]) {
+  return useQuery({
+    queryKey: ['from-bar', ids],
+    queryFn: () =>
+      getJson<FromBarResponse>(
+        `/api/v1/search/pantry?${new URLSearchParams({ ingredients: ids.join(','), maxMissing: String(MAX_MISSING) })}`,
+      ),
+    enabled: ids.length > 0,
+    staleTime: STALE_TIME,
+    placeholderData: keepPreviousData,
+  })
+}
+
 /** "Vodka", "Vodka and Mint", "Vodka, Mint and Sugar Syrup". */
 export function joinNames(names: string[]): string {
   return names.length < 2 ? (names[0] ?? '') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`

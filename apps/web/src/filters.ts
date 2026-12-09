@@ -82,6 +82,64 @@ export function groupByDifficulty(cocktails: Cocktail[], sort: SortId): Difficul
   return groups.filter((group) => group.cocktails.length > 0)
 }
 
+const SHORT_LABELS = ['Ready to make', 'One ingredient short', 'Two ingredients short', 'Three ingredients short']
+
+/**
+ * "What I have": Ready to make, then One ingredient short, then Two. Each group keeps the list's order
+ * (the API's best match first), or goes easiest / hardest first when sorted by difficulty.
+ */
+export function groupByMissing(
+  cocktails: Cocktail[],
+  missingCount: (cocktail: Cocktail) => number,
+  sort: SortId,
+): DifficultyGroup[] {
+  const rank = (cocktail: Cocktail) => {
+    const at = DIFFICULTIES.findIndex((level) => level.id === cocktail.difficulty)
+    return at === -1 ? DIFFICULTIES.length : at
+  }
+  const ordered =
+    sort === 'name'
+      ? cocktails
+      : [...cocktails].sort((a, b) => (sort === 'hard' ? rank(b) - rank(a) : rank(a) - rank(b)))
+  const groups = new Map<number, Cocktail[]>()
+  for (const cocktail of ordered) {
+    const count = missingCount(cocktail)
+    groups.set(count, [...(groups.get(count) ?? []), cocktail])
+  }
+  return [...groups.entries()]
+    .sort(([a], [b]) => a - b)
+    .map(([count, list]) => ({
+      id: count === 0 ? 'ready' : `short-${count}`,
+      label: SHORT_LABELS[count] ?? `${count} ingredients short`,
+      cocktails: list,
+    }))
+}
+
+/**
+ * The results heading for "What I have": "3 cocktails you can make now, 8 more up to three ingredients away",
+ * "5 shaken cocktails with gin up to three ingredients away".
+ */
+export function describeFromBar(
+  ready: number,
+  short: number,
+  { spirit, method }: { spirit?: Spirit; method?: Method },
+): string {
+  const drinks = (count: number) =>
+    [
+      count === 0 ? 'No' : String(count),
+      method?.label.toLowerCase(),
+      spirit?.adjective,
+      count === 1 ? 'cocktail' : 'cocktails',
+      spirit?.withPhrase,
+    ]
+      .filter(Boolean)
+      .join(' ')
+  if (ready && short) return `${drinks(ready)} you can make now, ${short} more up to three ingredients away`
+  if (ready) return `${drinks(ready)} you can make now`
+  if (short) return `${drinks(short)} up to three ingredients away`
+  return `${drinks(0)} within three ingredients of what you have`
+}
+
 type ResultFilters = {
   query: string
   /** Names of the ingredients searched for (ingredient search). */

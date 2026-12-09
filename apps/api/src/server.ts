@@ -197,7 +197,7 @@ app.get("/api/v1/search/by-ingredients", async (request, reply) => {
 /**
  * "This is what I have": cocktails that use some of the given ingredients, not necessarily all of them, each
  * with the given ingredients it uses (`matched`) and the recipe lines still missing (`missing`). Best first:
- * share of the recipe covered, then fewest missing. Not used by the site yet.
+ * share of the recipe covered, then fewest missing. The site's "What I have" search calls it with maxMissing=3.
  *   ?ingredients=vodka,rum,mint,basil,gin,bitters,orange juice   what you have
  *   &minMatched=2      only drinks using at least 2 of them (default 1)
  *   &maxMissing=0      only drinks missing at most this many lines (0 = can make it now)
