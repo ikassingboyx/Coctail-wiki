@@ -1,4 +1,4 @@
-import { type ReactNode, useEffect, useId, useMemo, useRef, useState } from 'react'
+import { type ReactNode, useId, useMemo, useRef, useState } from 'react'
 
 import { searchByName } from './searchCocktails'
 
@@ -17,9 +17,25 @@ type SearchBarProps<T extends Searchable> = {
   maxSuggestions?: number
   /** Content of one suggestion row. Defaults to the item's name. */
   renderOption?: (item: T, query: string) => ReactNode
+  /** Suggestions worked out elsewhere (the API's ingredient hints); by default `items` are searched by name. */
+  suggestions?: T[]
+  /** True while `suggestions` for the current text are still loading: no "nothing matches" row yet. */
+  loading?: boolean
+  /** The row shown when nothing matches. */
+  emptyText?: (query: string) => ReactNode
+  /** Picking a suggestion empties the field instead of filling it with the name (adding a chip, say). */
+  clearOnSelect?: boolean
+  /** Enter with no row highlighted picks the first suggestion, not only a single one. */
+  enterPicksFirst?: boolean
+  /** Backspace in an empty field (to remove the last chip). */
+  onBackspaceEmpty?: () => void
+  /** The key that focuses the field, shown in it while it is empty (the page listens for it). */
+  shortcut?: string
+  /** Shown when the pointer rests on the shortcut key; the key is then lit, to be noticed. Also the field's description. */
+  shortcutHint?: ReactNode
 }
 
-/** Search field + suggestion list, keyboard navigable (↑ ↓ Enter Esc). Press "/" anywhere to focus it. */
+/** Search field + suggestion list, keyboard navigable (↑ ↓ Enter Esc). The page focuses it on `shortcut`. */
 export function SearchBar<T extends Searchable>({
   items,
   query,
@@ -29,30 +45,26 @@ export function SearchBar<T extends Searchable>({
   placeholder,
   maxSuggestions = 8,
   renderOption,
+  suggestions: givenSuggestions,
+  loading = false,
+  emptyText = (typed) => `No cocktails match “${typed}”`,
+  clearOnSelect = false,
+  enterPicksFirst = false,
+  onBackspaceEmpty,
+  shortcut = '/',
+  shortcutHint,
 }: SearchBarProps<T>) {
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(-1)
   const inputRef = useRef<HTMLInputElement>(null)
   const listId = useId()
 
-  const suggestions = useMemo(
-    () => searchByName(items, query, maxSuggestions),
-    [items, query, maxSuggestions],
+  const nameMatches = useMemo(
+    () => (givenSuggestions ? [] : searchByName(items, query, maxSuggestions)),
+    [givenSuggestions, items, query, maxSuggestions],
   )
-  const showList = open && query.trim() !== ''
-
-  // "/" focuses the field from anywhere on the page, unless the user is already typing somewhere.
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return
-      const target = event.target as HTMLElement | null
-      if (target?.isContentEditable || target?.closest('input, textarea, select')) return
-      event.preventDefault()
-      inputRef.current?.focus()
-    }
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
-  }, [])
+  const suggestions = givenSuggestions ?? nameMatches
+  const showList = open && query.trim() !== '' && (suggestions.length > 0 || !loading)
 
   const updateQuery = (value: string) => {
     setOpen(true)
@@ -63,7 +75,7 @@ export function SearchBar<T extends Searchable>({
   const choose = (item: T) => {
     setOpen(false)
     setActive(-1)
-    onQueryChange(item.name)
+    onQueryChange(clearOnSelect ? '' : item.name)
     onSelect(item)
   }
 
@@ -76,11 +88,14 @@ export function SearchBar<T extends Searchable>({
       event.preventDefault()
       setActive((i) => (suggestions.length ? (i <= 0 ? suggestions.length - 1 : i - 1) : -1))
     } else if (event.key === 'Enter') {
-      const pick = suggestions[active] ?? (suggestions.length === 1 ? suggestions[0] : undefined)
+      const pick =
+        suggestions[active] ?? (suggestions.length === 1 || (enterPicksFirst && !loading) ? suggestions[0] : undefined)
       if (pick) {
         event.preventDefault()
         choose(pick)
       }
+    } else if (event.key === 'Backspace' && query === '' && onBackspaceEmpty) {
+      onBackspaceEmpty()
     } else if (event.key === 'Escape') {
       setOpen(false)
       setActive(-1)
@@ -110,6 +125,7 @@ export function SearchBar<T extends Searchable>({
           aria-expanded={showList}
           aria-controls={listId}
           aria-autocomplete="list"
+          aria-describedby={shortcutHint && !query ? `${listId}-tip` : undefined}
           aria-activedescendant={showList && active >= 0 ? `${listId}-${active}` : undefined}
           onChange={(event) => updateQuery(event.target.value)}
           onFocus={() => setOpen(true)}
@@ -132,18 +148,31 @@ export function SearchBar<T extends Searchable>({
             </svg>
           </button>
         ) : (
-          <kbd className="search-key" aria-hidden="true">
-            /
-          </kbd>
+          shortcutHint ? (
+            <span className="search-key-wrap">
+              <kbd className="search-key search-key-lit" aria-hidden="true">
+                {shortcut}
+              </kbd>
+              <span className="search-key-tip" id={`${listId}-tip`} role="tooltip">
+                {shortcutHint}
+              </span>
+            </span>
+          ) : (
+            <kbd className="search-key" aria-hidden="true">
+              {shortcut}
+            </kbd>
+          )
         )}
       </div>
 
       {showList ? (
         <ul id={listId} role="listbox" className="search-list" aria-label={label}>
           {suggestions.length === 0 ? (
-            <li className="search-none" role="option" aria-disabled="true" aria-selected="false">
-              No cocktails match “{query.trim()}”
-            </li>
+            loading ? null : (
+              <li className="search-none" role="option" aria-disabled="true" aria-selected="false">
+                {emptyText(query.trim())}
+              </li>
+            )
           ) : (
             suggestions.map((item, index) => (
               <li

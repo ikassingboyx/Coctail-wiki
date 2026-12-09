@@ -179,6 +179,89 @@
   color: var(--smoke);
 }
 
+/* The ingredient field's "?" key: lit in lamplight so it gets noticed; resting the pointer on it explains the search. */
+.search-key-wrap {
+  position: relative;
+  flex: none;
+  display: grid;
+  margin-right: 6px;
+  cursor: help;
+}
+
+.search-key-wrap .search-key {
+  margin-right: 0;
+}
+
+.search-key-lit {
+  border-color: rgb(194 122 53 / 0.75);
+  background: rgb(194 122 53 / 0.16);
+  color: #e8a764;
+  font-weight: 600;
+  box-shadow: 0 0 14px -2px rgb(194 122 53 / 0.45);
+  transition:
+    background-color 160ms var(--ease-out),
+    border-color 160ms var(--ease-out),
+    color 160ms var(--ease-out);
+}
+
+.search-key-wrap:hover .search-key-lit {
+  border-color: var(--lamplight);
+  background: var(--lamplight);
+  color: var(--night);
+}
+
+.search-key-tip {
+  position: absolute;
+  top: calc(100% + 16px);
+  right: -12px;
+  z-index: 20;
+  width: 300px;
+  padding: 14px 16px;
+  border: 1px solid rgb(194 122 53 / 0.45);
+  border-radius: var(--radius-inner);
+  background: var(--surface);
+  box-shadow: 0 24px 48px -16px rgb(0 0 0 / 0.85);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--smoke);
+  cursor: default;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition:
+    opacity 160ms var(--ease-out),
+    transform 160ms var(--ease-out),
+    visibility 0s linear 160ms;
+}
+
+/* Little pointer up to the key. */
+.search-key-tip::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  right: 21px;
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid rgb(194 122 53 / 0.45);
+  border-left: 1px solid rgb(194 122 53 / 0.45);
+  background: var(--surface);
+  transform: rotate(45deg);
+}
+
+.search-key-wrap:hover .search-key-tip {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.search-key-tip-title {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  color: var(--bone);
+}
+
 .search-clear {
   flex: none;
   display: grid;
@@ -272,6 +355,141 @@
 .search-none {
   padding: 12px 10px;
   color: var(--smoke);
+}
+
+/* By name / By ingredient: a small pill switch above the field. */
+.search-mode {
+  display: inline-flex;
+  gap: 2px;
+  margin: 0 0 12px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  min-inline-size: 0;
+}
+
+.search-mode-option {
+  position: relative;
+}
+
+.search-mode-option input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.search-mode-option span {
+  display: grid;
+  place-items: center;
+  height: 34px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--smoke);
+  transition:
+    background-color 160ms var(--ease-out),
+    color 160ms var(--ease-out);
+}
+
+.search-mode-option:hover span {
+  color: var(--bone);
+}
+
+.search-mode-option input:checked + span {
+  background: rgb(241 233 218 / 0.1);
+  color: var(--bone);
+}
+
+.search-mode-option input:focus-visible + span {
+  outline: 2px solid var(--bone);
+  outline-offset: 2px;
+}
+
+/* How many drinks use a suggested ingredient. */
+.search-count {
+  flex: none;
+  margin-left: auto;
+  padding-left: 8px;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--smoke);
+}
+
+/* The chosen ingredients, each with its bottle, under the field. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  max-width: 760px;
+  margin-top: 14px;
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 40px;
+  padding: 0 4px 0 6px;
+  border: 1px solid rgb(241 233 218 / 0.14);
+  border-radius: 999px;
+  background: rgb(241 233 218 / 0.06);
+}
+
+.chip-picture {
+  flex: none;
+  width: 32px;
+  height: 32px;
+}
+
+.chip-name {
+  padding-right: 2px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.chip-remove {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--smoke);
+  cursor: pointer;
+}
+
+.chip-remove svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
+.chip-remove:hover {
+  color: var(--bone);
+  background: rgb(241 233 218 / 0.1);
+}
+
+.chip-remove:focus-visible {
+  outline: 2px solid var(--bone);
+  outline-offset: 1px;
 }
 
 .filter-button {
@@ -616,6 +834,12 @@
   color: var(--smoke);
 }
 
+/* In an ingredient search, the ingredients searched for stand out in the card's list. */
+.tile-ingredient-match {
+  font-weight: 500;
+  color: var(--bone);
+}
+
 /* Opening time: the niches light up one after another, once per visit. */
 @keyframes lights-on {
   from {
@@ -678,6 +902,12 @@
   color: var(--smoke);
 }
 
+.empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .notice {
   display: grid;
   justify-items: start;
@@ -732,6 +962,25 @@
   cursor: progress;
 }
 
+/* Secondary choice next to or instead of a .button: outlined, not filled. */
+.button-quiet {
+  border-color: var(--line-strong);
+  background: transparent;
+  color: var(--bone);
+}
+
+.button-quiet:hover {
+  border-color: rgb(241 233 218 / 0.36);
+  background: rgb(241 233 218 / 0.08);
+}
+
+.button-count {
+  margin-left: 10px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--smoke);
+}
+
 .text-button {
   padding: 8px 0;
   border: 0;
@@ -776,7 +1025,8 @@
 /* ---------- Small screens ---------- */
 
 @media (hover: none) {
-  .search-key {
+  .search-key,
+  .search-key-wrap {
     display: none;
   }
 }
@@ -798,6 +1048,11 @@
 
   .search-row {
     gap: 8px;
+  }
+
+  /* Hints span the whole row, under the Filters button too, so ingredient names aren't cut short. */
+  .search {
+    position: static;
   }
 
   .search-field,
@@ -856,6 +1111,9 @@
   .search-field,
   .filter-button,
   .filter-option > span,
+  .search-mode-option span,
+  .search-key-lit,
+  .search-key-tip,
   .button {
     transition: none;
   }

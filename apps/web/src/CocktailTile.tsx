@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react'
+import { type CSSProperties, Fragment } from 'react'
 import { Link } from 'react-router-dom'
 
 import { type Cocktail, cocktailSvgUrl, drinkColor, splitName } from './cocktails'
@@ -9,15 +9,17 @@ type CocktailTileProps = {
   index: number
   /** h3 in a plain grid, h4 when the grid sits under a difficulty heading. */
   headingLevel?: 3 | 4
+  /** Ingredient slugs to set brighter in the caption: the ones the user searched for. */
+  highlight?: Set<string>
 }
 
 /**
  * Home-page grid card: one arched frame with the drink standing in a niche lit in its own colour, and
  * its name and ingredients on the "bar top" below. The whole card links to the drink's page.
  */
-export function CocktailTile({ cocktail, index, headingLevel = 3 }: CocktailTileProps) {
+export function CocktailTile({ cocktail, index, headingLevel = 3, highlight }: CocktailTileProps) {
   const [name, aside] = splitName(cocktail.name)
-  const ingredients = (cocktail.ingredients ?? []).map((ingredient) => ingredient.name).join(', ')
+  const ingredients = cocktail.ingredients ?? []
   const Heading = headingLevel === 4 ? 'h4' : 'h3'
   const style = {
     '--drink': drinkColor(cocktail.slug),
@@ -50,7 +52,20 @@ export function CocktailTile({ cocktail, index, headingLevel = 3 }: CocktailTile
               {aside ? <span className="tile-aside"> {aside}</span> : null}
             </Link>
           </Heading>
-          {ingredients ? <p className="tile-ingredients">{ingredients}</p> : null}
+          {ingredients.length ? (
+            <p className="tile-ingredients">
+              {ingredients.map((ingredient, i) => (
+                <Fragment key={ingredient.name}>
+                  {i > 0 ? ', ' : null}
+                  {ingredient.slug && highlight?.has(ingredient.slug) ? (
+                    <strong className="tile-ingredient-match">{ingredient.name}</strong>
+                  ) : (
+                    ingredient.name
+                  )}
+                </Fragment>
+              ))}
+            </p>
+          ) : null}
         </div>
       </div>
     </li>

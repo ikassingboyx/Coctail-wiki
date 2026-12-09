@@ -1,4 +1,5 @@
 import type { Cocktail } from './cocktails'
+import { joinNames } from './ingredientSearch'
 
 /** Base spirit (or no alcohol). Matched on ingredient names, so new recipes sort themselves. */
 export type Spirit = {
@@ -81,16 +82,24 @@ export function groupByDifficulty(cocktails: Cocktail[], sort: SortId): Difficul
   return groups.filter((group) => group.cocktails.length > 0)
 }
 
-type ResultFilters = { query: string; spirit?: Spirit; method?: Method; sort?: Sort }
+type ResultFilters = {
+  query: string
+  /** Names of the ingredients searched for (ingredient search). */
+  ingredients?: string[]
+  spirit?: Spirit
+  method?: Method
+  sort?: Sort
+}
 
 /**
  * The results heading: "All 162 cocktails", "12 shaken cocktails with gin", "1 alcohol-free cocktail matches
- * “ros”", "No cocktails match “xyz”", with ", easiest first" when sorted by difficulty.
+ * “ros”", "No cocktails match “xyz”", "3 cocktails using Vodka and Mint", with ", easiest first" when sorted
+ * by difficulty.
  */
-export function describeResults(count: number, { query, spirit, method, sort }: ResultFilters): string {
+export function describeResults(count: number, { query, ingredients = [], spirit, method, sort }: ResultFilters): string {
   const q = query.trim()
   const words: string[] = []
-  if (!spirit && !method && !q) {
+  if (!spirit && !method && !q && ingredients.length === 0) {
     words.push('All', String(count))
   } else {
     words.push(count === 0 ? 'No' : String(count))
@@ -100,6 +109,7 @@ export function describeResults(count: number, { query, spirit, method, sort }: 
   words.push(count === 1 ? 'cocktail' : 'cocktails')
   if (spirit?.withPhrase) words.push(spirit.withPhrase)
   if (q) words.push(count === 1 ? 'matches' : 'match', `“${q}”`)
+  if (ingredients.length) words.push('using', joinNames(ingredients))
   const text = words.join(' ')
   return sort?.phrase ? `${text}, ${sort.phrase}` : text
 }

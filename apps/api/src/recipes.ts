@@ -95,6 +95,41 @@ export async function loadIngredientNames(): Promise<(wording: string) => string
   };
 }
 
+const familiesFile = new URL("../../../data/ingredients/families.json", import.meta.url);
+
+/** One entry of data/ingredients/families.json ("Rum": every rum, for search). */
+export type IngredientFamily = { synonyms?: string[]; match?: string[]; include?: string[]; exclude?: string[] };
+
+export type IngredientRegistry = {
+  /** data/ingredients/ingredients.json */
+  names: string[];
+  /** data/ingredients/aliases.json */
+  aliases: Record<string, string | string[]>;
+  /** data/ingredients/families.json, without the "_comment" key. */
+  families: Record<string, IngredientFamily>;
+  /**
+   * Recipe wording -> the registered names it stands for: one name, or several for a list alias
+   * ("Orange, Lemon and Apple"). Same rule as loadIngredientNames(); unknown wording comes back as itself.
+   */
+  targets: (wording: string) => string[];
+};
+
+/** Everything search needs to know about ingredient names, read from disk. */
+export async function loadIngredientRegistry(): Promise<IngredientRegistry> {
+  const names = await readJson<string[]>(ingredientsFile, []);
+  const aliases = await readJson<Record<string, string | string[]>>(aliasesFile, {});
+  const families = Object.fromEntries(
+    Object.entries(await readJson<Record<string, unknown>>(familiesFile, {})).filter(([key]) => !key.startsWith("_")),
+  ) as Record<string, IngredientFamily>;
+  const bySlug = new Map(names.map((name) => [slugify(name), name]));
+  const aliasBySlug = new Map(Object.entries(aliases).map(([wording, target]) => [slugify(wording), target]));
+  const targets = (wording: string) => {
+    const target = Object.hasOwn(aliases, wording) ? aliases[wording] : (aliasBySlug.get(slugify(wording)) ?? wording);
+    return (Array.isArray(target) ? target : [target]).map((name) => bySlug.get(slugify(name)) ?? name);
+  };
+  return { names, aliases, families, targets };
+}
+
 export class RecipeExistsError extends Error {}
 
 /**

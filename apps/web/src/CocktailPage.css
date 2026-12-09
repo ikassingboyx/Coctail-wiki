@@ -334,6 +334,42 @@
   line-height: 1.3;
 }
 
+.ingredient-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.ingredient-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.ingredient:has(.ingredient-link) {
+  position: relative;
+  transition: border-color 200ms var(--ease-out);
+}
+
+.ingredient:has(.ingredient-link):hover {
+  border-color: rgb(194 122 53 / 0.5);
+}
+
+.ingredient:has(.ingredient-link:hover) .ingredient-link {
+  text-decoration: underline;
+  text-decoration-color: rgb(241 233 218 / 0.4);
+  text-underline-offset: 3px;
+}
+
+.ingredient:has(.ingredient-link:focus-visible) {
+  outline: 2px solid var(--bone);
+  outline-offset: 3px;
+}
+
+.ingredient-link:focus-visible {
+  outline: none;
+}
+
 .ingredient-amount {
   font-size: 0.9375rem;
   font-weight: 600;

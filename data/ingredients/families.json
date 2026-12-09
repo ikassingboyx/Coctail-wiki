@@ -1,0 +1,32 @@
+{
+  "_comment": "Ingredient families for search: typing \"rum\" finds every rum. `match` takes registered names (data/ingredients/ingredients.json) that contain one of the phrases as whole words, ignoring case and accents; `include` adds names, `exclude` removes them. A registered ingredient with the family's own name (\"Gin\", \"Vodka\") or one of its `synonyms` (\"Whisky\") is searched as the family. New ingredients join a family by name, no edit needed.",
+  "Rum": { "match": ["rum", "rhum"] },
+  "Gin": { "match": ["gin"] },
+  "Whiskey": {
+    "synonyms": ["Whisky"],
+    "match": ["whiskey", "whisky", "bourbon", "scotch", "single malt"]
+  },
+  "Vodka": { "match": ["vodka"] },
+  "Tequila": { "match": ["tequila"] },
+  "Brandy": {
+    "match": ["brandy", "cognac", "calvados", "armagnac", "applejack", "pisco"],
+    "exclude": ["Apricot Brandy", "Cherry Brandy", "Peach Brandy"]
+  },
+  "Vermouth": { "match": ["vermouth"] },
+  "Sherry": { "match": ["sherry"] },
+  "Bitters": { "match": ["bitters"] },
+  "Orange Liqueur": {
+    "synonyms": ["Triple Sec"],
+    "match": ["triple sec", "cointreau", "grand marnier", "curacao"]
+  },
+  "Sparkling Wine": {
+    "synonyms": ["Bubbly", "Fizz"],
+    "match": ["champagne", "prosecco", "cava", "sparkling wine"],
+    "exclude": ["Alcohol-free Sparkling Wine"]
+  },
+  "Chartreuse": { "match": ["chartreuse"] },
+  "Crème de Cacao": { "match": ["creme de cacao"] },
+  "Crème de Menthe": { "match": ["creme de menthe"] },
+  "Lemon": { "include": ["Lemon", "Lemon Juice"] },
+  "Lime": { "include": ["Lime", "Lime Juice"] }
+}

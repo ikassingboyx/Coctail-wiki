@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile } from "node:fs/promises";
 
-import { cocktailsDir, loadIngredientNames, slugify } from "./recipes.js";
+import { IngredientIndex } from "./ingredientSearch.js";
+import { cocktailsDir, loadIngredientNames, loadIngredientRegistry, slugify } from "./recipes.js";
 
 export type CocktailIngredient = {
   name: string;
@@ -33,6 +34,8 @@ type Snapshot = {
   listEtag: string;
   /** Looked up by slug and by id. */
   byKey: Map<string, Entry>;
+  /** Ingredient search over the same recipes (src/ingredientSearch.ts). */
+  ingredients: IngredientIndex;
 };
 
 function etagOf(value: unknown): string {
@@ -83,7 +86,7 @@ class CocktailStore {
   private snapshot: Snapshot | null = null;
 
   async reload(): Promise<void> {
-    const cocktails = await readAll();
+    const [cocktails, registry] = await Promise.all([readAll(), loadIngredientRegistry()]);
     const list = { count: cocktails.length, cocktails };
     const byKey = new Map<string, Entry>();
     for (const cocktail of cocktails) {
@@ -91,7 +94,7 @@ class CocktailStore {
       byKey.set(cocktail.slug, entry);
       byKey.set(cocktail.id, entry);
     }
-    this.snapshot = { list, listEtag: etagOf(list), byKey };
+    this.snapshot = { list, listEtag: etagOf(list), byKey, ingredients: new IngredientIndex(cocktails, registry) };
   }
 
   private get current(): Snapshot {
@@ -101,6 +104,11 @@ class CocktailStore {
 
   list() {
     return { body: this.current.list, etag: this.current.listEtag };
+  }
+
+  /** Ingredient search; rebuilt with the recipes on reload(). */
+  get ingredients(): IngredientIndex {
+    return this.current.ingredients;
   }
 
   /** O(1) lookup by slug or id. */

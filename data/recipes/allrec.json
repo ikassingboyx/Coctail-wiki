@@ -13,11 +13,11 @@
         "amount": "30 ml"
       },
       {
-        "name": "Dark Crème de Cacao",
+        "name": "Brown Crème de Cacao",
         "amount": "30 ml"
       },
       {
-        "name": "Cream",
+        "name": "Fresh Cream",
         "amount": "30 ml"
       }
     ],
@@ -124,7 +124,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -168,7 +168,7 @@
         "amount": "30 ml"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "20 ml"
       }
     ],
@@ -196,7 +196,7 @@
     "garnish": "Orange zest",
     "ingredients": [
       {
-        "name": "Bourbon",
+        "name": "Bourbon or Rye Whiskey",
         "amount": "45 ml"
       },
       {
@@ -244,7 +244,7 @@
         "amount": "1 bar spoon"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -252,7 +252,7 @@
         "amount": "1 bar spoon"
       },
       {
-        "name": "Angostura Bitters",
+        "name": "Aromatic Bitters",
         "amount": "2 dashes"
       }
     ],
@@ -287,7 +287,7 @@
         "amount": "10 ml"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "10 ml"
       },
       {
@@ -326,7 +326,7 @@
         "amount": "15 ml"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "15 ml"
       },
       {
@@ -362,11 +362,11 @@
         "amount": "60 ml"
       },
       {
-        "name": "Lime Juice",
+        "name": "Fresh Lime Juice",
         "amount": "20 ml"
       },
       {
-        "name": "Sugar",
+        "name": "Superfine Sugar",
         "amount": "2 bar spoons"
       }
     ],
@@ -431,7 +431,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -467,7 +467,7 @@
     "garnish": "Orange zest",
     "ingredients": [
       {
-        "name": "Gin",
+        "name": "London Dry Gin",
         "amount": "45 ml"
       },
       {
@@ -508,7 +508,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Lemon Juice",
+        "name": "Fresh Lemon Juice",
         "amount": "30 ml"
       },
       {
@@ -556,7 +556,7 @@
         "amount": "22.5 ml"
       },
       {
-        "name": "Lime Juice",
+        "name": "Fresh Lime Juice",
         "amount": "22.5 ml"
       }
     ],
@@ -574,6 +574,42 @@
     ]
   },
   {
+    "id": "ef2b4bb4-9dfa-568c-9a67-becc72e8a343",
+    "name": "Manhattan",
+    "slug": "manhattan",
+    "difficulty": "medium",
+    "preparationMethod": "stir",
+    "glassware": "Cocktail glass",
+    "garnish": "Maraschino cherry",
+    "ingredients": [
+      {
+        "name": "Rye Whiskey",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Sweet Red Vermouth",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "1 dash"
+      }
+    ],
+    "steps": [
+      "Combine all ingredients in a mixing glass with ice.",
+      "Stir until well chilled and diluted, about 20–30 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with a cherry."
+    ],
+    "tags": [
+      "classic",
+      "stirred",
+      "strong",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
     "id": "88701fc7-7994-5309-9306-ebd310a9d555",
     "name": "Martinez",
     "slug": "martinez",
@@ -583,7 +619,7 @@
     "garnish": "Lemon zest",
     "ingredients": [
       {
-        "name": "Gin",
+        "name": "London Dry Gin",
         "amount": "45 ml"
       },
       {
@@ -626,7 +662,7 @@
         "amount": "45 ml"
       },
       {
-        "name": "Pineapple Juice",
+        "name": "Fresh Pineapple Juice",
         "amount": "45 ml"
       },
       {
@@ -652,121 +688,41 @@
     ]
   },
   {
-    "id": "39a9b7be-b987-5f23-acd1-a592d3f66ed3",
-    "name": "Old Fashioned",
-    "slug": "old-fashioned",
-    "difficulty": "medium",
-    "preparationMethod": "stir",
-    "glassware": "Old Fashioned",
-    "garnish": "Orange zest and cherry",
-    "ingredients": [
-      {
-        "name": "Bourbon",
-        "amount": "45 ml"
-      },
-      {
-        "name": "Sugar Cube",
-        "amount": "1"
-      },
-      {
-        "name": "Angostura Bitters",
-        "amount": "Few dashes"
-      },
-      {
-        "name": "Water",
-        "amount": "Few dashes"
-      }
-    ],
-    "steps": [
-      "Soak a sugar cube with bitters in an old fashioned glass and add a few dashes of water.",
-      "Muddle until the sugar dissolves.",
-      "Fill with ice, add the whiskey and stir gently.",
-      "Garnish with an orange zest and a cherry."
-    ],
-    "tags": [
-      "classic",
-      "stirred",
-      "strong",
-      "whiskey",
-      "iba"
-    ]
-  },
-  {
-    "id": "e81fb24d-ae78-4c0c-8d80-7f6bd7c150d6",
-    "name": "Margarita",
-    "slug": "margarita",
+    "id": "721e3ad8-8148-5452-b14e-cbd89efd9de0",
+    "name": "Monkey Gland",
+    "slug": "monkey-gland",
     "difficulty": "easy",
     "preparationMethod": "shake",
-    "glassware": "Margarita glass",
-    "garnish": "Salt rim and lime wedge",
+    "glassware": "Cocktail glass",
+    "garnish": "Orange zest",
     "ingredients": [
       {
-        "name": "Tequila Blanco",
-        "amount": "50 ml"
-      },
-      {
-        "name": "Triple Sec",
-        "amount": "20 ml"
-      },
-      {
-        "name": "Lime Juice",
-        "amount": "15 ml"
-      }
-    ],
-    "steps": [
-      "Rim half of a chilled glass with salt.",
-      "Shake all ingredients hard with ice.",
-      "Strain into the glass and garnish with lime."
-    ],
-    "tags": [
-      "sour",
-      "citrus",
-      "classic",
-      "tequila",
-      "iba"
-    ]
-  },
-  {
-    "id": "02208dcf-e061-5554-b64d-5e0bc08476a9",
-    "name": "Mojito",
-    "slug": "mojito",
-    "difficulty": "easy",
-    "preparationMethod": "muddle",
-    "glassware": "Highball",
-    "garnish": "Mint sprig and lime wedge",
-    "ingredients": [
-      {
-        "name": "White Rum",
+        "name": "Dry Gin",
         "amount": "45 ml"
       },
       {
-        "name": "Lime Juice",
-        "amount": "20 ml"
+        "name": "Fresh Orange Juice",
+        "amount": "45 ml"
       },
       {
-        "name": "Mint",
-        "amount": "6 sprigs"
+        "name": "Absinthe",
+        "amount": "1 tbsp"
       },
       {
-        "name": "Sugar",
-        "amount": "2 tsp"
-      },
-      {
-        "name": "Soda Water",
-        "amount": "Top up"
+        "name": "Grenadine",
+        "amount": "1 tbsp"
       }
     ],
     "steps": [
-      "Lightly press mint with sugar and lime juice in the glass.",
-      "Add a splash of soda and fill with crushed ice.",
-      "Pour in the rum, top with soda and stir gently.",
-      "Garnish with mint sprig and lime wedge."
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with orange zest."
     ],
     "tags": [
-      "refreshing",
       "classic",
-      "minty",
-      "rum",
+      "fruity",
+      "gin",
       "iba"
     ]
   },
@@ -808,25 +764,3373 @@
     ]
   },
   {
-    "id": "ef2b4bb4-9dfa-568c-9a67-becc72e8a343",
-    "name": "Manhattan",
-    "slug": "manhattan",
+    "id": "39a9b7be-b987-5f23-acd1-a592d3f66ed3",
+    "name": "Old Fashioned",
+    "slug": "old-fashioned",
     "difficulty": "medium",
     "preparationMethod": "stir",
-    "glassware": "Cocktail glass",
-    "garnish": "Maraschino cherry",
+    "glassware": "Old Fashioned",
+    "garnish": "Orange zest and cherry",
     "ingredients": [
       {
-        "name": "Rye Whiskey",
+        "name": "Bourbon or Rye Whiskey",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Sugar Cube",
+        "amount": "1"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "Few dashes"
+      },
+      {
+        "name": "Water",
+        "amount": "Few dashes"
+      }
+    ],
+    "steps": [
+      "Soak a sugar cube with bitters in an old fashioned glass and add a few dashes of water.",
+      "Muddle until the sugar dissolves.",
+      "Fill with ice, add the whiskey and stir gently.",
+      "Garnish with an orange zest and a cherry."
+    ],
+    "tags": [
+      "classic",
+      "stirred",
+      "strong",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "9de315af-c7b5-511f-ba95-f7f11f8f5b51",
+    "name": "Paradise",
+    "slug": "paradise",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Apricot Brandy",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "classic",
+      "fruity",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "86a9fb70-2df3-5345-ad51-28027b7c6f94",
+    "name": "Planter's Punch",
+    "slug": "planter-s-punch",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Tumbler",
+    "garnish": "Orange slice and cherry",
+    "ingredients": [
+      {
+        "name": "Jamaican Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Sugar Cane Juice",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Pour all ingredients into a tumbler.",
+      "Add ice, water or fresh juice to dilute to taste and stir.",
+      "Garnish with fruit."
+    ],
+    "tags": [
+      "classic",
+      "tropical",
+      "punch",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "9061bbe4-8160-5da3-b7ca-fc74174e4033",
+    "name": "Porto Flip",
+    "slug": "porto-flip",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Grated nutmeg",
+    "ingredients": [
+      {
+        "name": "Brandy",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Tawny Port",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Egg Yolk",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Dust with grated nutmeg."
+    ],
+    "tags": [
+      "classic",
+      "rich",
+      "dessert",
+      "wine",
+      "iba"
+    ]
+  },
+  {
+    "id": "1bfb07e5-ecfd-5bd2-85ec-9282aac16aa0",
+    "name": "Ramos Fizz",
+    "slug": "ramos-fizz",
+    "difficulty": "hard",
+    "preparationMethod": "shake",
+    "glassware": "Highball",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Cream",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Orange Flower Water",
+        "amount": "3 dashes"
+      },
+      {
+        "name": "Vanilla Extract",
+        "amount": "2 drops"
+      },
+      {
+        "name": "Soda Water",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Shake everything except soda with ice for about two minutes.",
+      "Strain out the ice, return the liquid to the shaker and shake again without ice for one minute.",
+      "Strain into a highball glass.",
+      "Top with soda so the foam rises above the rim."
+    ],
+    "tags": [
+      "classic",
+      "creamy",
+      "foamy",
+      "sparkling",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "329e35b0-cde9-5a76-a7c5-654c7d75d413",
+    "name": "Rusty Nail",
+    "slug": "rusty-nail",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Old Fashioned",
+    "garnish": "Lemon twist",
+    "ingredients": [
+      {
+        "name": "Scotch Whisky",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Drambuie",
+        "amount": "25 ml"
+      }
+    ],
+    "steps": [
+      "Fill an old fashioned glass with ice.",
+      "Add Scotch and Drambuie.",
+      "Stir gently.",
+      "Garnish with lemon twist."
+    ],
+    "tags": [
+      "classic",
+      "strong",
+      "sweet",
+      "whisky",
+      "iba"
+    ]
+  },
+  {
+    "id": "8ba9b8d9-b9d5-54b3-bb41-8c0d85d5aeb8",
+    "name": "Sazerac",
+    "slug": "sazerac",
+    "difficulty": "hard",
+    "preparationMethod": "stir",
+    "glassware": "Old Fashioned",
+    "garnish": "Lemon peel",
+    "ingredients": [
+      {
+        "name": "Cognac",
         "amount": "50 ml"
       },
       {
-        "name": "Sweet Red Vermouth",
+        "name": "Absinthe",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Sugar Cube",
+        "amount": "1"
+      },
+      {
+        "name": "Peychaud's Bitters",
+        "amount": "2 dashes"
+      }
+    ],
+    "steps": [
+      "Rinse a chilled old fashioned glass with absinthe, fill with crushed ice and set aside.",
+      "Stir cognac, sugar and bitters with ice in a mixing glass.",
+      "Discard the ice and excess absinthe from the glass.",
+      "Strain the drink into the glass and express a lemon peel over the top.",
+      "Garnish with lemon peel."
+    ],
+    "tags": [
+      "classic",
+      "stirred",
+      "strong",
+      "cognac",
+      "iba"
+    ]
+  },
+  {
+    "id": "75dde641-0850-57ee-9afb-5f58aa0c9388",
+    "name": "Sidecar",
+    "slug": "sidecar",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Optional sugar rim",
+    "ingredients": [
+      {
+        "name": "Cognac",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Triple Sec",
         "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with optional sugar rim."
+    ],
+    "tags": [
+      "classic",
+      "sour",
+      "citrus",
+      "cognac",
+      "iba"
+    ]
+  },
+  {
+    "id": "c023f385-b096-5b0f-b73e-4a4b333a2962",
+    "name": "Stinger",
+    "slug": "stinger",
+    "difficulty": "easy",
+    "preparationMethod": "stir",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Cognac",
+        "amount": "50 ml"
+      },
+      {
+        "name": "White Crème de Menthe",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Combine all ingredients in a mixing glass with ice.",
+      "Stir until well chilled and diluted, about 20–30 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "classic",
+      "digestif",
+      "minty",
+      "cognac",
+      "iba"
+    ]
+  },
+  {
+    "id": "db938953-d549-52ba-bada-a33d4317c4bf",
+    "name": "Tuxedo",
+    "slug": "tuxedo",
+    "difficulty": "medium",
+    "preparationMethod": "stir",
+    "glassware": "Cocktail glass",
+    "garnish": "Cherry and lemon zest",
+    "ingredients": [
+      {
+        "name": "Old Tom Gin",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Dry Vermouth",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Maraschino Liqueur",
+        "amount": "1/2 bar spoon"
+      },
+      {
+        "name": "Absinthe",
+        "amount": "1/4 bar spoon"
+      },
+      {
+        "name": "Orange Bitters",
+        "amount": "3 dashes"
+      }
+    ],
+    "steps": [
+      "Combine all ingredients in a mixing glass with ice.",
+      "Stir until well chilled and diluted, about 20–30 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with a cherry and a lemon zest."
+    ],
+    "tags": [
+      "classic",
+      "dry",
+      "stirred",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "fdd6ea8e-e35c-53a1-810c-1daec0b786f9",
+    "name": "Vieux Carré",
+    "slug": "vieux-carre",
+    "difficulty": "medium",
+    "preparationMethod": "stir",
+    "glassware": "Old Fashioned",
+    "garnish": "Lemon zest and cherry",
+    "ingredients": [
+      {
+        "name": "Rye Whiskey",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Cognac",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sweet Red Vermouth",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Bénédictine",
+        "amount": "1 bar spoon"
+      },
+      {
+        "name": "Peychaud's Bitters",
+        "amount": "2 dashes"
+      }
+    ],
+    "steps": [
+      "Stir all ingredients with ice in a mixing glass until well chilled.",
+      "Strain into an old fashioned glass over fresh ice (or a chilled cocktail glass).",
+      "Garnish with a lemon zest and a cherry."
+    ],
+    "tags": [
+      "classic",
+      "stirred",
+      "strong",
+      "whiskey",
+      "cognac",
+      "iba"
+    ]
+  },
+  {
+    "id": "01c22d28-1664-530f-ac12-fafcc547e1e5",
+    "name": "Whiskey Sour",
+    "slug": "whiskey-sour",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Old Fashioned",
+    "garnish": "Orange slice and cherry",
+    "ingredients": [
+      {
+        "name": "Bourbon",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "20 ml (optional)"
+      }
+    ],
+    "steps": [
+      "If using egg white, dry-shake all ingredients without ice first.",
+      "Add ice and shake hard.",
+      "Strain into an old fashioned glass over ice (or a chilled glass without ice).",
+      "Garnish with an orange slice and a cherry."
+    ],
+    "tags": [
+      "classic",
+      "sour",
+      "foamy",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "80f0e2f9-d9ef-5b35-be1f-21b25afbdb90",
+    "name": "White Lady",
+    "slug": "white-lady",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "classic",
+      "citrus",
+      "sour",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "71547846-cbc0-5f1f-870d-e1989ebb887c",
+    "name": "Bellini",
+    "slug": "bellini",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Champagne flute",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Prosecco",
+        "amount": "100 ml"
+      },
+      {
+        "name": "White Peach Purée",
+        "amount": "50 ml"
+      }
+    ],
+    "steps": [
+      "Add the peach purée to a mixing glass with ice.",
+      "Pour in the Prosecco and stir very gently.",
+      "Strain into a chilled flute."
+    ],
+    "tags": [
+      "sparkling",
+      "fruity",
+      "brunch",
+      "prosecco",
+      "iba"
+    ]
+  },
+  {
+    "id": "036c268b-3614-51e9-8bea-202c8255a710",
+    "name": "Black Russian",
+    "slug": "black-russian",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Coffee Liqueur",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Fill an old fashioned glass with ice.",
+      "Add vodka and coffee liqueur.",
+      "Stir gently."
+    ],
+    "tags": [
+      "coffee",
+      "sweet",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "7a36a5fa-6ae4-5e30-954b-32813bc53583",
+    "name": "Bloody Mary",
+    "slug": "bloody-mary",
+    "difficulty": "medium",
+    "preparationMethod": "stir",
+    "glassware": "Highball",
+    "garnish": "Celery stalk and lemon wedge",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Tomato Juice",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Worcestershire Sauce",
+        "amount": "2 dashes"
+      },
+      {
+        "name": "Tabasco",
+        "amount": "To taste"
+      },
+      {
+        "name": "Celery Salt",
+        "amount": "Pinch"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "To taste"
+      }
+    ],
+    "steps": [
+      "Combine all ingredients in a mixing glass with ice.",
+      "Stir gently to chill without over-diluting.",
+      "Strain into a highball glass over fresh ice.",
+      "Garnish with celery and a lemon wedge."
+    ],
+    "tags": [
+      "savory",
+      "spicy",
+      "brunch",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "c089ad91-5359-53e4-8010-5f2d8b9d9b07",
+    "name": "Caipirinha",
+    "slug": "caipirinha",
+    "difficulty": "easy",
+    "preparationMethod": "muddle",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Cachaça",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Lime",
+        "amount": "1 (cut into wedges)"
+      },
+      {
+        "name": "White Cane Sugar",
+        "amount": "4 tsp"
+      }
+    ],
+    "steps": [
+      "Put lime wedges and sugar into a double old fashioned glass and muddle gently.",
+      "Fill with cracked ice.",
+      "Add cachaça and stir to mix."
+    ],
+    "tags": [
+      "refreshing",
+      "sour",
+      "brazilian",
+      "cachaca",
+      "iba"
+    ]
+  },
+  {
+    "id": "12f7b0df-ad5a-519c-a4e3-7779fee89c9e",
+    "name": "Champagne Cocktail",
+    "slug": "champagne-cocktail",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Champagne flute",
+    "garnish": "Orange zest",
+    "ingredients": [
+      {
+        "name": "Champagne",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Cognac",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "2 dashes"
+      },
+      {
+        "name": "Grand Marnier",
+        "amount": "Few drops (optional)"
+      },
+      {
+        "name": "Sugar Cube",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Place a sugar cube soaked in bitters in a flute.",
+      "Add the cognac (and Grand Marnier, if using).",
+      "Slowly top with chilled Champagne.",
+      "Garnish with orange zest."
+    ],
+    "tags": [
+      "sparkling",
+      "celebration",
+      "classic",
+      "champagne",
+      "iba"
+    ]
+  },
+  {
+    "id": "543d52c6-32fa-5db3-b8b5-1d1bf12e5563",
+    "name": "Corpse Reviver #2",
+    "slug": "corpse-reviver-2",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Orange zest",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Cointreau",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Lillet Blanc",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Absinthe",
+        "amount": "1 dash"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with orange zest."
+    ],
+    "tags": [
+      "classic",
+      "citrus",
+      "equal-parts",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "185af31c-f534-525c-b552-185c5ec591c0",
+    "name": "Cosmopolitan",
+    "slug": "cosmopolitan",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Lime wheel or orange zest",
+    "ingredients": [
+      {
+        "name": "Citrus Vodka",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Cointreau",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Cranberry Juice",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with a lime wheel."
+    ],
+    "tags": [
+      "fruity",
+      "modern-classic",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "e562ed2a-197c-593b-8604-93c7a1c7a26a",
+    "name": "Cuba Libre",
+    "slug": "cuba-libre",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "White Rum",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Cola",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add rum and lime juice.",
+      "Top with cola and stir gently.",
+      "Garnish with a lime wedge."
+    ],
+    "tags": [
+      "refreshing",
+      "highball",
+      "easy",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "5aa7dbfa-5623-579d-a9dd-33e0e6a6a74f",
+    "name": "French 75",
+    "slug": "french-75",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Champagne flute",
+    "garnish": "Lemon twist",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Champagne",
+        "amount": "60 ml"
+      }
+    ],
+    "steps": [
+      "Shake gin, lemon juice and syrup with ice.",
+      "Strain into a chilled flute.",
+      "Top with Champagne and stir gently.",
+      "Garnish with lemon twist."
+    ],
+    "tags": [
+      "sparkling",
+      "citrus",
+      "celebration",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "b28273cf-133c-56e9-a5ca-ab8254543a5c",
+    "name": "French Connection",
+    "slug": "french-connection",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Cognac",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Amaretto",
+        "amount": "35 ml"
+      }
+    ],
+    "steps": [
+      "Fill an old fashioned glass with ice.",
+      "Pour in cognac and amaretto.",
+      "Stir gently."
+    ],
+    "tags": [
+      "digestif",
+      "sweet",
+      "nutty",
+      "cognac",
+      "iba"
+    ]
+  },
+  {
+    "id": "bbd13627-3101-5531-8ec3-b2c3244eb4b2",
+    "name": "Golden Dream",
+    "slug": "golden-dream",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Galliano",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Cream",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "creamy",
+      "dessert",
+      "sweet",
+      "iba"
+    ]
+  },
+  {
+    "id": "e8ef006d-7e62-5955-a1cf-f8d48ec3c518",
+    "name": "Grasshopper",
+    "slug": "grasshopper",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Mint leaf",
+    "ingredients": [
+      {
+        "name": "White Crème de Cacao",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Green Crème de Menthe",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Cream",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with mint leaf."
+    ],
+    "tags": [
+      "creamy",
+      "dessert",
+      "minty",
+      "iba"
+    ]
+  },
+  {
+    "id": "5816d3be-8cac-550a-82a8-af7c68f605d6",
+    "name": "Hemingway Special",
+    "slug": "hemingway-special",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "White Rum",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Grapefruit Juice",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Maraschino Liqueur",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "sour",
+      "citrus",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "48618fa8-8c29-593d-93e4-e1d416845e7e",
+    "name": "Horse's Neck",
+    "slug": "horse-s-neck",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Long lemon peel spiral",
+    "ingredients": [
+      {
+        "name": "Cognac",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Ginger Ale",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "Dash (optional)"
+      }
+    ],
+    "steps": [
+      "Hang a long lemon peel spiral inside a highball glass and fill with ice.",
+      "Add cognac and top with ginger ale.",
+      "Add bitters if desired and stir gently.",
+      "Garnish with long lemon peel spiral."
+    ],
+    "tags": [
+      "highball",
+      "refreshing",
+      "cognac",
+      "iba"
+    ]
+  },
+  {
+    "id": "a8695749-a3ad-5b94-b94e-4f03c863b114",
+    "name": "Irish Coffee",
+    "slug": "irish-coffee",
+    "difficulty": "medium",
+    "preparationMethod": "layer",
+    "glassware": "Irish coffee glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Irish Whiskey",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Hot Coffee",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Fresh Cream (chilled, lightly whipped)",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Sugar",
+        "amount": "1 tsp"
+      }
+    ],
+    "steps": [
+      "Pre-heat the glass with hot water, then discard it.",
+      "Add hot coffee, whiskey and sugar; stir until dissolved.",
+      "Gently pour the cream over the back of a spoon so it floats on top. Do not stir."
+    ],
+    "tags": [
+      "hot",
+      "coffee",
+      "creamy",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "86f3f110-6596-51b9-a2ff-329ba976c97a",
+    "name": "Kir",
+    "slug": "kir",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "White wine glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Dry White Wine",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Crème de Cassis",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Pour crème de cassis into a wine glass.",
+      "Top with chilled white wine."
+    ],
+    "tags": [
+      "aperitif",
+      "low-abv",
+      "wine",
+      "french",
+      "iba"
+    ]
+  },
+  {
+    "id": "d11ee805-0636-562d-b26e-4e846dad133e",
+    "name": "Long Island Iced Tea",
+    "slug": "long-island-iced-tea",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Lemon slice",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Tequila",
+        "amount": "15 ml"
+      },
+      {
+        "name": "White Rum",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Gin",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Cointreau",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Cola",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add all spirits, lemon juice and syrup.",
+      "Top with a splash of cola and stir gently.",
+      "Garnish with lemon slice."
+    ],
+    "tags": [
+      "strong",
+      "party",
+      "highball",
+      "iba"
+    ]
+  },
+  {
+    "id": "b4f458d2-487a-5b18-8b21-ce3450d13b37",
+    "name": "Mai Tai",
+    "slug": "mai-tai",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Double Rocks",
+    "garnish": "Mint sprig and lime shell",
+    "ingredients": [
+      {
+        "name": "Aged Jamaican Rum",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Martinique Rum",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Orange Curaçao",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Orgeat Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "7.5 ml"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Pour into a double rocks glass over crushed ice.",
+      "Garnish with a mint sprig and a spent lime shell."
+    ],
+    "tags": [
+      "tiki",
+      "tropical",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "17f0cf0a-4ffa-5e28-81bd-a1226b6ec1d2",
+    "name": "Margarita",
+    "slug": "margarita",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Margarita glass",
+    "garnish": "Salt rim and lime wedge",
+    "ingredients": [
+      {
+        "name": "Tequila (100% agave)",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Rim half of a chilled glass with salt.",
+      "Shake all ingredients hard with ice.",
+      "Strain into the glass and garnish with lime."
+    ],
+    "tags": [
+      "sour",
+      "citrus",
+      "classic",
+      "tequila",
+      "iba"
+    ]
+  },
+  {
+    "id": "d3a82820-2a0c-5ce7-9598-4c0ec6e2aaa0",
+    "name": "Mimosa",
+    "slug": "mimosa",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Champagne flute",
+    "garnish": "Orange twist",
+    "ingredients": [
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Prosecco",
+        "amount": "75 ml"
+      }
+    ],
+    "steps": [
+      "Pour orange juice into a flute.",
+      "Gently top with sparkling wine and give a light stir.",
+      "Garnish with orange twist."
+    ],
+    "tags": [
+      "brunch",
+      "sparkling",
+      "low-abv",
+      "iba"
+    ]
+  },
+  {
+    "id": "44bad910-4042-5a00-bae2-c32c6241e0f1",
+    "name": "Mint Julep",
+    "slug": "mint-julep",
+    "difficulty": "medium",
+    "preparationMethod": "muddle",
+    "glassware": "Julep cup",
+    "garnish": "Mint sprig",
+    "ingredients": [
+      {
+        "name": "Bourbon",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Mint",
+        "amount": "4 sprigs"
+      },
+      {
+        "name": "Powdered Sugar",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Water",
+        "amount": "2 tsp"
+      }
+    ],
+    "steps": [
+      "Gently muddle mint with sugar and water in a julep cup.",
+      "Pack the cup with crushed ice and add bourbon.",
+      "Stir until the cup frosts over.",
+      "Top with more crushed ice and garnish with mint."
+    ],
+    "tags": [
+      "classic",
+      "refreshing",
+      "minty",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "02208dcf-e061-5554-b64d-5e0bc08476a9",
+    "name": "Mojito",
+    "slug": "mojito",
+    "difficulty": "easy",
+    "preparationMethod": "muddle",
+    "glassware": "Highball",
+    "garnish": "Mint sprig and lime wedge",
+    "ingredients": [
+      {
+        "name": "White Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Mint",
+        "amount": "6 sprigs"
+      },
+      {
+        "name": "White Cane Sugar",
+        "amount": "2 tsp"
+      },
+      {
+        "name": "Soda Water",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Lightly press mint with sugar and lime juice in the glass.",
+      "Add a splash of soda and fill with crushed ice.",
+      "Pour in the rum, top with soda and stir gently.",
+      "Garnish with mint sprig and lime wedge."
+    ],
+    "tags": [
+      "refreshing",
+      "classic",
+      "minty",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "7c86bd31-7212-56e3-a2fb-214d5d701612",
+    "name": "Moscow Mule",
+    "slug": "moscow-mule",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Copper mug",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Ginger Beer",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Fill a copper mug with ice.",
+      "Add vodka and lime juice.",
+      "Top with ginger beer and stir gently.",
+      "Garnish with lime wedge."
+    ],
+    "tags": [
+      "refreshing",
+      "spicy",
+      "highball",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "58fd46d1-6749-5918-bade-66d784b1c648",
+    "name": "Piña Colada",
+    "slug": "pina-colada",
+    "difficulty": "easy",
+    "preparationMethod": "blend",
+    "glassware": "Hurricane",
+    "garnish": "Pineapple wedge and cherry",
+    "ingredients": [
+      {
+        "name": "White Rum",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Coconut Cream",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Pineapple Juice",
+        "amount": "50 ml"
+      }
+    ],
+    "steps": [
+      "Blend all ingredients with a scoop of ice until smooth.",
+      "Pour into a large glass.",
+      "Garnish with pineapple and serve with a straw."
+    ],
+    "tags": [
+      "tropical",
+      "creamy",
+      "frozen",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "2ff2e598-ac9e-5aa8-9584-283cc335df63",
+    "name": "Pisco Sour",
+    "slug": "pisco-sour",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Goblet",
+    "garnish": "Angostura bitters drops",
+    "ingredients": [
+      {
+        "name": "Pisco",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Dry-shake all ingredients without ice.",
+      "Add ice and shake hard.",
+      "Strain into a chilled goblet.",
+      "Dot the foam with a few drops of bitters."
+    ],
+    "tags": [
+      "sour",
+      "foamy",
+      "peruvian",
+      "pisco",
+      "iba"
+    ]
+  },
+  {
+    "id": "993c053a-76a4-5d3c-99e2-25d1326c463f",
+    "name": "Sea Breeze",
+    "slug": "sea-breeze",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Cranberry Juice",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Grapefruit Juice",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add vodka, cranberry and grapefruit juice.",
+      "Stir gently.",
+      "Garnish with lime wedge."
+    ],
+    "tags": [
+      "fruity",
+      "refreshing",
+      "highball",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "d3a06f30-5592-514a-90e8-73749a2ce8eb",
+    "name": "Sex on the Beach",
+    "slug": "sex-on-the-beach",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Orange slice",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Peach Schnapps",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Cranberry Juice",
+        "amount": "40 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add all ingredients.",
+      "Stir gently.",
+      "Garnish with orange slice."
+    ],
+    "tags": [
+      "fruity",
+      "sweet",
+      "party",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "b3f1c57b-e1ca-53da-a8d9-88fc9a86a5a5",
+    "name": "Singapore Sling",
+    "slug": "singapore-sling",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Hurricane",
+    "garnish": "Pineapple slice and cherry",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Cherry Liqueur",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Cointreau",
+        "amount": "7.5 ml"
+      },
+      {
+        "name": "Bénédictine",
+        "amount": "7.5 ml"
+      },
+      {
+        "name": "Fresh Pineapple Juice",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Grenadine",
+        "amount": "10 ml"
       },
       {
         "name": "Angostura Bitters",
         "amount": "1 dash"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Strain into a hurricane glass over fresh ice.",
+      "Garnish with pineapple and a cherry."
+    ],
+    "tags": [
+      "tropical",
+      "fruity",
+      "long",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "ba380645-87d8-558c-8e9c-d388c12d996a",
+    "name": "Tequila Sunrise",
+    "slug": "tequila-sunrise",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Orange slice and cherry",
+    "ingredients": [
+      {
+        "name": "Tequila",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Grenadine",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice and add tequila and orange juice.",
+      "Slowly pour grenadine so it sinks to the bottom. Do not stir.",
+      "Garnish with orange slice and cherry."
+    ],
+    "tags": [
+      "fruity",
+      "layered",
+      "colorful",
+      "tequila",
+      "iba"
+    ]
+  },
+  {
+    "id": "d67e5e8a-e22f-541d-88f6-a7a640ff1733",
+    "name": "Vesper",
+    "slug": "vesper",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Lemon twist",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Vodka",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Lillet Blanc",
+        "amount": "7.5 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with a thin lemon twist."
+    ],
+    "tags": [
+      "strong",
+      "dry",
+      "classic",
+      "gin",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "1a35264f-72ee-595e-9acf-ec6d23375544",
+    "name": "Zombie",
+    "slug": "zombie",
+    "difficulty": "hard",
+    "preparationMethod": "blend",
+    "glassware": "Zombie glass",
+    "garnish": "Mint sprig",
+    "ingredients": [
+      {
+        "name": "Jamaican Dark Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Gold Puerto Rican Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Demerara Rum",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Falernum",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Donn's Mix (2 parts grapefruit juice : 1 part cinnamon syrup)",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Grenadine",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "1 dash"
+      },
+      {
+        "name": "Pernod",
+        "amount": "6 drops"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a blender with about 170 g of cracked ice.",
+      "Pulse-blend for a few seconds only.",
+      "Pour into a tall glass and garnish with mint."
+    ],
+    "tags": [
+      "tiki",
+      "strong",
+      "tropical",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "edcf6b8a-b973-5a64-814f-8d16384f3413",
+    "name": "Barracuda",
+    "slug": "barracuda",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Margarita glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Gold Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Galliano",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Pineapple Juice",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "1 dash"
+      },
+      {
+        "name": "Prosecco",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Shake everything except the Prosecco with ice.",
+      "Strain into a chilled glass.",
+      "Top with Prosecco."
+    ],
+    "tags": [
+      "sparkling",
+      "tropical",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "479bd469-c4ec-5838-b92a-7b8369b9d321",
+    "name": "Bee's Knees",
+    "slug": "bee-s-knees",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Orange zest",
+    "ingredients": [
+      {
+        "name": "Dry Gin",
+        "amount": "52.5 ml"
+      },
+      {
+        "name": "Honey Syrup",
+        "amount": "2 tsp"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "22.5 ml"
+      }
+    ],
+    "steps": [
+      "Stir honey syrup into the citrus juices until dissolved.",
+      "Add gin and ice, then shake.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with orange zest."
+    ],
+    "tags": [
+      "sour",
+      "honey",
+      "citrus",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "5b917b11-2f77-5bc6-817e-b53ab74667c2",
+    "name": "Bramble",
+    "slug": "bramble",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Old Fashioned",
+    "garnish": "Blackberries and lemon slice",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "12.5 ml"
+      },
+      {
+        "name": "Crème de Mûre",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Shake gin, lemon juice and syrup with ice.",
+      "Strain into an old fashioned glass filled with crushed ice.",
+      "Drizzle crème de mûre over the top in a circular motion.",
+      "Garnish with blackberries and lemon."
+    ],
+    "tags": [
+      "fruity",
+      "sour",
+      "berry",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "67544182-c87c-5c59-bada-ada588fecd29",
+    "name": "Canchánchara",
+    "slug": "canch-nchara",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Clay cup or Old Fashioned",
+    "garnish": "Lime wheel",
+    "ingredients": [
+      {
+        "name": "Cuban Aguardiente (or White Rum)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Raw Honey",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Water",
+        "amount": "50 ml"
+      }
+    ],
+    "steps": [
+      "Mix honey, water and lime juice and coat the inside of the glass with it.",
+      "Add cracked ice and the aguardiente.",
+      "Stir vigorously from bottom to top.",
+      "Garnish with lime wheel."
+    ],
+    "tags": [
+      "honey",
+      "cuban",
+      "rustic",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "aefb448b-cee0-58ad-82d9-e68ccda9ff65",
+    "name": "Dark 'n' Stormy",
+    "slug": "dark-n-stormy",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "Goslings Black Seal Rum",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Ginger Beer",
+        "amount": "100 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice and add ginger beer.",
+      "Float the rum on top.",
+      "Garnish with lime wedge."
+    ],
+    "tags": [
+      "highball",
+      "spicy",
+      "layered",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "839a6a8d-6252-52d6-b7ae-3b87b4e15e5d",
+    "name": "Espresso Martini",
+    "slug": "espresso-martini",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "3 coffee beans",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Coffee Liqueur",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Fresh Espresso",
+        "amount": "1 shot"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker with ice.",
+      "Shake very hard to build a thick crema.",
+      "Double-strain into a chilled cocktail glass and top with coffee beans.",
+      "Garnish with 3 coffee beans."
+    ],
+    "tags": [
+      "coffee",
+      "modern-classic",
+      "after-dinner",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "cf42b246-21e8-5c7a-9e89-7c3ab62e3c31",
+    "name": "Fernandito",
+    "slug": "fernandito",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Fernet-Branca",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Cola",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Fill a double old fashioned glass with ice.",
+      "Add Fernet-Branca and top with cola.",
+      "Stir gently."
+    ],
+    "tags": [
+      "bitter",
+      "highball",
+      "argentinian",
+      "iba"
+    ]
+  },
+  {
+    "id": "6c16df79-2bfd-5374-845d-867703afe12a",
+    "name": "French Martini",
+    "slug": "french-martini",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Lemon zest",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Raspberry Liqueur",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Pineapple Juice",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with lemon zest."
+    ],
+    "tags": [
+      "fruity",
+      "foamy",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "b3606f76-00ab-581c-8ce7-b2b3f7599d4d",
+    "name": "Illegal",
+    "slug": "illegal",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Espadín Mezcal",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Jamaican Overproof White Rum",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Falernum",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Maraschino Liqueur",
+        "amount": "1 bar spoon"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "Few drops (optional)"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients hard with ice.",
+      "Strain into a chilled cocktail glass (or over ice in a clay mug)."
+    ],
+    "tags": [
+      "smoky",
+      "sour",
+      "mezcal",
+      "iba"
+    ]
+  },
+  {
+    "id": "bd45ad32-3597-5259-a859-6e3b7d6a2a90",
+    "name": "Lemon Drop Martini",
+    "slug": "lemon-drop-martini",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Sugar rim and lemon slice",
+    "ingredients": [
+      {
+        "name": "Citrus Vodka",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Rim a chilled cocktail glass with sugar.",
+      "Shake all ingredients with ice.",
+      "Strain into the glass.",
+      "Garnish with sugar rim and lemon slice."
+    ],
+    "tags": [
+      "sour",
+      "citrus",
+      "sweet",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "6798331d-8877-546f-870a-e84b2499af13",
+    "name": "Naked and Famous",
+    "slug": "naked-and-famous",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Mezcal",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Yellow Chartreuse",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Aperol",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "22.5 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "smoky",
+      "equal-parts",
+      "modern-classic",
+      "mezcal",
+      "iba"
+    ]
+  },
+  {
+    "id": "03b5c983-0802-5c6d-b01f-8c8427cd4593",
+    "name": "New York Sour",
+    "slug": "new-york-sour",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Rocks glass",
+    "garnish": "Lemon zest",
+    "ingredients": [
+      {
+        "name": "Rye Whiskey or Bourbon",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "Few drops"
+      },
+      {
+        "name": "Red Wine (Shiraz or Malbec)",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Shake whiskey, syrup, lemon juice and egg white hard with ice.",
+      "Strain into a rocks glass over ice.",
+      "Slowly float the red wine on top using the back of a spoon.",
+      "Garnish with lemon zest."
+    ],
+    "tags": [
+      "sour",
+      "layered",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "0b2b64f7-5800-511a-a1f6-1ee05d2fab2f",
+    "name": "Old Cuban",
+    "slug": "old-cuban",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Mint leaf",
+    "ingredients": [
+      {
+        "name": "Aged Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Mint",
+        "amount": "6–8 leaves"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "2 dashes"
+      },
+      {
+        "name": "Brut Champagne or Prosecco",
+        "amount": "60 ml"
+      }
+    ],
+    "steps": [
+      "Shake everything except the sparkling wine with ice.",
+      "Double-strain into a chilled cocktail glass.",
+      "Top with sparkling wine.",
+      "Garnish with mint leaf."
+    ],
+    "tags": [
+      "sparkling",
+      "minty",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "9f34d1a9-20bd-58d2-a461-c68be1214bd6",
+    "name": "Paloma",
+    "slug": "paloma",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "Tequila (100% agave)",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salt",
+        "amount": "Pinch"
+      },
+      {
+        "name": "Pink Grapefruit Soda",
+        "amount": "100 ml"
+      }
+    ],
+    "steps": [
+      "Pour tequila into a highball glass and squeeze in the lime.",
+      "Add ice and a pinch of salt.",
+      "Top with grapefruit soda and stir gently.",
+      "Garnish with lime wedge."
+    ],
+    "tags": [
+      "refreshing",
+      "highball",
+      "citrus",
+      "tequila",
+      "iba"
+    ]
+  },
+  {
+    "id": "83a4d81d-1ecb-5f45-a255-c4eaf622fd81",
+    "name": "Paper Plane",
+    "slug": "paper-plane",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Bourbon",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Amaro Nonino",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Aperol",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "equal-parts",
+      "bittersweet",
+      "modern-classic",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "33420dcc-7b1f-5bb0-94b5-a28b4f943858",
+    "name": "Penicillin",
+    "slug": "penicillin",
+    "difficulty": "hard",
+    "preparationMethod": "shake",
+    "glassware": "Old Fashioned",
+    "garnish": "Candied ginger",
+    "ingredients": [
+      {
+        "name": "Blended Scotch",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Islay Single Malt (e.g. Lagavulin 16)",
+        "amount": "7.5 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Honey Syrup",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Fresh Ginger",
+        "amount": "2–3 slices"
+      }
+    ],
+    "steps": [
+      "Muddle the ginger in a shaker.",
+      "Add blended Scotch, lemon juice and honey syrup; shake with ice.",
+      "Double-strain into an old fashioned glass over ice.",
+      "Float the Islay whisky on top.",
+      "Garnish with candied ginger."
+    ],
+    "tags": [
+      "smoky",
+      "honey",
+      "ginger",
+      "whisky",
+      "iba"
+    ]
+  },
+  {
+    "id": "3f9c4804-2720-5449-98cf-362e35eb3819",
+    "name": "Russian Spring Punch",
+    "slug": "russian-spring-punch",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Highball",
+    "garnish": "Lemon slice and berries",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Crème de Cassis",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Sparkling Wine",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Shake everything except the sparkling wine with ice.",
+      "Strain into a tall glass filled with ice.",
+      "Top with sparkling wine.",
+      "Garnish with lemon slice and berries."
+    ],
+    "tags": [
+      "sparkling",
+      "berry",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "c200011a-816d-537b-ad38-0aff1bd3e7bd",
+    "name": "Southside",
+    "slug": "southside",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Mint leaf",
+    "ingredients": [
+      {
+        "name": "London Dry Gin",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Mint",
+        "amount": "5–6 leaves"
+      },
+      {
+        "name": "Egg White",
+        "amount": "Few drops (optional)"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice (harder if using egg white).",
+      "Double-strain into a chilled cocktail glass.",
+      "Garnish with mint leaf."
+    ],
+    "tags": [
+      "minty",
+      "sour",
+      "refreshing",
+      "gin",
+      "iba"
+    ]
+  },
+  {
+    "id": "f98fb491-e652-52d4-ba57-402d42a6a6bb",
+    "name": "Spicy Fifty",
+    "slug": "spicy-fifty",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Red chili slice",
+    "ingredients": [
+      {
+        "name": "Vanilla Vodka",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Elderflower Cordial",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Honey Syrup",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Red Chili Pepper",
+        "amount": "2 thin slices"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Double-strain into a chilled cocktail glass.",
+      "Garnish with a chili slice."
+    ],
+    "tags": [
+      "spicy",
+      "floral",
+      "vodka",
+      "iba"
+    ]
+  },
+  {
+    "id": "1f50651b-657a-524a-8e9f-948f1b1a2a57",
+    "name": "Spritz",
+    "slug": "spritz",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Wine glass",
+    "garnish": "Orange slice",
+    "ingredients": [
+      {
+        "name": "Prosecco",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Aperol",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Soda Water",
+        "amount": "Splash"
+      }
+    ],
+    "steps": [
+      "Fill a wine glass with ice.",
+      "Add Prosecco, then Aperol, then a splash of soda.",
+      "Stir gently and garnish with an orange slice."
+    ],
+    "tags": [
+      "aperitif",
+      "sparkling",
+      "low-abv",
+      "bitter",
+      "iba"
+    ]
+  },
+  {
+    "id": "4a7b261a-c296-5a19-a2f8-ebf892cbc98d",
+    "name": "Suffering Bastard",
+    "slug": "suffering-bastard",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Collins",
+    "garnish": "Mint sprig and orange slice",
+    "ingredients": [
+      {
+        "name": "Cognac or Brandy",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Gin",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "2 dashes"
+      },
+      {
+        "name": "Ginger Beer",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Shake everything except ginger beer with ice.",
+      "Pour unstrained into a collins glass.",
+      "Top with ginger beer.",
+      "Garnish with mint sprig and orange slice."
+    ],
+    "tags": [
+      "highball",
+      "spicy",
+      "refreshing",
+      "iba"
+    ]
+  },
+  {
+    "id": "f4e0d986-6124-5491-86dc-1212abbb2a23",
+    "name": "Tipperary",
+    "slug": "tipperary",
+    "difficulty": "medium",
+    "preparationMethod": "stir",
+    "glassware": "Cocktail glass",
+    "garnish": "Orange zest",
+    "ingredients": [
+      {
+        "name": "Irish Whiskey",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Sweet Red Vermouth",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Green Chartreuse",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "2 dashes"
+      }
+    ],
+    "steps": [
+      "Combine all ingredients in a mixing glass with ice.",
+      "Stir until well chilled and diluted, about 20–30 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with orange zest."
+    ],
+    "tags": [
+      "stirred",
+      "herbal",
+      "whiskey",
+      "iba"
+    ]
+  },
+  {
+    "id": "2f25c15f-9f68-5aeb-8dd1-dfd77399e36d",
+    "name": "Tommy's Margarita",
+    "slug": "tommy-s-margarita",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Rocks glass",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "Reposado Tequila (100% agave)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Agave Syrup (1:1 with water)",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Strain into a rocks glass over fresh ice.",
+      "Garnish with lime wedge."
+    ],
+    "tags": [
+      "sour",
+      "agave",
+      "modern-classic",
+      "tequila",
+      "iba"
+    ]
+  },
+  {
+    "id": "8884ba38-6093-5f06-b696-4f27770596c8",
+    "name": "Trinidad Sour",
+    "slug": "trinidad-sour",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Angostura Bitters",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Orgeat Syrup",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Rye Whiskey",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "bitter",
+      "sour",
+      "unusual",
+      "iba"
+    ]
+  },
+  {
+    "id": "bfc16e00-dc4e-5022-94a2-7c6cb680dfd6",
+    "name": "VE.N.TO",
+    "slug": "ve-n-to",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Small tumbler",
+    "garnish": "Lemon zest and grapes",
+    "ingredients": [
+      {
+        "name": "Grappa",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Honey Mix (honey + chamomile infusion)",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Chamomile Cordial",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "10 ml (optional)"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients hard with ice.",
+      "Strain into a chilled small tumbler filled with ice.",
+      "Garnish with lemon zest and grapes."
+    ],
+    "tags": [
+      "floral",
+      "honey",
+      "italian",
+      "grappa",
+      "iba"
+    ]
+  },
+  {
+    "id": "6e76d179-d96f-5b44-980f-a819430c92d5",
+    "name": "Yellow Bird",
+    "slug": "yellow-bird",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "White Rum",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Galliano",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass."
+    ],
+    "tags": [
+      "citrus",
+      "tropical",
+      "rum",
+      "iba"
+    ]
+  },
+  {
+    "id": "cb5fa6bb-0652-59d3-86f6-d3f79bc50164",
+    "name": "White Russian",
+    "slug": "white-russian",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Coffee Liqueur",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Cream",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Fill an old fashioned glass with ice and add vodka and coffee liqueur.",
+      "Float the cream on top and stir slowly before drinking."
+    ],
+    "tags": [
+      "creamy",
+      "coffee",
+      "dessert",
+      "vodka"
+    ]
+  },
+  {
+    "id": "b14dd236-deb2-5148-8ccc-6d865c1ae5de",
+    "name": "Kir Royale",
+    "slug": "kir-royale",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Champagne flute",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Champagne",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Crème de Cassis",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Pour crème de cassis into a flute.",
+      "Top slowly with chilled Champagne."
+    ],
+    "tags": [
+      "sparkling",
+      "celebration",
+      "berry",
+      "champagne"
+    ]
+  },
+  {
+    "id": "f0a609cf-115e-52f5-a16c-6e14e8b49ea9",
+    "name": "Caipiroska",
+    "slug": "caipiroska",
+    "difficulty": "easy",
+    "preparationMethod": "muddle",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Lime",
+        "amount": "1 (cut into wedges)"
+      },
+      {
+        "name": "White Cane Sugar",
+        "amount": "4 tsp"
+      }
+    ],
+    "steps": [
+      "Muddle lime wedges with sugar in the glass.",
+      "Fill with cracked ice, add vodka and stir."
+    ],
+    "tags": [
+      "refreshing",
+      "sour",
+      "vodka"
+    ]
+  },
+  {
+    "id": "e2a88dc5-7136-596a-9814-3b8ac3f9bebe",
+    "name": "Tom Collins",
+    "slug": "tom-collins",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Collins",
+    "garnish": "Lemon slice and cherry",
+    "ingredients": [
+      {
+        "name": "Old Tom Gin",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Soda Water",
+        "amount": "60 ml"
+      }
+    ],
+    "steps": [
+      "Fill a collins glass with ice.",
+      "Add gin, lemon juice and syrup.",
+      "Top with soda and stir gently.",
+      "Garnish with lemon slice and cherry."
+    ],
+    "tags": [
+      "classic",
+      "refreshing",
+      "sparkling",
+      "gin"
+    ]
+  },
+  {
+    "id": "221c61d1-115d-5a7a-9391-e8a73ce57cb5",
+    "name": "Gin & Tonic",
+    "slug": "gin-and-tonic",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Copa or Highball",
+    "garnish": "Lime wedge or cucumber",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Tonic Water",
+        "amount": "150 ml"
+      }
+    ],
+    "steps": [
+      "Fill the glass generously with ice.",
+      "Add gin and top with tonic.",
+      "Stir once gently and garnish."
+    ],
+    "tags": [
+      "highball",
+      "refreshing",
+      "bitter",
+      "gin"
+    ]
+  },
+  {
+    "id": "193f5c19-a8bc-5976-aefe-0f4740755e23",
+    "name": "Gimlet",
+    "slug": "gimlet",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Lime wheel",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with lime wheel."
+    ],
+    "tags": [
+      "classic",
+      "sour",
+      "citrus",
+      "gin"
+    ]
+  },
+  {
+    "id": "253084a2-afa7-5d41-903a-adba8c0ac926",
+    "name": "Screwdriver",
+    "slug": "screwdriver",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Orange slice",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "100 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add vodka and orange juice and stir.",
+      "Garnish with orange slice."
+    ],
+    "tags": [
+      "simple",
+      "brunch",
+      "fruity",
+      "vodka"
+    ]
+  },
+  {
+    "id": "06be1d9f-2e55-5503-b5f8-f6bf245f3d39",
+    "name": "Amaretto Sour",
+    "slug": "amaretto-sour",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Old Fashioned",
+    "garnish": "Lemon wheel and cherry",
+    "ingredients": [
+      {
+        "name": "Amaretto",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Bourbon",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Dry-shake all ingredients without ice.",
+      "Add ice and shake hard.",
+      "Strain into an old fashioned glass over ice and garnish."
+    ],
+    "tags": [
+      "sour",
+      "nutty",
+      "foamy",
+      "amaretto"
+    ]
+  },
+  {
+    "id": "bfe0e7f2-1557-5856-95e3-01f0efa0f660",
+    "name": "Pornstar Martini",
+    "slug": "pornstar-martini",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Coupe",
+    "garnish": "Half passion fruit; shot of Prosecco on the side",
+    "ingredients": [
+      {
+        "name": "Vanilla Vodka",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Passion Fruit Liqueur",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Passion Fruit Purée",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Vanilla Syrup",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Prosecco",
+        "amount": "60 ml (on the side)"
+      }
+    ],
+    "steps": [
+      "Shake vodka, liqueur, purée, lime and syrup hard with ice.",
+      "Double-strain into a chilled coupe.",
+      "Float half a passion fruit on top and serve Prosecco in a shot glass alongside."
+    ],
+    "tags": [
+      "fruity",
+      "modern-classic",
+      "party",
+      "vodka"
+    ]
+  },
+  {
+    "id": "df202510-d2c7-5eba-a7df-6faab441c978",
+    "name": "Hugo Spritz",
+    "slug": "hugo-spritz",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Wine glass",
+    "garnish": "Mint sprig and lime wheel",
+    "ingredients": [
+      {
+        "name": "Prosecco",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Elderflower Syrup",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Soda Water",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Mint",
+        "amount": "5 leaves"
+      }
+    ],
+    "steps": [
+      "Lightly clap the mint and place it in a wine glass.",
+      "Add elderflower syrup and fill with ice.",
+      "Add Prosecco and soda, then stir gently.",
+      "Garnish with mint sprig and lime wheel."
+    ],
+    "tags": [
+      "sparkling",
+      "floral",
+      "low-abv",
+      "aperitif"
+    ]
+  },
+  {
+    "id": "3eed18a3-4585-5ab8-97b9-a79f1c32941c",
+    "name": "Jungle Bird",
+    "slug": "jungle-bird",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Old Fashioned",
+    "garnish": "Pineapple wedge",
+    "ingredients": [
+      {
+        "name": "Blackstrap or Dark Rum",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Campari",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Pineapple Juice",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Demerara Syrup",
+        "amount": "15 ml"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Strain into an old fashioned glass over fresh ice and garnish."
+    ],
+    "tags": [
+      "tiki",
+      "bittersweet",
+      "tropical",
+      "rum"
+    ]
+  },
+  {
+    "id": "caa48159-3833-57cb-a46f-9bb4dead1afe",
+    "name": "Painkiller",
+    "slug": "painkiller",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Tiki mug or Hurricane",
+    "garnish": "Grated nutmeg and orange slice",
+    "ingredients": [
+      {
+        "name": "Navy Rum",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Pineapple Juice",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Cream of Coconut",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Pour into a glass filled with crushed ice.",
+      "Top with freshly grated nutmeg.",
+      "Garnish with grated nutmeg and orange slice."
+    ],
+    "tags": [
+      "tiki",
+      "creamy",
+      "tropical",
+      "rum"
+    ]
+  },
+  {
+    "id": "538caa5b-ddc5-59fb-9de5-cebafbaeb7a8",
+    "name": "Hurricane",
+    "slug": "hurricane",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Hurricane",
+    "garnish": "Orange slice and cherry",
+    "ingredients": [
+      {
+        "name": "Dark Rum",
+        "amount": "50 ml"
+      },
+      {
+        "name": "White Rum",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Passion Fruit Syrup",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Orange Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Grenadine",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Strain into a hurricane glass filled with ice and garnish."
+    ],
+    "tags": [
+      "tropical",
+      "fruity",
+      "strong",
+      "rum"
+    ]
+  },
+  {
+    "id": "52fa41b2-05b4-53ca-9f10-7150c8506a7f",
+    "name": "Frozen Strawberry Daiquiri",
+    "slug": "frozen-strawberry-daiquiri",
+    "difficulty": "easy",
+    "preparationMethod": "blend",
+    "glassware": "Coupe or Hurricane",
+    "garnish": "Strawberry",
+    "ingredients": [
+      {
+        "name": "White Rum",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Strawberries",
+        "amount": "5"
+      }
+    ],
+    "steps": [
+      "Blend all ingredients with a cup of ice until smooth.",
+      "Pour into a chilled glass and garnish with a strawberry."
+    ],
+    "tags": [
+      "frozen",
+      "fruity",
+      "summer",
+      "rum"
+    ]
+  },
+  {
+    "id": "2ad8a4ca-2709-509e-9085-b80dadb1c29b",
+    "name": "Frozen Margarita",
+    "slug": "frozen-margarita",
+    "difficulty": "easy",
+    "preparationMethod": "blend",
+    "glassware": "Margarita glass",
+    "garnish": "Salt rim and lime wheel",
+    "ingredients": [
+      {
+        "name": "Tequila (100% agave)",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Agave Syrup",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Rim the glass with salt.",
+      "Blend all ingredients with a cup of ice until slushy.",
+      "Pour into the glass and garnish."
+    ],
+    "tags": [
+      "frozen",
+      "sour",
+      "summer",
+      "tequila"
+    ]
+  },
+  {
+    "id": "07368d3c-69fc-5bdd-b84a-fa63e464475c",
+    "name": "Godfather",
+    "slug": "godfather",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Old Fashioned",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Scotch Whisky",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Amaretto",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Fill an old fashioned glass with ice.",
+      "Add Scotch and amaretto and stir."
+    ],
+    "tags": [
+      "digestif",
+      "nutty",
+      "strong",
+      "whisky"
+    ]
+  },
+  {
+    "id": "d8dfa39b-aa3a-59cc-a434-0da9887d9bc3",
+    "name": "Rob Roy",
+    "slug": "rob-roy",
+    "difficulty": "medium",
+    "preparationMethod": "stir",
+    "glassware": "Cocktail glass",
+    "garnish": "Cherry",
+    "ingredients": [
+      {
+        "name": "Scotch Whisky",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Sweet Red Vermouth",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Angostura Bitters",
+        "amount": "2 dashes"
       }
     ],
     "steps": [
@@ -838,9 +4142,503 @@
     "tags": [
       "classic",
       "stirred",
-      "strong",
-      "whiskey",
-      "iba"
+      "whisky"
+    ]
+  },
+  {
+    "id": "09f8fc31-ae82-5dd1-a561-03bdc288fe44",
+    "name": "Greyhound",
+    "slug": "greyhound",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Grapefruit wedge",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Grapefruit Juice",
+        "amount": "120 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add vodka and grapefruit juice and stir.",
+      "Garnish with grapefruit wedge."
+    ],
+    "tags": [
+      "simple",
+      "citrus",
+      "refreshing",
+      "vodka"
+    ]
+  },
+  {
+    "id": "cdc77a40-2729-59cd-a6a9-9de1cf1d54f7",
+    "name": "Salty Dog",
+    "slug": "salty-dog",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Salt rim",
+    "ingredients": [
+      {
+        "name": "Vodka or Gin",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Grapefruit Juice",
+        "amount": "120 ml"
+      }
+    ],
+    "steps": [
+      "Rim a highball glass with salt and fill with ice.",
+      "Add the spirit and grapefruit juice and stir.",
+      "Garnish with salt rim."
+    ],
+    "tags": [
+      "citrus",
+      "salty",
+      "refreshing",
+      "vodka"
+    ]
+  },
+  {
+    "id": "11b7a38d-e75f-5045-9a6f-08c1d6e289f7",
+    "name": "Kamikaze",
+    "slug": "kamikaze",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Cocktail glass",
+    "garnish": "Lime wedge",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "30 ml"
+      }
+    ],
+    "steps": [
+      "Add all ingredients to a shaker filled with ice.",
+      "Shake hard for about 10–15 seconds.",
+      "Strain into a chilled cocktail glass.",
+      "Garnish with lime wedge."
+    ],
+    "tags": [
+      "sour",
+      "equal-parts",
+      "party",
+      "vodka"
+    ]
+  },
+  {
+    "id": "1f6b3e25-b76c-5014-a5e4-cc5753036fd2",
+    "name": "B-52",
+    "slug": "b-52",
+    "difficulty": "hard",
+    "preparationMethod": "layer",
+    "glassware": "Shot glass",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Coffee Liqueur",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Irish Cream Liqueur",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Grand Marnier",
+        "amount": "20 ml"
+      }
+    ],
+    "steps": [
+      "Pour coffee liqueur into a shot glass.",
+      "Slowly layer Irish cream over the back of a bar spoon.",
+      "Layer Grand Marnier on top the same way."
+    ],
+    "tags": [
+      "shot",
+      "layered",
+      "sweet",
+      "coffee"
+    ]
+  },
+  {
+    "id": "6f37ece0-a86a-5191-ac85-8d9f4eb3b53d",
+    "name": "Mudslide",
+    "slug": "mudslide",
+    "difficulty": "easy",
+    "preparationMethod": "blend",
+    "glassware": "Hurricane",
+    "garnish": "Chocolate syrup drizzle",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Coffee Liqueur",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Irish Cream Liqueur",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Vanilla Ice Cream",
+        "amount": "2 scoops"
+      }
+    ],
+    "steps": [
+      "Drizzle chocolate syrup inside the glass.",
+      "Blend all ingredients with a little ice until smooth.",
+      "Pour into the glass.",
+      "Garnish with chocolate syrup drizzle."
+    ],
+    "tags": [
+      "frozen",
+      "dessert",
+      "creamy",
+      "coffee"
+    ]
+  },
+  {
+    "id": "23cd3cb8-d898-5178-b498-df129da03e5f",
+    "name": "Gin Basil Smash",
+    "slug": "gin-basil-smash",
+    "difficulty": "easy",
+    "preparationMethod": "muddle",
+    "glassware": "Old Fashioned",
+    "garnish": "Basil sprig",
+    "ingredients": [
+      {
+        "name": "Gin",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Basil",
+        "amount": "8–10 leaves"
+      }
+    ],
+    "steps": [
+      "Muddle basil with lemon juice in a shaker.",
+      "Add gin, syrup and ice; shake hard.",
+      "Double-strain into an old fashioned glass over ice and garnish."
+    ],
+    "tags": [
+      "herbal",
+      "refreshing",
+      "modern-classic",
+      "gin"
+    ]
+  },
+  {
+    "id": "00b9f5e9-af80-59c6-a038-f279c42d3370",
+    "name": "Lynchburg Lemonade",
+    "slug": "lynchburg-lemonade",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Highball",
+    "garnish": "Lemon wheel",
+    "ingredients": [
+      {
+        "name": "Tennessee Whiskey",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Triple Sec",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Lemon-Lime Soda",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Shake whiskey, triple sec and lemon juice with ice.",
+      "Strain into an ice-filled highball and top with lemon-lime soda.",
+      "Garnish with lemon wheel."
+    ],
+    "tags": [
+      "refreshing",
+      "highball",
+      "whiskey"
+    ]
+  },
+  {
+    "id": "c5244476-22d0-56f3-a5ad-5758d0508805",
+    "name": "Blue Lagoon",
+    "slug": "blue-lagoon",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Lemon slice",
+    "ingredients": [
+      {
+        "name": "Vodka",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Blue Curaçao",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Lemonade",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add vodka and blue curaçao.",
+      "Top with lemonade and stir.",
+      "Garnish with lemon slice."
+    ],
+    "tags": [
+      "colorful",
+      "sweet",
+      "party",
+      "vodka"
+    ]
+  },
+  {
+    "id": "5428157a-fde1-5e20-8f63-06594b90e6d1",
+    "name": "Aperol Sour",
+    "slug": "aperol-sour",
+    "difficulty": "medium",
+    "preparationMethod": "shake",
+    "glassware": "Coupe",
+    "garnish": "Orange zest",
+    "ingredients": [
+      {
+        "name": "Aperol",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Egg White",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Dry-shake all ingredients without ice.",
+      "Add ice and shake hard.",
+      "Strain into a chilled coupe.",
+      "Garnish with orange zest."
+    ],
+    "tags": [
+      "sour",
+      "bittersweet",
+      "foamy",
+      "low-abv"
+    ]
+  },
+  {
+    "id": "f43d4ba8-d13e-514c-9cf4-7edb744a9244",
+    "name": "Gold Rush",
+    "slug": "gold-rush",
+    "difficulty": "easy",
+    "preparationMethod": "shake",
+    "glassware": "Old Fashioned",
+    "garnish": "Lemon twist",
+    "ingredients": [
+      {
+        "name": "Bourbon",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "amount": "22.5 ml"
+      },
+      {
+        "name": "Honey Syrup",
+        "amount": "22.5 ml"
+      }
+    ],
+    "steps": [
+      "Shake all ingredients with ice.",
+      "Strain into an old fashioned glass over a large ice cube.",
+      "Garnish with lemon twist."
+    ],
+    "tags": [
+      "sour",
+      "honey",
+      "modern-classic",
+      "whiskey"
+    ]
+  },
+  {
+    "id": "388539f6-f9e0-5214-8baa-4ceaf52d2476",
+    "name": "Michelada",
+    "slug": "michelada",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Pint glass",
+    "garnish": "Salt-chili rim and lime wedge",
+    "ingredients": [
+      {
+        "name": "Mexican Lager",
+        "amount": "330 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Hot Sauce",
+        "amount": "3 dashes"
+      },
+      {
+        "name": "Worcestershire Sauce",
+        "amount": "2 dashes"
+      },
+      {
+        "name": "Tomato Juice",
+        "amount": "30 ml (optional)"
+      }
+    ],
+    "steps": [
+      "Rim a chilled glass with salt and chili.",
+      "Add lime juice, sauces (and tomato juice) and ice.",
+      "Slowly top with beer and stir gently.",
+      "Garnish with salt-chili rim and lime wedge."
+    ],
+    "tags": [
+      "savory",
+      "spicy",
+      "beer",
+      "mexican"
+    ]
+  },
+  {
+    "id": "3ca1a3c4-342c-5949-82bf-9162d397b06b",
+    "name": "Rossini",
+    "slug": "rossini",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Champagne flute",
+    "garnish": null,
+    "ingredients": [
+      {
+        "name": "Prosecco",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Fresh Strawberry Purée",
+        "amount": "50 ml"
+      }
+    ],
+    "steps": [
+      "Add strawberry purée to a mixing glass with ice.",
+      "Add Prosecco, stir very gently and strain into a flute."
+    ],
+    "tags": [
+      "sparkling",
+      "fruity",
+      "brunch",
+      "prosecco"
+    ]
+  },
+  {
+    "id": "3f4f15ae-ab31-5b6d-9cf8-fd7757f457ef",
+    "name": "Virgin Mojito",
+    "slug": "virgin-mojito",
+    "difficulty": "easy",
+    "preparationMethod": "muddle",
+    "glassware": "Highball",
+    "garnish": "Mint sprig and lime wedge",
+    "ingredients": [
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sugar Syrup",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Fresh Mint",
+        "amount": "8 leaves"
+      },
+      {
+        "name": "Soda Water",
+        "amount": "Top up"
+      }
+    ],
+    "steps": [
+      "Lightly press mint with syrup and lime juice in the glass.",
+      "Fill with crushed ice.",
+      "Top with soda and stir gently.",
+      "Garnish with mint sprig and lime wedge."
+    ],
+    "tags": [
+      "non-alcoholic",
+      "mocktail",
+      "refreshing",
+      "minty"
+    ]
+  },
+  {
+    "id": "6c01dbdc-1640-5dc3-ab4b-03b154fb465d",
+    "name": "Shirley Temple",
+    "slug": "shirley-temple",
+    "difficulty": "easy",
+    "preparationMethod": "build",
+    "glassware": "Highball",
+    "garnish": "Maraschino cherry",
+    "ingredients": [
+      {
+        "name": "Ginger Ale",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Grenadine",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Fresh Lime Juice",
+        "amount": "10 ml"
+      }
+    ],
+    "steps": [
+      "Fill a highball glass with ice.",
+      "Add ginger ale and lime juice.",
+      "Drizzle grenadine and garnish with a cherry."
+    ],
+    "tags": [
+      "non-alcoholic",
+      "mocktail",
+      "sweet",
+      "kids"
     ]
   }
 ]

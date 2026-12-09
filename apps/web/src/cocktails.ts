@@ -114,7 +114,7 @@ export function splitName(name: string): [main: string, aside?: string] {
 const EXTRA: Record<string, string> = { ł: 'l', Ł: 'L', ø: 'o', Ø: 'O', æ: 'ae', Æ: 'AE', ß: 'ss', œ: 'oe', Œ: 'OE', đ: 'd', Đ: 'D' }
 
 /** Same rule as slugify() in apps/api/src/recipes.ts and scripts/pipeline/check_new.py. */
-function slugify(name: string): string {
+export function slugify(name: string): string {
   return [...name]
     .map((c) => EXTRA[c] ?? c)
     .join('')

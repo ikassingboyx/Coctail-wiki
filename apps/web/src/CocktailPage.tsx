@@ -194,7 +194,18 @@ function Recipe({ cocktail }: { cocktail: Cocktail }) {
                         <IngredientIcon ingredient={ingredient} />
                       </div>
                       <div className="ingredient-caption">
-                        <span className="ingredient-name">{ingredient.name}</span>
+                        {ingredient.slug ? (
+                          // The whole card opens every cocktail that uses this ingredient.
+                          <Link
+                            className="ingredient-name ingredient-link"
+                            to={`/?by=ingredient&ing=${encodeURIComponent(ingredient.slug)}`}
+                          >
+                            {ingredient.name}
+                            <span className="visually-hidden">: all cocktails with it</span>
+                          </Link>
+                        ) : (
+                          <span className="ingredient-name">{ingredient.name}</span>
+                        )}
                         <span className="ingredient-amount">{ingredient.amount}</span>
                       </div>
                     </li>
