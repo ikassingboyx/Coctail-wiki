@@ -1,0 +1,41 @@
+{
+  "id": "7fcb0c23-ecca-5376-af26-bdbacd6d81c5",
+  "name": "Rum Collins",
+  "slug": "rum-collins",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the rum, lime juice and sugar syrup to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Top up with soda water.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "collins",
+    "highball",
+    "refreshing"
+  ]
+}

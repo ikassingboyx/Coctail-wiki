@@ -1,0 +1,31 @@
+{
+  "id": "b28273cf-133c-56e9-a5ca-ab8254543a5c",
+  "name": "French Connection",
+  "slug": "french-connection",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "35 ml"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "35 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the cognac and amaretto.",
+    "Stir gently."
+  ],
+  "tags": [
+    "after-dinner",
+    "cognac",
+    "amaretto",
+    "two-ingredient",
+    "iba"
+  ]
+}

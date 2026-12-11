@@ -1,0 +1,31 @@
+{
+  "id": "253084a2-afa7-5d41-903a-adba8c0ac926",
+  "name": "Screwdriver",
+  "slug": "screwdriver",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and orange juice and stir.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "highball",
+    "vodka",
+    "orange",
+    "brunch",
+    "iba"
+  ]
+}

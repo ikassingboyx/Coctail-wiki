@@ -1,0 +1,50 @@
+{
+  "id": "0b2b64f7-5800-511a-a1f6-1ee05d2fab2f",
+  "name": "Old Cuban",
+  "slug": "old-cuban",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Champagne",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the Champagne to a shaker filled with ice.",
+    "Shake well.",
+    "Double strain into a chilled cocktail glass.",
+    "Top with the Champagne.",
+    "Garnish with a mint leaf."
+  ],
+  "tags": [
+    "modern-classic",
+    "rum",
+    "mint",
+    "sparkling",
+    "audrey-saunders",
+    "iba"
+  ]
+}

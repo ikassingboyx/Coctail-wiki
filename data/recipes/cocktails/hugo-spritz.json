@@ -1,0 +1,40 @@
+{
+  "id": "df202510-d2c7-5eba-a7df-6faab441c978",
+  "name": "Hugo Spritz",
+  "slug": "hugo-spritz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Mint sprig and lime wheel",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "5 leaves"
+    },
+    {
+      "name": "Elderflower Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add the mint leaves and elderflower syrup to a large glass.",
+    "Fill the glass with ice.",
+    "Add the prosecco and soda water and stir gently.",
+    "Garnish with a mint sprig and a lime wheel."
+  ],
+  "tags": [
+    "spritz",
+    "sparkling",
+    "elderflower",
+    "aperitivo",
+    "refreshing"
+  ]
+}

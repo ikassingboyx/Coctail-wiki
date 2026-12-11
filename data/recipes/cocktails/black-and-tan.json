@@ -1,0 +1,30 @@
+{
+  "id": "14782e33-8c34-56c7-b11d-57fdda04c290",
+  "name": "Black and Tan",
+  "slug": "black-and-tan",
+  "difficulty": "medium",
+  "preparationMethod": "layer",
+  "glassware": "Pint glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Lager",
+      "amount": "250 ml"
+    },
+    {
+      "name": "Stout",
+      "amount": "200 ml"
+    }
+  ],
+  "steps": [
+    "Pour the lager into a pint glass until it is about half full.",
+    "Slowly float the stout on top over the back of a spoon so it sits as a dark layer."
+  ],
+  "tags": [
+    "beer",
+    "layered",
+    "pub",
+    "british",
+    "irish"
+  ]
+}

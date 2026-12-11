@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Grappa">
+  <title>Grappa</title>
+  <defs>
+    <clipPath id="grappa-clip">
+      <path d="M60 24 H68 V54 C68 62 80 64 80 74 V116 C80 118.5 78.5 120 76 120 H52 C49.5 120 48 118.5 48 116 V74 C48 64 60 62 60 54 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall slender bottle with a long thin neck and a round glass stopper -->
+  <path d="M60 24 H68 V54 C68 62 80 64 80 74 V116 C80 118.5 78.5 120 76 120 H52 C49.5 120 48 118.5 48 116 V74 C48 64 60 62 60 54 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#grappa-clip)">
+    <rect x="0" y="66" width="128" height="58" fill="#F2F0E2"/>
+    <rect x="0" y="66" width="128" height="2.5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="51" y="72" width="4" height="38" rx="2" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M60 24 H68 V54 C68 62 80 64 80 74 V116 C80 118.5 78.5 120 76 120 H52 C49.5 120 48 118.5 48 116 V74 C48 64 60 62 60 54 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="60" y="18" width="8" height="8" fill="#E8F2F6" stroke="#8AA8B8" stroke-width="1.5"/>
+  <circle cx="64" cy="11" r="7.5" fill="#E8F2F6" stroke="#8AA8B8" stroke-width="2.5"/>
+  <circle cx="61.5" cy="8.5" r="2" fill="#FFFFFF" opacity="0.9"/>
+  <rect id="label" x="50" y="82" width="28" height="22" rx="3" fill="#FFFFFF" stroke="#8AA8B8" stroke-width="1.5"/>
+  <text id="label-name" x="64" y="96.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7.8" fill="#1F2933">Grappa</text>
+</svg>

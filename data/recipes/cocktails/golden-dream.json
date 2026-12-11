@@ -1,0 +1,39 @@
+{
+  "id": "bbd13627-3101-5531-8ec3-b2c3244eb4b2",
+  "name": "Golden Dream",
+  "slug": "golden-dream",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Galliano",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "retro",
+    "galliano",
+    "creamy",
+    "after-dinner",
+    "iba"
+  ]
+}

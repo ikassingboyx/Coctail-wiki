@@ -1,0 +1,31 @@
+{
+  "id": "c023f385-b096-5b0f-b73e-4a4b333a2962",
+  "name": "Stinger",
+  "slug": "stinger",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "50 ml"
+    },
+    {
+      "name": "White Crème de Menthe",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "cognac",
+    "minty",
+    "after-dinner",
+    "iba"
+  ]
+}

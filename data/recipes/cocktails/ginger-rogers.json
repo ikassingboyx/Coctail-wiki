@@ -1,0 +1,46 @@
+{
+  "id": "217ea81a-c0d0-553f-8745-fd0cb5fed4ef",
+  "name": "Ginger Rogers",
+  "slug": "ginger-rogers",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Highball",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Ginger Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Ale",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Gently muddle the mint with the ginger syrup in a highball glass.",
+    "Add the gin and lime juice.",
+    "Fill the glass with crushed ice.",
+    "Top with the ginger ale and stir gently.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "ginger",
+    "minty",
+    "highball",
+    "refreshing"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "86f3f110-6596-51b9-a2ff-329ba976c97a",
+  "name": "Kir",
+  "slug": "kir",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Crème de Cassis",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Dry White Wine",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Pour the crème de cassis into a glass.",
+    "Top with the chilled white wine."
+  ],
+  "tags": [
+    "aperitif",
+    "wine",
+    "cassis",
+    "french",
+    "iba"
+  ]
+}

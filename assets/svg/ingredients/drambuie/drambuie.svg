@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Drambuie">
+  <title>Drambuie</title>
+  <defs>
+    <clipPath id="drambuie-clip">
+      <path d="M58 28 H70 V40 C70 46 90 48 90 66 V110 C90 116 86 120 80 120 H48 C42 120 38 116 38 110 V66 C38 48 58 46 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Rounded squat bottle with bulging shoulders and a black screw cap with a gold band -->
+  <path d="M58 28 H70 V40 C70 46 90 48 90 66 V110 C90 116 86 120 80 120 H48 C42 120 38 116 38 110 V66 C38 48 58 46 58 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#drambuie-clip)">
+    <rect x="0" y="56" width="128" height="68" fill="#C8782A"/>
+    <rect x="0" y="56" width="128" height="2.5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="43" y="62" width="4" height="48" rx="2" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M58 28 H70 V40 C70 46 90 48 90 66 V110 C90 116 86 120 80 120 H48 C42 120 38 116 38 110 V66 C38 48 58 46 58 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="55" y="12" width="18" height="17" rx="2.5" fill="#1F2933" stroke="#12181F" stroke-width="2.5"/>
+  <rect x="55" y="23" width="18" height="3" fill="#D8A830"/>
+  <rect id="label" x="42" y="74" width="44" height="28" rx="3" fill="#F4ECD8" stroke="#D8A830" stroke-width="1.5"/>
+  <text id="label-name" x="64" y="91.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="9.4" fill="#1F2933">Drambuie</text>
+</svg>

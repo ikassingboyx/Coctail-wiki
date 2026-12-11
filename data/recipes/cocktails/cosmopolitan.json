@@ -1,0 +1,40 @@
+{
+  "id": "185af31c-f534-525c-b552-185c5ec591c0",
+  "name": "Cosmopolitan",
+  "slug": "cosmopolitan",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Citrus Vodka",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "vodka",
+    "cranberry",
+    "citrus",
+    "iba"
+  ]
+}

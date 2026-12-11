@@ -1,0 +1,40 @@
+{
+  "id": "839a6a8d-6252-52d6-b7ae-3b87b4e15e5d",
+  "name": "Espresso Martini",
+  "slug": "espresso-martini",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "3 coffee beans",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Espresso",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake very hard to build a thick crema.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with 3 coffee beans."
+  ],
+  "tags": [
+    "coffee",
+    "modern-classic",
+    "after-dinner",
+    "vodka",
+    "iba"
+  ]
+}

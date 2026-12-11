@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Islay Scotch">
+  <title>Islay Scotch</title>
+  <defs>
+    <clipPath id="islay-scotch-clip">
+      <path d="M58 24 H70 V40 C70 46 92 46 92 56 V116 C92 118.5 90.5 120 88 120 H40 C37.5 120 36 118.5 36 116 V56 C36 46 58 46 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Squat, broad-shouldered single-malt bottle in green-tinted glass, dark green foil capsule over the cork -->
+  <path d="M58 24 H70 V40 C70 46 92 46 92 56 V116 C92 118.5 90.5 120 88 120 H40 C37.5 120 36 118.5 36 116 V56 C36 46 58 46 58 40 Z" fill="#E2EEE2"/>
+  <g clip-path="url(#islay-scotch-clip)">
+    <rect x="0" y="54" width="128" height="70" fill="#B06A28"/>
+    <rect x="0" y="54" width="128" height="2.5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="41" y="62" width="4.5" height="50" rx="2.25" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+  <path d="M58 24 H70 V40 C70 46 92 46 92 56 V116 C92 118.5 90.5 120 88 120 H40 C37.5 120 36 118.5 36 116 V56 C36 46 58 46 58 40 Z" fill="none" stroke="#5E8A6E" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Dark green foil capsule -->
+  <path d="M56 8 H72 V34 H56 Z" fill="#1E3A2A" stroke="#0F2418" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="56" y="8" width="16" height="4" fill="#2E5A40"/>
+  <line x1="56" y1="28" x2="72" y2="28" stroke="#4E7A60" stroke-width="1.2"/>
+  <!-- Label -->
+  <rect id="label" x="42" y="72" width="44" height="30" rx="3" fill="#F4ECD8" stroke="#1E3A2A" stroke-width="1.5"/>
+  <text id="label-name" x="64" y="87" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="10" fill="#1F2933">Islay</text>
+  <text x="64" y="96" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="6" letter-spacing="1" fill="#52606D">SCOTCH</text>
+</svg>

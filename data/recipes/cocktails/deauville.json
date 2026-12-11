@@ -1,0 +1,41 @@
+{
+  "id": "acd69e7d-b430-5ebe-96a7-d8c0db10cabe",
+  "name": "Deauville",
+  "slug": "deauville",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Calvados",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "calvados",
+    "cognac",
+    "sour",
+    "sidecar-style",
+    "vintage"
+  ]
+}

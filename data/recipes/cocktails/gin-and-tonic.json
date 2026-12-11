@@ -1,0 +1,31 @@
+{
+  "id": "221c61d1-115d-5a7a-9391-e8a73ce57cb5",
+  "name": "Gin & Tonic",
+  "slug": "gin-and-tonic",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Tonic Water",
+      "amount": "150 ml"
+    }
+  ],
+  "steps": [
+    "Fill a large copa glass generously with ice.",
+    "Pour in the gin.",
+    "Top with the tonic water and stir once gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "highball",
+    "refreshing",
+    "bitter",
+    "gin"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "5b917b11-2f77-5bc6-817e-b53ab74667c2",
+  "name": "Bramble",
+  "slug": "bramble",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Blackberries and lemon wheel",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "12.5 ml"
+    },
+    {
+      "name": "Blackberry Liqueur",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add the gin, lemon juice and sugar syrup to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into an old fashioned glass filled with crushed ice.",
+    "Slowly pour the blackberry liqueur over the top so it bleeds down through the ice.",
+    "Garnish with blackberries and a lemon wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "blackberry",
+    "dick-bradsell",
+    "iba"
+  ]
+}

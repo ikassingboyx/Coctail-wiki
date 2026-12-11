@@ -1,0 +1,36 @@
+{
+  "id": "6c01dbdc-1640-5dc3-ab4b-03b154fb465d",
+  "name": "Shirley Temple",
+  "slug": "shirley-temple",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Ginger Ale",
+      "amount": "150 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the ginger ale and lime juice.",
+    "Pour the grenadine over the top so it sinks through the drink.",
+    "Garnish with a cherry."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "highball",
+    "sweet",
+    "classic"
+  ]
+}

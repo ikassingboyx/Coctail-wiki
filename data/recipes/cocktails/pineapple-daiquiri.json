@@ -1,0 +1,39 @@
+{
+  "id": "bb0c6422-ba45-5947-b26d-6786c5d24bf4",
+  "name": "Pineapple Daiquiri",
+  "slug": "pineapple-daiquiri",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake for about 30 seconds until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "rum",
+    "daiquiri",
+    "tropical",
+    "fruity"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "9e16fdaa-f83e-5be8-817d-0f92444df55a",
+  "name": "Vieux Mot",
+  "slug": "vieux-mot",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "St-Germain",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "floral",
+    "sour",
+    "pdt"
+  ]
+}

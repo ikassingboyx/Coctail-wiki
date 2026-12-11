@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Orange Flower Water">
+  <title>Orange Flower Water</title>
+  <defs>
+    <clipPath id="orange-flower-water-clip">
+      <path d="M58 48 H70 V58 C70 62 80 62 80 68 V114 C80 117.5 77.5 120 74 120 H54 C50.5 120 48 117.5 48 114 V68 C48 62 58 62 58 58 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Small blue-glass bottle with a white plastic dasher cap -->
+  <path d="M58 48 H70 V58 C70 62 80 62 80 68 V114 C80 117.5 77.5 120 74 120 H54 C50.5 120 48 117.5 48 114 V68 C48 62 58 62 58 58 Z" fill="#CFE0F4"/>
+  <g clip-path="url(#orange-flower-water-clip)">
+    <rect x="0" y="66" width="128" height="58" fill="#E6EEF6"/>
+    <rect x="0" y="66" width="128" height="2.5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="51" y="72" width="4" height="38" rx="2" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M58 48 H70 V58 C70 62 80 62 80 68 V114 C80 117.5 77.5 120 74 120 H54 C50.5 120 48 117.5 48 114 V68 C48 62 58 62 58 58 Z" fill="none" stroke="#4A78B8" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="57" y="36" width="14" height="13" rx="2" fill="#FFFFFF" stroke="#8A99A8" stroke-width="2.5"/>
+  <rect x="61" y="30" width="6" height="7" rx="1.5" fill="#FFFFFF" stroke="#8A99A8" stroke-width="2"/>
+  <rect id="label" x="50" y="80" width="28" height="28" rx="3" fill="#FFFFFF" stroke="#E2902E" stroke-width="1.5"/>
+  <text id="label-name" x="64" y="89.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7" fill="#1F2933">Orange</text>
+  <text x="64" y="99.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7" fill="#1F2933">Flower</text>
+  <text x="64" y="108.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="5.5" letter-spacing="0.8" fill="#52606D">WATER</text>
+</svg>

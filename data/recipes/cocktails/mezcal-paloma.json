@@ -1,0 +1,36 @@
+{
+  "id": "93492128-1fd9-539d-902b-6c4bec290c07",
+  "name": "Mezcal Paloma",
+  "slug": "mezcal-paloma",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Salt rim and grapefruit wedge",
+  "ingredients": [
+    {
+      "name": "Mezcal",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grapefruit Soda",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Rim a highball glass with salt and fill with ice.",
+    "Add the mezcal and lime juice.",
+    "Top up with grapefruit soda and stir gently.",
+    "Garnish with a grapefruit wedge."
+  ],
+  "tags": [
+    "mezcal",
+    "smoky",
+    "highball",
+    "refreshing",
+    "3-ingredients"
+  ]
+}

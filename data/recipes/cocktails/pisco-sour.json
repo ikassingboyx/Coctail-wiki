@@ -1,0 +1,40 @@
+{
+  "id": "2ff2e598-ac9e-5aa8-9584-283cc335df63",
+  "name": "Pisco Sour",
+  "slug": "pisco-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Angostura bitters drops",
+  "ingredients": [
+    {
+      "name": "Pisco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a chilled coupe.",
+    "Garnish with a few drops of Angostura bitters on the foam."
+  ],
+  "tags": [
+    "sour",
+    "foamy",
+    "peruvian",
+    "pisco",
+    "iba"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "07368d3c-69fc-5bdd-b84a-fa63e464475c",
+  "name": "Godfather",
+  "slug": "godfather",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the Scotch and amaretto.",
+    "Stir gently."
+  ],
+  "tags": [
+    "after-dinner",
+    "scotch",
+    "amaretto",
+    "two-ingredient",
+    "iba"
+  ]
+}

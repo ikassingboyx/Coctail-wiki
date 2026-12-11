@@ -1,0 +1,36 @@
+{
+  "id": "ba380645-87d8-558c-8e9c-d388c12d996a",
+  "name": "Tequila Sunrise",
+  "slug": "tequila-sunrise",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice and cherry",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the tequila and orange juice.",
+    "Slowly pour the grenadine down the side so it sinks to the bottom.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "tequila",
+    "fruity",
+    "layered-look",
+    "iba"
+  ]
+}

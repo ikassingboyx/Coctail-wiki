@@ -1,0 +1,44 @@
+{
+  "id": "06be1d9f-2e55-5503-b5f8-f6bf245f3d39",
+  "name": "Amaretto Sour",
+  "slug": "amaretto-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon wheel and cherry",
+  "ingredients": [
+    {
+      "name": "Amaretto",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Bourbon",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon wheel and a cherry."
+  ],
+  "tags": [
+    "sour",
+    "nutty",
+    "amaretto",
+    "egg-white",
+    "modern-classic"
+  ]
+}

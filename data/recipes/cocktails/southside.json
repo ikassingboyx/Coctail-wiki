@@ -1,0 +1,41 @@
+{
+  "id": "c200011a-816d-537b-ad38-0aff1bd3e7bd",
+  "name": "Southside",
+  "slug": "southside",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Mint",
+      "amount": "6 leaves"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with a mint leaf."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "minty",
+    "citrus",
+    "prohibition",
+    "iba"
+  ]
+}

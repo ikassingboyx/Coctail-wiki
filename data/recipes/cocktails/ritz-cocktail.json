@@ -1,0 +1,45 @@
+{
+  "id": "c517e19d-2045-5d11-9576-95cfef036f36",
+  "name": "Ritz Cocktail",
+  "slug": "ritz-cocktail",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Champagne flute",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the Champagne to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a chilled flute.",
+    "Top with the Champagne.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "modern-classic",
+    "cognac",
+    "sparkling",
+    "celebration",
+    "dale-degroff"
+  ]
+}

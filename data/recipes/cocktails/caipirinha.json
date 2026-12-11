@@ -1,0 +1,36 @@
+{
+  "id": "c089ad91-5359-53e4-8010-5f2d8b9d9b07",
+  "name": "Caipirinha",
+  "slug": "caipirinha",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Lime",
+      "amount": "4 wedges"
+    },
+    {
+      "name": "Sugar",
+      "amount": "4 tsp"
+    },
+    {
+      "name": "Cachaça",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the lime wedges with the sugar in an old fashioned glass.",
+    "Fill the glass with crushed ice.",
+    "Add the cachaça and stir."
+  ],
+  "tags": [
+    "brazilian",
+    "cachaca",
+    "lime",
+    "muddled",
+    "refreshing",
+    "iba"
+  ]
+}

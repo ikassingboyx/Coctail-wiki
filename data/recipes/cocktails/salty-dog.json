@@ -1,0 +1,30 @@
+{
+  "id": "cdc77a40-2729-59cd-a6a9-9de1cf1d54f7",
+  "name": "Salty Dog",
+  "slug": "salty-dog",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Salt rim",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and grapefruit juice and stir.",
+    "Garnish with a salt rim."
+  ],
+  "tags": [
+    "highball",
+    "vodka",
+    "grapefruit",
+    "salty"
+  ]
+}

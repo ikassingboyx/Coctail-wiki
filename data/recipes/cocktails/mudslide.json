@@ -1,0 +1,40 @@
+{
+  "id": "6f37ece0-a86a-5191-ac85-8d9f4eb3b53d",
+  "name": "Mudslide",
+  "slug": "mudslide",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Hurricane",
+  "garnish": "Chocolate syrup drizzle",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Vanilla Ice Cream",
+      "amount": "2 scoops"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a little crushed ice.",
+    "Blend until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with a chocolate syrup drizzle."
+  ],
+  "tags": [
+    "frozen",
+    "dessert",
+    "creamy",
+    "coffee",
+    "blended"
+  ]
+}

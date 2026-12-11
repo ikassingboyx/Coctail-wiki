@@ -1,0 +1,37 @@
+{
+  "id": "1c62f98a-514f-5d70-8149-dcf7a14f8eb8",
+  "name": "Pearl Harbor",
+  "slug": "pearl-harbor",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Midori",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a cherry."
+  ],
+  "tags": [
+    "retro",
+    "vodka",
+    "melon",
+    "fruity",
+    "shaken",
+    "sweet"
+  ]
+}

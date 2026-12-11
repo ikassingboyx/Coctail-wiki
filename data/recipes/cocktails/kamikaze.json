@@ -1,0 +1,36 @@
+{
+  "id": "11b7a38d-e75f-5045-9a6f-08c1d6e289f7",
+  "name": "Kamikaze",
+  "slug": "kamikaze",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "sour",
+    "citrus",
+    "vodka",
+    "party",
+    "equal-parts"
+  ]
+}

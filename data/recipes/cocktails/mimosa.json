@@ -1,0 +1,30 @@
+{
+  "id": "d3a82820-2a0c-5ce7-9598-4c0ec6e2aaa0",
+  "name": "Mimosa",
+  "slug": "mimosa",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Orange Juice",
+      "amount": "75 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "75 ml"
+    }
+  ],
+  "steps": [
+    "Pour the orange juice into a flute.",
+    "Top slowly with the Champagne.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "brunch",
+    "sparkling",
+    "low-abv",
+    "iba"
+  ]
+}

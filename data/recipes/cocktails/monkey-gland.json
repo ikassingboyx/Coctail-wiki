@@ -1,0 +1,41 @@
+{
+  "id": "721e3ad8-8148-5452-b14e-cbd89efd9de0",
+  "name": "Monkey Gland",
+  "slug": "monkey-gland",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "orange",
+    "absinthe",
+    "harrys-bar",
+    "iba"
+  ]
+}

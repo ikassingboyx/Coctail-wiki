@@ -1,0 +1,40 @@
+{
+  "id": "44bad910-4042-5a00-bae2-c32c6241e0f1",
+  "name": "Mint Julep",
+  "slug": "mint-julep",
+  "difficulty": "medium",
+  "preparationMethod": "muddle",
+  "glassware": "Julep cup",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Water",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Gently muddle the mint with the sugar and water in a julep cup.",
+    "Fill the cup with crushed ice and add the bourbon.",
+    "Stir until the cup frosts over.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "classic",
+    "bourbon",
+    "minty",
+    "kentucky-derby",
+    "iba"
+  ]
+}

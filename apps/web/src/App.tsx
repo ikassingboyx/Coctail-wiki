@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 
 import './App.css'
 import { type Cocktail, cocktailSvgUrl, ingredientSvgUrl, slugify, useCocktails } from './cocktails'
@@ -154,6 +154,15 @@ function App() {
     }
   }
   changeModeRef.current = changeMode
+  // The logo: back to the plain home list. The link clears the URL (search, filters, sort, ingredients);
+  // the page stays mounted, so the typed text, chosen ingredients and search mode are reset here.
+  const goHome = () => {
+    setQuery('')
+    setIngredientQuery('')
+    setChosen([])
+    setMode('name')
+    window.scrollTo({ top: 0 })
+  }
   const showAll = () => {
     setQuery('')
     setIngredientQuery('')
@@ -241,11 +250,13 @@ function App() {
       <div className="backdrop" aria-hidden="true" />
 
       <header className="masthead wrap">
-        <div className="brand">
-          {/* Logo placeholder: the coupe mark from the favicon until the real icon exists. */}
-          <img className="brand-mark" src="/favicon.svg" alt="" width={48} height={48} />
-          <h1 className="wordmark">Cocktail Wiki</h1>
-        </div>
+        <h1 className="brand-heading">
+          <Link to="/" className="brand" onClick={goHome}>
+            {/* Logo placeholder: the coupe mark from the favicon until the real icon exists. */}
+            <img className="brand-mark" src="/favicon.svg" alt="" width={48} height={48} />
+            <span className="wordmark">Cocktail Wiki</span>
+          </Link>
+        </h1>
         <p className="lead">{listLoaded ? `${cocktails.length} cocktails` : 'Cocktails'} and how to make them.</p>
 
         <fieldset className="search-mode">

@@ -1,0 +1,35 @@
+{
+  "id": "193f5c19-a8bc-5976-aefe-0f4740755e23",
+  "name": "Gimlet",
+  "slug": "gimlet",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "sour",
+    "citrus",
+    "gin"
+  ]
+}

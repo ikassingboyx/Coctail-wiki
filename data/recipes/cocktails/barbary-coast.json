@@ -1,0 +1,41 @@
+{
+  "id": "791aeca4-f176-501a-8bc7-c190ce5cebe3",
+  "name": "Barbary Coast",
+  "slug": "barbary-coast",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Scotch Whisky",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "White Crème de Cacao",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "scotch",
+    "creamy",
+    "dessert",
+    "equal-parts",
+    "vintage"
+  ]
+}

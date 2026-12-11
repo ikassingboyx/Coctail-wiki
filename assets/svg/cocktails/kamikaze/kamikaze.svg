@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Kamikaze">
+  <title>Kamikaze</title>
+  <!-- Built from templates/glasses/cocktail-glass. Shaken vodka, triple sec, lime: hazy pale lime with thin shaken froth; garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge). -->
+  <defs>
+    <clipPath id="kamikaze-clip">
+      <path d="M24 24 H104 C102 46 82 64 67 72 H61 C46 64 26 46 24 24 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="26" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="71" width="4" height="43" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M24 24 H104 C102 46 82 64 67 72 H61 C46 64 26 46 24 24 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#kamikaze-clip)">
+    <rect id="liquid" x="0" y="32" width="128" height="96" fill="#E2EAB8"/>
+    <rect id="liquid-surface" x="0" y="32" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="32" width="128" height="2" fill="#F0F4D8"/>
+    <path id="glass-highlight" d="M34 30 C38 44 48 54 56 60 L58 57 C50 50 42 42 39 30 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(100 28) rotate(18) scale(0.9)">
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="#5E8F1F"/>
+      <path d="M0 0 L-9.01 -7.30 A11.6 11.6 0 0 1 9.01 -7.30 Z" fill="#F3F7D9"/>
+      <path d="M0 0 L-8.00 -6.95 A10.6 10.6 0 0 1 8.00 -6.95 Z" fill="#A8D45A"/>
+      <path d="M0 0 L-4.54 -8.91 M0 0 L0.00 -10.00 M0 0 L4.54 -8.91" stroke="#F3F7D9" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="none" stroke="#3F6B12" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M24 24 H104 C102 46 82 64 67 72 H61 C46 64 26 46 24 24 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

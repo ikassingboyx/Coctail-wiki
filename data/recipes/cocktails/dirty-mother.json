@@ -1,0 +1,31 @@
+{
+  "id": "56cde3d4-d207-5962-bf34-a90df39f64c4",
+  "name": "Dirty Mother",
+  "slug": "dirty-mother",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the brandy and coffee liqueur.",
+    "Stir gently."
+  ],
+  "tags": [
+    "retro",
+    "brandy",
+    "coffee",
+    "after-dinner",
+    "two-ingredient"
+  ]
+}

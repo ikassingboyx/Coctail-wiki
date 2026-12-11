@@ -1,0 +1,31 @@
+{
+  "id": "cf42b246-21e8-5c7a-9e89-7c3ab62e3c31",
+  "name": "Fernandito",
+  "slug": "fernandito",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Fernet-Branca",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the Fernet-Branca.",
+    "Top with the cola and stir gently."
+  ],
+  "tags": [
+    "argentinian",
+    "fernet",
+    "cola",
+    "bitter",
+    "iba"
+  ]
+}

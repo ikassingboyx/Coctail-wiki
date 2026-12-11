@@ -1,0 +1,39 @@
+{
+  "id": "8884ba38-6093-5f06-b696-4f27770596c8",
+  "name": "Trinidad Sour",
+  "slug": "trinidad-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Angostura Bitters",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Rye Whiskey",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "modern-classic",
+    "bitters",
+    "sour",
+    "orgeat",
+    "iba"
+  ]
+}

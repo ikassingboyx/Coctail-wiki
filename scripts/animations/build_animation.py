@@ -83,7 +83,7 @@ SPICES = {'clove', 'cloves', 'cinnamon', 'ginger', 'nutmeg', 'anise', 'allspice'
 
 SOLIDS = {'clove': 'clove', 'cinnamon': 'cinnamon-stick', 'orange': 'orange-zest', 'banana': 'banana-slice', 'mint': 'mint-leaf', 'strawberr': 'strawberry-slice', 'raspberr': 'raspberry',
           'blackberr': 'blackberry', 'cucumber': 'cucumber-wheel', 'grape': 'green-grape',
-          'pineapple': 'pineapple-wedge', 'lemon': 'lemon-wheel', 'apple': 'red-apple-slice'}
+          'pineapple': 'pineapple-wedge', 'lemon': 'lemon-wheel', 'lime': 'lime-wedge', 'apple': 'red-apple-slice'}
 
 STOPWORDS = {'juice', 'syrup', 'sweet', 'dry', 'red', 'white', 'fresh', 'liqueur', 'water', 'bitters', 'dark',
              'light', 'yellow', 'green', 'creme', 'blanc', 'aged', 'unsweetened', 'sour'}
@@ -369,6 +369,7 @@ class Ingredient:
         words = self.slug.split('-')                               # whole-word match: "grapefruit" is not a grape
         self.solid = None if ml or re.search(r'top|splash|dash|pinch|shot|tbsp|tsp|spoon', a) else \
             next((piece for k, piece in SOLIDS.items() if any(w.startswith(k) and (k != 'grape' or w in ('grape', 'grapes'))
+                                                               and (k != 'lime' or words == ['lime'])   # not Lime Juice
                                                                for w in words)), None)
         if not self.solid and not ml and re.search(r'\bscoops?\b', a):
             self.solid = 'scoop'                                   # ice cream: round scoops in the ingredient colour
@@ -594,7 +595,7 @@ def parse_steps(recipe):
             vessel = 'served'
             acts.append(('use_vessel', 'served'))
         elif re.search(r'\bmuddle|\b(lightly |gently )?press\b', s):
-            if vessel is None:
+            if vessel is None or (v and v != vessel):              # "Muddle … in a mixing glass." after a glass rinse
                 vessel = v or default_vessel
                 acts.append(('use_vessel', vessel))
             pours()
@@ -759,6 +760,13 @@ class Scene:
             clip = re.search(r'<clipPath[^>]*>\s*<path d="([^"]+)"', s)
             pts = path_points(clip.group(1))
             self.s_rim = min(p[1] for p in pts)
+        # inner half-width a little above the bottom (narrow for a flute's tip), so dropped solids land inside
+        if self.s_opaque:
+            self.s_half_bottom = 12.0
+        else:
+            yb = max(p[1] for p in pts)
+            near = [p[0] for p in pts if p[1] >= yb - 10]
+            self.s_half_bottom = (max(near) - min(near)) / 2 if near else 12.0
         self.s_top, self.s_liq_bottom = y0, y0 + h0
         self.s_liq_y0 = y0                                         # #liquid's own top (a top layer drawn by #liquid)
         self.s_bottom = y0 if self.s_opaque else min(y0 + h0, max(p[1] for p in pts))   # opaque: streams end at the rim surface
@@ -1269,15 +1277,17 @@ class Scene:
         sc = 0.55
         self.n += 1
         art = f'<g transform="scale({sc})">{prefix_ids(ing.body, f"{self.P}{ing.slug}-{self.n}-")}</g>'
+        spread = 12.0                                              # pieces land between cx - spread and cx + spread
         if served:
             sp = self.served.pos.cur
             hold = (sp[0] + 74, sp[1] + self.s_rim - 30)
             rim, bottom, cx, dest = self.s_rim, self.s_bottom, 64, self.s_extra
+            spread = max(0.0, min(spread, self.s_half_bottom - 6))
         else:
             hold = (self.home[0] + 10, self.home[1] + self.V['rim'] - 30)
             rim, bottom, cx, dest = self.V['rim'], self.V['bottom'], 0, self.pieces
         num = re.search(r'\d+', ing.amount)
-        count = max(2, min(int(num.group(0)) if num else 3, 4))
+        count = max(1, min(int(num.group(0)) if num else 3, 4))   # "1 sugar cube" drops one piece
         o = Obj(art, pos=(W + 60, hold[1]), pivot=(64 * sc, 64 * sc))
         self.objs.append(o)
         o.pos.to(t0, t0 + 0.8, hold)
@@ -1292,7 +1302,8 @@ class Scene:
             pc = Obj(piece, pos=(cx + 10 - i * 6, rim - 20), opacity=0,
                      angle=-30 + i * 25)
             pc.op.to(t + 0.1, t + 0.15, 1)
-            pc.pos.to(t + 0.1, t + 0.55, (cx - 12 + (i % 4) * 8, bottom - 6 - (i % 2) * 6), '0.5 0 1 1')
+            px = cx if count == 1 else cx - spread + (i % 4) * (2 * spread / 3)
+            pc.pos.to(t + 0.1, t + 0.55, (px, bottom - 6 - (i % 2) * 6), '0.5 0 1 1')
             pc.rot.to(t + 0.1, t + 0.55, -10 + i * 30)
             dest.append(pc)
             t += 0.3
@@ -1544,7 +1555,7 @@ class Scene:
             b.rot.to(te, te + 0.6, 0)
             b.pos.to(te + 0.1, te + 0.9, start)
             self.t = te + 0.4
-        t = self.t
+        t = max(self.t, self.served.pos.k[-1][0], self.served.rot.k[-1][0])   # no pour first: wait until the glass is in
         for i in range(6):                                         # swirl
             self.served.pos.to(t, t + 0.1, (sp0[0] + (3 if i % 2 == 0 else -3), sp0[1]))
             t += 0.1
@@ -1662,7 +1673,8 @@ class Scene:
                 elif kind == 'steep':
                     self.steep(arg, 'Steep')
                 elif kind == 'rinse':
-                    self.rinse(arg, 'Warm the glass, then discard')
+                    hot = arg is None or arg.name in ('Hot Water', 'Water')
+                    self.rinse(arg, 'Warm the glass, then discard' if hot else f'Rinse the glass with {arg.name}')
                 elif kind == 'express':
                     self.express(arg, f'Express the {arg} zest')
                 elif kind == 'swizzle':

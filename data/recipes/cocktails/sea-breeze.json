@@ -1,0 +1,36 @@
+{
+  "id": "993c053a-76a4-5d3c-99e2-25d1326c463f",
+  "name": "Sea Breeze",
+  "slug": "sea-breeze",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add all ingredients.",
+    "Stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "highball",
+    "vodka",
+    "cranberry",
+    "grapefruit",
+    "refreshing"
+  ]
+}

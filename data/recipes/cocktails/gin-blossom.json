@@ -1,0 +1,39 @@
+{
+  "id": "a3e00ab2-44ec-554d-ba05-ef85b953acf3",
+  "name": "Gin Blossom",
+  "slug": "gin-blossom",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Blanc Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "martini",
+    "stirred"
+  ]
+}

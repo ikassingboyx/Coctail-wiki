@@ -1,0 +1,41 @@
+{
+  "id": "64a9cec4-729d-522b-bb22-ed01206ea1bb",
+  "name": "Tradewinds",
+  "slug": "tradewinds",
+  "difficulty": "medium",
+  "preparationMethod": "blend",
+  "glassware": "Highball",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Gold Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of crushed ice.",
+    "Blend until smooth.",
+    "Pour into a highball glass.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "apricot",
+    "coconut",
+    "frozen",
+    "blended"
+  ]
+}

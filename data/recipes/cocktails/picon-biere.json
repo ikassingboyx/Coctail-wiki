@@ -1,0 +1,31 @@
+{
+  "id": "13fc30af-2869-5989-a7ca-17405241f964",
+  "name": "Picon Bière",
+  "slug": "picon-biere",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Amer Picon",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lager",
+      "amount": "180 ml"
+    }
+  ],
+  "steps": [
+    "Pour the Amer Picon into a highball glass.",
+    "Top up slowly with chilled lager.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "beer",
+    "french",
+    "bitter",
+    "2-ingredients"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "d4abedf0-eaf6-5260-8e66-919e971d0e6e",
+  "name": "Georgia Mint Julep",
+  "slug": "georgia-mint-julep",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Peach Brandy",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Gently muddle the mint with the sugar syrup in an old fashioned glass.",
+    "Add the cognac and peach brandy.",
+    "Fill the glass with crushed ice and stir until frosty.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "classic",
+    "cognac",
+    "peach",
+    "minty",
+    "julep",
+    "southern"
+  ]
+}

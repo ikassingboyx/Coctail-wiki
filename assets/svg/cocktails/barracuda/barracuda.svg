@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Barracuda">
+  <title>Barracuda</title>
+  <!-- Built from templates/glasses/margarita-glass. Shaken gold rum, Galliano, pineapple, a dash of lime, topped with prosecco: hazy golden pineapple with fine bubbles and a thin froth. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="barracuda-clip">
+      <path d="M16 26 H112 C112 40 94 44 80 48 C74 50 72 54 72 60 C72 70 68 76 64 76 C60 76 56 70 56 60 C56 54 54 50 48 48 C34 44 16 40 16 26 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="75" width="4" height="39" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M16 26 H112 C112 40 94 44 80 48 C74 50 72 54 72 60 C72 70 68 76 64 76 C60 76 56 70 56 60 C56 54 54 50 48 48 C34 44 16 40 16 26 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#barracuda-clip)">
+    <rect id="liquid" x="0" y="32" width="128" height="96" fill="#F0CC6A"/>
+    <rect id="liquid-surface" x="0" y="32" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="48" cy="34" r="0.7"/><circle cx="78" cy="36" r="0.7"/><circle cx="64" cy="42" r="0.6"/><circle cx="60" cy="54" r="0.6"/></g>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="32" width="128" height="2" fill="#F8E4AC"/>
+    <path id="glass-highlight" d="M26 32 C30 38 38 41 46 43 L47 40 C40 38 34 36 32 32 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M16 26 H112 C112 40 94 44 80 48 C74 50 72 54 72 60 C72 70 68 76 64 76 C60 76 56 70 56 60 C56 54 54 50 48 48 C34 44 16 40 16 26 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

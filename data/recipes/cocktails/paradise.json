@@ -1,0 +1,35 @@
+{
+  "id": "9de315af-c7b5-511f-ba95-f7f11f8f5b51",
+  "name": "Paradise",
+  "slug": "paradise",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "apricot",
+    "orange",
+    "iba"
+  ]
+}

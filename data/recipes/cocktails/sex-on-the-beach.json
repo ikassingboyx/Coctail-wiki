@@ -1,0 +1,40 @@
+{
+  "id": "d3a06f30-5592-514a-90e8-73749a2ce8eb",
+  "name": "Sex on the Beach",
+  "slug": "sex-on-the-beach",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Peach Schnapps",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "40 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add all ingredients.",
+    "Stir gently.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "fruity",
+    "party",
+    "vodka",
+    "peach",
+    "iba"
+  ]
+}

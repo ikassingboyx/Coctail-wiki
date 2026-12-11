@@ -1,0 +1,44 @@
+{
+  "id": "543d52c6-32fa-5db3-b8b5-1d1bf12e5563",
+  "name": "Corpse Reviver #2",
+  "slug": "corpse-reviver-2",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "classic",
+    "citrus",
+    "equal-parts",
+    "gin",
+    "iba"
+  ]
+}

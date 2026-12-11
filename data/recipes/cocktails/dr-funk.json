@@ -1,0 +1,50 @@
+{
+  "id": "e12f862e-f90b-5aae-bcb8-c8bf6a14a394",
+  "name": "Dr. Funk",
+  "slug": "dr-funk",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the soda water to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a highball glass filled with crushed ice.",
+    "Top with the soda water.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "absinthe",
+    "don-the-beachcomber",
+    "shaken",
+    "vintage"
+  ]
+}

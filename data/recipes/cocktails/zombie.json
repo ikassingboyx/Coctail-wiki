@@ -1,0 +1,66 @@
+{
+  "id": "1a35264f-72ee-595e-9acf-ec6d23375544",
+  "name": "Zombie",
+  "slug": "zombie",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Collins",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Jamaican Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Gold Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Demerara Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Cinnamon Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "6 drops"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a tall Collins glass filled with crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "don-the-beachcomber",
+    "classic",
+    "strong",
+    "shaken",
+    "iba"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "5816d3be-8cac-550a-82a8-af7c68f605d6",
+  "name": "Hemingway Special",
+  "slug": "hemingway-special",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "daiquiri",
+    "grapefruit",
+    "cuban",
+    "iba"
+  ]
+}

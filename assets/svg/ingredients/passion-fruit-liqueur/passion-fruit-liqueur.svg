@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Passion Fruit Liqueur">
+  <title>Passion Fruit Liqueur</title>
+  <defs>
+    <clipPath id="passion-fruit-liqueur-clip">
+      <path d="M58 30 H70 V44 C90 48 96 70 94 92 C92 110 82 120 64 120 C46 120 36 110 34 92 C32 70 38 48 58 44 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Round, almost spherical bottle with a short neck and a red-orange screw cap -->
+  <path d="M58 30 H70 V44 C90 48 96 70 94 92 C92 110 82 120 64 120 C46 120 36 110 34 92 C32 70 38 48 58 44 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#passion-fruit-liqueur-clip)">
+    <rect x="0" y="58" width="128" height="66" fill="#F4A020"/>
+    <rect x="0" y="58" width="128" height="2.5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="42" y="64" width="4" height="46" rx="2" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M58 30 H70 V44 C90 48 96 70 94 92 C92 110 82 120 64 120 C46 120 36 110 34 92 C32 70 38 48 58 44 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="56" y="14" width="16" height="17" rx="2" fill="#E2502E" stroke="#9A2E16" stroke-width="2.5"/>
+  <rect x="56" y="25" width="16" height="2.5" fill="#B83A1E"/>
+  <rect id="label" x="42" y="76" width="44" height="28" rx="3" fill="#FFFFFF" stroke="#E2502E" stroke-width="1.5"/>
+  <text id="label-name" x="64" y="89.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="9" fill="#1F2933">Passion</text>
+  <text x="64" y="98.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="4.6" letter-spacing="0.3" fill="#52606D">FRUIT LIQUEUR</text>
+</svg>

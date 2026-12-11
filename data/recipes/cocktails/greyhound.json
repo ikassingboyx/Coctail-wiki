@@ -1,0 +1,30 @@
+{
+  "id": "09f8fc31-ae82-5dd1-a561-03bdc288fe44",
+  "name": "Greyhound",
+  "slug": "greyhound",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Grapefruit wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and grapefruit juice and stir.",
+    "Garnish with a grapefruit wedge."
+  ],
+  "tags": [
+    "highball",
+    "vodka",
+    "grapefruit",
+    "refreshing"
+  ]
+}

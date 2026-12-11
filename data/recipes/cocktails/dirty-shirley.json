@@ -1,0 +1,38 @@
+{
+  "id": "ff3c301d-cdec-5025-9766-fe1d7d458d8c",
+  "name": "Dirty Shirley",
+  "slug": "dirty-shirley",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka.",
+    "Top with the lemon-lime soda.",
+    "Pour the grenadine over the top so it sinks through the drink.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "modern",
+    "vodka",
+    "highball",
+    "sweet",
+    "fruity",
+    "easy-drinking"
+  ]
+}

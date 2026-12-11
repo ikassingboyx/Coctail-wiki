@@ -1,0 +1,36 @@
+{
+  "id": "e562ed2a-197c-593b-8604-93c7a1c7a26a",
+  "name": "Cuba Libre",
+  "slug": "cuba-libre",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add rum and lime juice.",
+    "Top with cola and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "refreshing",
+    "highball",
+    "easy",
+    "rum",
+    "iba"
+  ]
+}

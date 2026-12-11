@@ -1,0 +1,37 @@
+{
+  "id": "1f50651b-657a-524a-8e9f-948f1b1a2a57",
+  "name": "Spritz",
+  "slug": "spritz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Prosecco",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the prosecco, then the Aperol.",
+    "Top with the soda water and stir gently.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "aperitivo",
+    "sparkling",
+    "bitter",
+    "italian",
+    "aperol",
+    "iba"
+  ]
+}

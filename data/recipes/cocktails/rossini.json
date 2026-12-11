@@ -1,0 +1,29 @@
+{
+  "id": "3ca1a3c4-342c-5949-82bf-9162d397b06b",
+  "name": "Rossini",
+  "slug": "rossini",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Strawberry Purée",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Pour the strawberry purée into a flute.",
+    "Top slowly with the prosecco and stir gently."
+  ],
+  "tags": [
+    "sparkling",
+    "strawberry",
+    "italian",
+    "brunch"
+  ]
+}

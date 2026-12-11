@@ -1,0 +1,30 @@
+{
+  "id": "036c268b-3614-51e9-8bea-202c8255a710",
+  "name": "Black Russian",
+  "slug": "black-russian",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the vodka and coffee liqueur.",
+    "Stir gently."
+  ],
+  "tags": [
+    "coffee",
+    "sweet",
+    "vodka",
+    "iba"
+  ]
+}

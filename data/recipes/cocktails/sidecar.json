@@ -1,0 +1,36 @@
+{
+  "id": "75dde641-0850-57ee-9afb-5f58aa0c9388",
+  "name": "Sidecar",
+  "slug": "sidecar",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Sugar rim",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a sugar rim."
+  ],
+  "tags": [
+    "classic",
+    "sour",
+    "citrus",
+    "cognac",
+    "iba"
+  ]
+}

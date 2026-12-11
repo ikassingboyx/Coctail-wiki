@@ -1,0 +1,50 @@
+{
+  "id": "b4f458d2-487a-5b18-8b21-ce3450d13b37",
+  "name": "Mai Tai",
+  "slug": "mai-tai",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig and lime shell",
+  "ingredients": [
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Rhum Agricole",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a double old fashioned glass filled with crushed ice.",
+    "Garnish with a mint sprig and the spent lime shell."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "trader-vic",
+    "classic",
+    "shaken",
+    "orgeat",
+    "iba"
+  ]
+}

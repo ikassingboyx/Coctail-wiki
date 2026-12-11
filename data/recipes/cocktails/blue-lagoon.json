@@ -1,0 +1,36 @@
+{
+  "id": "c5244476-22d0-56f3-a5ad-5758d0508805",
+  "name": "Blue Lagoon",
+  "slug": "blue-lagoon",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Blue Curaçao",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Lemonade",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and blue curaçao.",
+    "Top with the lemonade and stir.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "highball",
+    "vodka",
+    "blue",
+    "party",
+    "retro"
+  ]
+}

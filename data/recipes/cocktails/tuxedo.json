@@ -1,0 +1,44 @@
+{
+  "id": "db938953-d549-52ba-bada-a33d4317c4bf",
+  "name": "Tuxedo",
+  "slug": "tuxedo",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Cherry and lemon twist",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "2.5 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a cherry and a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "stirred",
+    "martini-style",
+    "iba"
+  ]
+}

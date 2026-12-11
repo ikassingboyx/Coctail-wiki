@@ -1,0 +1,55 @@
+{
+  "id": "d11ee805-0636-562d-b26e-4e846dad133e",
+  "name": "Long Island Iced Tea",
+  "slug": "long-island-iced-tea",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Tequila Blanco",
+      "amount": "15 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add all ingredients except the cola.",
+    "Top with the cola and stir gently.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "party",
+    "strong",
+    "highball",
+    "iba"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "03b5c983-0802-5c6d-b01f-8c8427cd4593",
+  "name": "New York Sour",
+  "slug": "new-york-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon zest",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    },
+    {
+      "name": "Dry Red Wine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the red wine to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Slowly float the red wine on top over the back of a spoon.",
+    "Garnish with a lemon zest."
+  ],
+  "tags": [
+    "classic",
+    "whiskey",
+    "sour",
+    "red-wine",
+    "layered",
+    "iba"
+  ]
+}

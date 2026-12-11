@@ -1,0 +1,40 @@
+{
+  "id": "f4e0d986-6124-5491-86dc-1212abbb2a23",
+  "name": "Tipperary",
+  "slug": "tipperary",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Green Chartreuse",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "classic",
+    "irish-whiskey",
+    "chartreuse",
+    "stirred",
+    "iba"
+  ]
+}

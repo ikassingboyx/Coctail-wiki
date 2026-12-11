@@ -1,0 +1,40 @@
+{
+  "id": "5428157a-fde1-5e20-8f63-06594b90e6d1",
+  "name": "Aperol Sour",
+  "slug": "aperol-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Aperol",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "sour",
+    "aperol",
+    "egg-white",
+    "bitter",
+    "aperitivo"
+  ]
+}

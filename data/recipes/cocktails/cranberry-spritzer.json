@@ -1,0 +1,36 @@
+{
+  "id": "61134d72-97c6-55f3-a814-9785ab2c2e13",
+  "name": "Cranberry Spritzer",
+  "slug": "cranberry-spritzer",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Cranberry Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the cranberry juice and lime juice.",
+    "Top up with soda water and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "fruity",
+    "refreshing",
+    "3-ingredients"
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Basil">
+  <title>Basil</title>
+  <!-- Basil sprig: broad, rounded, glossy leaves -->
+  <path d="M64 120 C62 96 66 60 64 20" fill="none" stroke="#4A7A24" stroke-width="3.5" stroke-linecap="round"/>
+  <g transform="translate(64 96) rotate(200) scale(1.15)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 96) rotate(-20) scale(1.15)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 68) rotate(205) scale(1.0)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 68) rotate(-25) scale(1.0)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 42) rotate(215) scale(0.8)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 42) rotate(-35) scale(0.8)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 22) rotate(240) scale(0.55)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(64 22) rotate(-60) scale(0.55)">
+    <path d="M0 0 C4 -18 32 -18 40 0 C32 18 4 18 0 0 Z" fill="#3E9A3A" stroke="#246B20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 0 H36" fill="none" stroke="#246B20" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "id": "48618fa8-8c29-593d-93e4-e1d416845e7e",
+  "name": "Horse's Neck",
+  "slug": "horse-s-neck",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Long lemon peel spiral",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Ginger Ale",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the cognac.",
+    "Top with the ginger ale.",
+    "Add the Angostura bitters and stir gently.",
+    "Garnish with a long lemon peel spiral."
+  ],
+  "tags": [
+    "classic",
+    "cognac",
+    "highball",
+    "ginger",
+    "iba"
+  ]
+}

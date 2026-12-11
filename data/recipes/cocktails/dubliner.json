@@ -1,0 +1,40 @@
+{
+  "id": "08ded467-04b9-5cbe-ab38-9a0b14785e10",
+  "name": "Dubliner",
+  "slug": "dubliner",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Grand Marnier",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add the whiskey, Grand Marnier, sweet vermouth and orange bitters to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "tags": [
+    "modern-classic",
+    "irish-whiskey",
+    "stirred",
+    "orange",
+    "manhattan-style"
+  ]
+}

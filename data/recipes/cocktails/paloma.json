@@ -1,0 +1,42 @@
+{
+  "id": "9f34d1a9-20bd-58d2-a461-c68be1214bd6",
+  "name": "Paloma",
+  "slug": "paloma",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Salt",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Grapefruit Soda",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the tequila and lime juice.",
+    "Add a pinch of salt.",
+    "Top with the grapefruit soda and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "refreshing",
+    "highball",
+    "citrus",
+    "tequila",
+    "mexican",
+    "iba"
+  ]
+}

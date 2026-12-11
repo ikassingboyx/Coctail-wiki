@@ -1,0 +1,48 @@
+{
+  "id": "1d1ac3ff-37fc-557a-942c-97fbb2442599",
+  "name": "Strawberry Mojito",
+  "slug": "strawberry-mojito",
+  "difficulty": "medium",
+  "preparationMethod": "muddle",
+  "glassware": "Highball",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Strawberries",
+      "amount": "3"
+    },
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Muddle the strawberries and mint with the lime juice and sugar syrup in a highball glass.",
+    "Fill the glass with ice and add the rum.",
+    "Top up with soda water and stir gently.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "rum",
+    "mojito",
+    "fruity",
+    "minty",
+    "refreshing"
+  ]
+}

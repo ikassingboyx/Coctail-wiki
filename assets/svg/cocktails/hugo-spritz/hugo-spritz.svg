@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Hugo Spritz">
+  <title>Hugo Spritz</title>
+  <!-- Built from templates/glasses/wine-glass. Mint and elderflower syrup over ice, topped with prosecco and soda: pale green-gold with bubbles, overlapping cubes resting in the bowl (templates/garnishes/ice-cube); garnish (in the glass, with the ice): lime wheel (templates/garnishes/lime-wheel) and mint leaves (templates/garnishes/mint-leaf), submerged parts veiled. -->
+  <defs>
+    <clipPath id="hugo-spritz-clip">
+      <path d="M40 12 H88 C96 32 96 52 88 62 C82 68 74 72 64 72 C54 72 46 68 40 62 C32 52 32 32 40 12 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="71" width="4" height="43" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M40 12 H88 C96 32 96 52 88 62 C82 68 74 72 64 72 C54 72 46 68 40 62 C32 52 32 32 40 12 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#hugo-spritz-clip)">
+    <rect id="liquid" x="0" y="34" width="128" height="94" fill="#EEF0C6"/>
+    <rect id="liquid-surface" x="0" y="34" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="46" cy="44" r="1"/><circle cx="82" cy="46" r="0.9"/><circle cx="64" cy="66" r="0.8"/><circle cx="52" cy="58" r="0.8"/><circle cx="77" cy="60" r="1"/></g>
+    <g id="ice">
+      <g transform="translate(58 40) rotate(12) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(73 41) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(49 52) rotate(-6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(64 51) rotate(8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(79 52) rotate(-4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(57 62) rotate(5) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(71 62) rotate(-10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+    <g id="garnish-in-glass">
+      <g transform="translate(76 44) rotate(12)">
+        <circle r="11" fill="#5E8F1F"/>
+        <circle r="9.6" fill="#F3F7D9"/>
+        <circle r="8.4" fill="#A8D45A"/>
+        <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#F3F7D9" stroke-width="1.1" stroke-linecap="round"/>
+        <circle r="1.4" fill="#F3F7D9"/>
+        <circle r="11" fill="none" stroke="#3F6B12" stroke-width="1.6"/>
+      </g>
+      <g transform="translate(52 46) rotate(-30) scale(0.8)">
+        <path d="M-8 0 C-5 -5 3 -5.5 8 0 C3 5.5 -5 5 -8 0 Z" fill="#3FA34D" stroke="#23692E" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M-10 0.6 L-8 0 H6.5 M-4 0 L-2 -3 M0 0 L2 -3.2 M3.5 0 L5 -2.4 M-4 0 L-2 3 M0 0 L2 3.2 M3.5 0 L5 2.4" fill="none" stroke="#23692E" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+      </g>
+      <g transform="translate(62 40) rotate(20) scale(0.8)">
+        <path d="M-8 0 C-5 -5 3 -5.5 8 0 C3 5.5 -5 5 -8 0 Z" fill="#3FA34D" stroke="#23692E" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M-10 0.6 L-8 0 H6.5 M-4 0 L-2 -3 M0 0 L2 -3.2 M3.5 0 L5 -2.4 M-4 0 L-2 3 M0 0 L2 3.2 M3.5 0 L5 2.4" fill="none" stroke="#23692E" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="35" width="128" height="93" fill="#EEF0C6" opacity="0.35"/>
+    <path id="glass-highlight" d="M42 26 C38 40 40 52 46 60 L49 58 C44 50 43 40 47 26 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M40 12 H88 C96 32 96 52 88 62 C82 68 74 72 64 72 C54 72 46 68 40 62 C32 52 32 32 40 12 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

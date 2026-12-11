@@ -1,0 +1,47 @@
+{
+  "id": "33420dcc-7b1f-5bb0-94b5-a28b4f943858",
+  "name": "Penicillin",
+  "slug": "penicillin",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Candied ginger",
+  "ingredients": [
+    {
+      "name": "Ginger",
+      "amount": "3 slices"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Scotch Whisky",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Islay Scotch",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the ginger with the honey syrup in a shaker.",
+    "Add the Scotch whisky and lemon juice and shake with ice.",
+    "Double strain into an old fashioned glass over fresh ice.",
+    "Slowly float the Islay Scotch on top over the back of a spoon.",
+    "Garnish with candied ginger."
+  ],
+  "tags": [
+    "modern-classic",
+    "scotch",
+    "smoky",
+    "honey",
+    "ginger",
+    "sam-ross",
+    "iba"
+  ]
+}

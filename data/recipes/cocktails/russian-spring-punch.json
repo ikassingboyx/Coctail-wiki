@@ -1,0 +1,46 @@
+{
+  "id": "3f9c4804-2720-5449-98cf-362e35eb3819",
+  "name": "Russian Spring Punch",
+  "slug": "russian-spring-punch",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel and berries",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Crème de Cassis",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the Champagne to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a highball glass filled with ice.",
+    "Top with the Champagne.",
+    "Garnish with a lemon wheel and berries."
+  ],
+  "tags": [
+    "modern-classic",
+    "vodka",
+    "sparkling",
+    "cassis",
+    "dick-bradsell",
+    "iba"
+  ]
+}

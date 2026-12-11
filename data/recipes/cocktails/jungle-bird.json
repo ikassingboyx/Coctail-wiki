@@ -1,0 +1,46 @@
+{
+  "id": "3eed18a3-4585-5ab8-97b9-a79f1c32941c",
+  "name": "Jungle Bird",
+  "slug": "jungle-bird",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "campari",
+    "bitter",
+    "fruity",
+    "malaysia",
+    "modern-classic"
+  ]
+}

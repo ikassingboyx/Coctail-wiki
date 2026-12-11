@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Black and Tan">
+  <title>Black and Tan</title>
+  <!-- Built from templates/glasses/pint-glass. Layered: pale lager below, stout floated on top with a tan head. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="black-and-tan-clip">
+      <path d="M37 20 H91 L83 115 C83 117 82 118 80 118 H48 C46 118 45 117 45 115 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M37 20 H91 L83 115 C83 117 82 118 80 118 H48 C46 118 45 117 45 115 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#black-and-tan-clip)">
+    <rect id="liquid" x="0" y="26" width="128" height="102" fill="#E8C060"/>
+    <rect id="liquid-surface" x="0" y="26" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect id="layer-stout" x="0" y="26" width="128" height="40" fill="#2A1A12"/>
+    <rect id="layer-boundary" x="0" y="65.3" width="128" height="1.4" fill="#8A6A3A" opacity="0.7"/>
+    <rect id="layer-stout-head" x="0" y="26" width="128" height="5" fill="#D9BE94"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="54" cy="80" r="0.9"/><circle cx="70" cy="88" r="0.8"/><circle cx="60" cy="98" r="0.9"/><circle cx="68" cy="108" r="0.7"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M44 26 H49 L54 106 H50 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M37 20 H91 L83 115 C83 117 82 118 80 118 H48 C46 118 45 117 45 115 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

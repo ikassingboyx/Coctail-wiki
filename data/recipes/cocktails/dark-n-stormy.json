@@ -1,0 +1,32 @@
+{
+  "id": "aefb448b-cee0-58ad-82d9-e68ccda9ff65",
+  "name": "Dark 'n' Stormy",
+  "slug": "dark-n-stormy",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Ginger Beer",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Dark Rum",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the ginger beer.",
+    "Slowly float the dark rum on top over the back of a spoon.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "highball",
+    "rum",
+    "ginger",
+    "bermuda",
+    "iba"
+  ]
+}

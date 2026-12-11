@@ -1,0 +1,42 @@
+{
+  "id": "8ba9b8d9-b9d5-54b3-bb41-8c0d85d5aeb8",
+  "name": "Sazerac",
+  "slug": "sazerac",
+  "difficulty": "hard",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Sugar Cube",
+      "amount": "1"
+    },
+    {
+      "name": "Peychaud's Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Rinse a chilled old fashioned glass with the absinthe and discard the excess.",
+    "Muddle the sugar cube and Peychaud's bitters in a mixing glass.",
+    "Fill the mixing glass with ice and add the cognac.",
+    "Stir until well chilled.",
+    "Strain into the rinsed glass.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "strong",
+    "cognac",
+    "iba"
+  ]
+}

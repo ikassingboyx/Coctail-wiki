@@ -1,0 +1,36 @@
+{
+  "id": "58fd46d1-6749-5918-bade-66d784b1c648",
+  "name": "Piña Colada",
+  "slug": "pina-colada",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge and cherry",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "50 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a scoop of crushed ice.",
+    "Blend until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with a pineapple wedge and a cherry."
+  ],
+  "tags": [
+    "tropical",
+    "creamy",
+    "frozen",
+    "rum",
+    "iba"
+  ]
+}

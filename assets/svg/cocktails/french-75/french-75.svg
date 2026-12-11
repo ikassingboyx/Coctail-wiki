@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="French 75">
+  <title>French 75</title>
+  <!-- Built from templates/glasses/champagne-flute. Shaken gin, lemon, sugar topped with Champagne: bubbly pale straw gold; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist). -->
+  <defs>
+    <clipPath id="french-75-clip">
+      <path d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="18" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#french-75-clip)">
+    <rect id="liquid" x="0" y="16" width="128" height="112" fill="#F0E2A4"/>
+    <rect id="liquid-surface" x="0" y="16" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="58" cy="26" r="0.8"/><circle cx="68" cy="32" r="0.9"/><circle cx="62" cy="42" r="0.7"/><circle cx="70" cy="20" r="0.7"/><circle cx="57" cy="50" r="0.7"/><circle cx="66" cy="54" r="0.8"/><circle cx="60" cy="14" r="0.7"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M54 14 C53 34 54 50 58 58 L60 56 C57 48 57 34 58 14 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <g id="garnish-front">
+    <g transform="translate(80 18) scale(0.75)">
+      <path d="M-6 -13 C6 -13 6 -6 0 -5 C-6 -4 -6 3 0 3 C6 3 6 10 -6 12" fill="none" stroke="#B08F00" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-6 -13 C6 -13 6 -6 0 -5 C-6 -4 -6 3 0 3 C6 3 6 10 -6 12" fill="none" stroke="#F2CF1D" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

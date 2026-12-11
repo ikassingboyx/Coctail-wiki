@@ -1,0 +1,36 @@
+{
+  "id": "e9235d5e-8308-5a04-b0ed-8f623ba40b69",
+  "name": "Charro Negro",
+  "slug": "charro-negro",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the tequila and lime juice.",
+    "Top with the cola and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "mexican",
+    "tequila",
+    "highball",
+    "cola",
+    "easy-drinking"
+  ]
+}

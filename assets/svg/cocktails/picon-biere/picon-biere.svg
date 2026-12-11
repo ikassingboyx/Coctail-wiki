@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Picon Bière">
+  <title>Picon Bière</title>
+  <!-- Built from templates/glasses/highball. Amer Picon topped with lager, no ice: deep amber-orange beer with rising bubbles and a white head; garnish: orange half-slice slit onto the rim (templates/garnishes/orange-half-slice). -->
+  <defs>
+    <clipPath id="picon-biere-clip">
+      <path d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#picon-biere-clip)">
+    <rect id="liquid" x="0" y="34" width="128" height="72" fill="#D88A2E"/>
+    <rect id="liquid-surface" x="0" y="34" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="46" cy="50" r="1"/><circle cx="80" cy="60" r="1.1"/><circle cx="48" cy="78" r="0.9"/><circle cx="82" cy="86" r="1"/><circle cx="60" cy="102" r="0.8"/><circle cx="70" cy="44" r="0.9"/><circle cx="64" cy="66" r="0.8"/></g>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="34" width="128" height="5" fill="#FBF3E0"/>
+    <path id="glass-highlight" d="M47 35 H52 V104 H48 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(84 31) rotate(180) scale(0.95)">
+      <path d="M-12 0 A12 12 0 0 0 12 0 Z" fill="#F28C28"/>
+      <path d="M-10.4 0 A10.4 10.4 0 0 0 10.4 0 Z" fill="#FFF1D6"/>
+      <path d="M-9.2 0 A9.2 9.2 0 0 0 9.2 0 Z" fill="#F9B24A"/>
+      <path d="M0 0 L7.8 4.5 M0 0 L4.5 7.8 M0 0 L0 9 M0 0 L-4.5 7.8 M0 0 L-7.8 4.5 M-9.2 0 H9.2" stroke="#FFF1D6" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M-12 0 A12 12 0 0 0 12 0 Z" fill="none" stroke="#B85C0A" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.3 106 H85.7" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Frozen Strawberry Daiquiri">
+  <title>Frozen Strawberry Daiquiri</title>
+  <!-- Built from templates/glasses/hurricane. Blended white rum, lime, sugar and strawberries with crushed ice: thick opaque strawberry red slush with ice-crystal specks, domed above the rim; garnish: strawberry slit onto the rim (templates/garnishes/strawberry-slice). -->
+  <defs>
+    <clipPath id="frozen-strawberry-daiquiri-clip">
+      <path d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="60" y="100" width="8" height="14" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#frozen-strawberry-daiquiri-clip)">
+    <rect id="liquid" x="0" y="23" width="128" height="105" fill="#E0485A"/>
+    <rect id="liquid-surface" x="0" y="23" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="frozen-texture" fill="#FFFFFF" opacity="0.7"><circle cx="56" cy="50" r="0.8"/><circle cx="70" cy="58" r="0.8"/><circle cx="62" cy="72" r="0.8"/><circle cx="52" cy="84" r="0.8"/><circle cx="76" cy="86" r="0.8"/><circle cx="64" cy="94" r="0.8"/><circle cx="66" cy="40" r="0.8"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M 48 28.7 C 50 38.7 54 43.7 54 52 C 54 60.3 45 68.7 46 83.7 L 50 83.7 C 49 70.3 58 62 58 52 C 58 42 54 37 53 28.7 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="frozen-dome">
+    <path d="M44.5 22.5 C46 11 82 11 83.5 22.5 Z" fill="#E0485A" stroke="#B8304A" stroke-width="1" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" opacity="0.7"><circle cx="52" cy="19" r="0.7"/><circle cx="62" cy="14" r="0.7"/><circle cx="77" cy="19.5" r="0.6"/></g>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(82 24) rotate(18) scale(1.1)">
+      <path d="M0 7.5 C-4 6 -6.5 1 -6 -3 C-5.6 -6 -3 -7 0 -6 C3 -7 5.6 -6 6 -3 C6.5 1 4 6 0 7.5 Z" fill="#E0303E" stroke="#9A1220" stroke-width="1"/>
+      <path d="M0 5 C-2.6 3.6 -3.8 0 -3.4 -2.4 C-2.8 -4 -1 -4.2 0 -3.6 C1 -4.2 2.8 -4 3.4 -2.4 C3.8 0 2.6 3.6 0 5 Z" fill="#F7B7BE"/>
+      <path d="M0 -3.4 V3.6" stroke="#FCE3E6" stroke-width="1" stroke-linecap="round"/>
+      <g fill="#F6E27A"><ellipse cx="-3" cy="-3" rx="0.35" ry="0.6" /><ellipse cx="0" cy="-4" rx="0.35" ry="0.6" /><ellipse cx="3" cy="-3" rx="0.35" ry="0.6" /><ellipse cx="-4" cy="0" rx="0.35" ry="0.6" /><ellipse cx="4" cy="0" rx="0.35" ry="0.6" /><ellipse cx="-2.6" cy="3" rx="0.35" ry="0.6" /><ellipse cx="2.6" cy="3" rx="0.35" ry="0.6" /><ellipse cx="0" cy="1" rx="0.35" ry="0.6" /></g>
+      <path d="M-4.5 -6 L-1.4 -5.4 L0 -8.2 L1.4 -5.4 L4.5 -6 L2 -4.4 L0 -5 L-2 -4.4 Z" fill="#4E9A3A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M 44 22 H 84 C 84 35.3 78 40.3 78 50.3 C 78 60.3 90 67 88 85.3 C 86 97 76 102 64 102 C 52 102 42 97 40 85.3 C 38 67 50 60.3 50 50.3 C 50 40.3 44 35.3 44 22 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

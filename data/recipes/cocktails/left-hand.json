@@ -1,0 +1,37 @@
+{
+  "id": "54423bd9-bb24-537f-a7e2-dea72e0af81d",
+  "name": "Left Hand",
+  "slug": "left-hand",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Cherry",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "tags": [
+    "modern-classic",
+    "bourbon",
+    "negroni",
+    "bitter",
+    "stirred",
+    "boulevardier"
+  ]
+}

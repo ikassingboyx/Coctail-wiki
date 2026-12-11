@@ -1,0 +1,38 @@
+{
+  "id": "8a557898-107c-5e95-b275-e0120cd128b5",
+  "name": "John Daly",
+  "slug": "john-daly",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Unsweetened Iced Tea",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Lemonade",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka.",
+    "Add the iced tea and the lemonade.",
+    "Stir gently.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "modern",
+    "vodka",
+    "highball",
+    "refreshing",
+    "summer",
+    "tea"
+  ]
+}

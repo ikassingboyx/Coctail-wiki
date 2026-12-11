@@ -1,0 +1,37 @@
+{
+  "id": "0d1879c6-bb91-5c63-a0e1-163c2dbe8e98",
+  "name": "Marconi Wireless",
+  "slug": "marconi-wireless",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Calvados",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add the calvados, sweet vermouth and orange bitters to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "calvados",
+    "apple-brandy",
+    "stirred",
+    "vintage",
+    "manhattan-style"
+  ]
+}

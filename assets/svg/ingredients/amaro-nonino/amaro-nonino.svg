@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Amaro Nonino">
+  <title>Amaro Nonino</title>
+  <defs>
+    <clipPath id="amaro-nonino-clip">
+      <path d="M58 30 H70 V40 C70 48 88 48 88 58 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V58 C40 48 58 48 58 40 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall round-shouldered clear bottle with a long brushed-silver capsule over the cork -->
+  <path d="M58 30 H70 V40 C70 48 88 48 88 58 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V58 C40 48 58 48 58 40 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#amaro-nonino-clip)">
+    <rect x="0" y="54" width="128" height="70" fill="#C8702E"/>
+    <rect x="0" y="54" width="128" height="2.5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="46" y="60" width="4" height="50" rx="2" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <path d="M58 30 H70 V40 C70 48 88 48 88 58 V116 C88 118.5 86.5 120 84 120 H44 C41.5 120 40 118.5 40 116 V58 C40 48 58 48 58 40 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56 4 H72 V34 H56 Z" fill="#B8C0C8" stroke="#7A8590" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="56" y1="10" x2="72" y2="10" stroke="#E2E6EA" stroke-width="1.5"/>
+  <line x1="56" y1="28" x2="72" y2="28" stroke="#8E98A2" stroke-width="1.2"/>
+  <rect id="label" x="43" y="70" width="42" height="30" rx="3" fill="#F4ECD8" stroke="#B08A3A" stroke-width="1.5"/>
+  <text id="label-name" x="64" y="84.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="10" fill="#1F2933">Amaro</text>
+  <text x="64" y="93.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="5.5" letter-spacing="0.8" fill="#52606D">NONINO</text>
+</svg>

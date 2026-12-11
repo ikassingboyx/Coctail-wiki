@@ -1,0 +1,41 @@
+{
+  "id": "caa48159-3833-57cb-a46f-9bb4dead1afe",
+  "name": "Painkiller",
+  "slug": "painkiller",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Grated nutmeg and orange slice",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a hurricane glass filled with ice.",
+    "Garnish with freshly grated nutmeg and an orange slice."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "coconut",
+    "creamy",
+    "fruity",
+    "british-virgin-islands"
+  ]
+}

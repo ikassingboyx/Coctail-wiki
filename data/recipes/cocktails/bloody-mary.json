@@ -1,0 +1,52 @@
+{
+  "id": "7a36a5fa-6ae4-5e30-954b-32813bc53583",
+  "name": "Bloody Mary",
+  "slug": "bloody-mary",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Highball",
+  "garnish": "Celery stalk and lemon wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Tomato Juice",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Celery Salt",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "1 pinch"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir gently to chill.",
+    "Strain into a highball glass over fresh ice.",
+    "Garnish with a celery stalk and a lemon wedge."
+  ],
+  "tags": [
+    "savory",
+    "spicy",
+    "brunch",
+    "vodka",
+    "iba"
+  ]
+}

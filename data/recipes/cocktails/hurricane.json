@@ -1,0 +1,49 @@
+{
+  "id": "538caa5b-ddc5-59fb-9de5-cebafbaeb7a8",
+  "name": "Hurricane",
+  "slug": "hurricane",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Orange slice and cherry",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Passion Fruit Syrup",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a hurricane glass filled with fresh ice.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "new-orleans",
+    "passion-fruit",
+    "fruity",
+    "classic"
+  ]
+}

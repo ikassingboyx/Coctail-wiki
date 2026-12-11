@@ -1,0 +1,39 @@
+{
+  "id": "a8695749-a3ad-5b94-b94e-4f03c863b114",
+  "name": "Irish Coffee",
+  "slug": "irish-coffee",
+  "difficulty": "medium",
+  "preparationMethod": "layer",
+  "glassware": "Irish coffee glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Hot Coffee",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Irish Whiskey",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Cream",
+      "amount": "50 ml"
+    }
+  ],
+  "steps": [
+    "Warm the glass with boiling water and discard.",
+    "Pour in the hot coffee, Irish whiskey and sugar and stir until dissolved.",
+    "Slowly float the lightly whipped cream on top over the back of a spoon."
+  ],
+  "tags": [
+    "hot",
+    "coffee",
+    "irish-whiskey",
+    "after-dinner",
+    "iba"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "31dfdb9f-99e7-5e87-bfd7-f7741eba2be8",
+  "name": "Contessa",
+  "slug": "contessa",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "negroni",
+    "bitter",
+    "equal-parts",
+    "stirred"
+  ]
+}

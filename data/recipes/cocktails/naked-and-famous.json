@@ -1,0 +1,39 @@
+{
+  "id": "6798331d-8877-546f-870a-e84b2499af13",
+  "name": "Naked and Famous",
+  "slug": "naked-and-famous",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Mezcal",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "modern-classic",
+    "mezcal",
+    "equal-parts",
+    "smoky",
+    "iba"
+  ]
+}

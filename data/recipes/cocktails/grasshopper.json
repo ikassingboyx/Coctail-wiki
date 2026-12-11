@@ -1,0 +1,36 @@
+{
+  "id": "e8ef006d-7e62-5955-a1cf-f8d48ec3c518",
+  "name": "Grasshopper",
+  "slug": "grasshopper",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "White Crème de Cacao",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Green Crème de Menthe",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a mint leaf."
+  ],
+  "tags": [
+    "dessert",
+    "creamy",
+    "minty",
+    "after-dinner",
+    "iba"
+  ]
+}

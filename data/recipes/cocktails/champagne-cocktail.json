@@ -1,0 +1,40 @@
+{
+  "id": "12f7b0df-ad5a-519c-a4e3-7779fee89c9e",
+  "name": "Champagne Cocktail",
+  "slug": "champagne-cocktail",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Sugar Cube",
+      "amount": "1"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Cognac",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Add the sugar cube and Angostura bitters to a flute.",
+    "Add the cognac.",
+    "Top slowly with the Champagne.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "sparkling",
+    "celebration",
+    "classic",
+    "champagne",
+    "iba"
+  ]
+}

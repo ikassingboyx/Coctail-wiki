@@ -1,0 +1,40 @@
+{
+  "id": "3f4f15ae-ab31-5b6d-9cf8-fd7757f457ef",
+  "name": "Virgin Mojito",
+  "slug": "virgin-mojito",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Highball",
+  "garnish": "Mint sprig and lime wedge",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Gently muddle the mint with the sugar syrup and lime juice in a highball glass.",
+    "Fill the glass with crushed ice.",
+    "Top with the soda water and stir gently.",
+    "Garnish with a mint sprig and a lime wedge."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "minty",
+    "refreshing",
+    "highball"
+  ]
+}

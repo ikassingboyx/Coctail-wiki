@@ -1,0 +1,46 @@
+{
+  "id": "4a7b261a-c296-5a19-a2f8-ebf892cbc98d",
+  "name": "Suffering Bastard",
+  "slug": "suffering-bastard",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Collins",
+  "garnish": "Mint sprig and orange slice",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the ginger beer to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a collins glass filled with ice.",
+    "Top with the ginger beer.",
+    "Garnish with a mint sprig and an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "brandy",
+    "gin",
+    "ginger",
+    "cairo",
+    "iba"
+  ]
+}

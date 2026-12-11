@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Rossini">
+  <title>Rossini</title>
+  <!-- Built from templates/glasses/champagne-flute. Strawberry purée topped with prosecco: bubbly opaque strawberry red-pink. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="rossini-clip">
+      <path d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="18" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#rossini-clip)">
+    <rect id="liquid" x="0" y="16" width="128" height="112" fill="#E05A6A"/>
+    <rect id="liquid-surface" x="0" y="16" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="58" cy="26" r="0.8"/><circle cx="68" cy="32" r="0.9"/><circle cx="62" cy="42" r="0.7"/><circle cx="70" cy="20" r="0.7"/><circle cx="57" cy="50" r="0.7"/><circle cx="66" cy="54" r="0.8"/><circle cx="60" cy="14" r="0.7"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M54 14 C53 34 54 50 58 58 L60 56 C57 48 57 34 58 14 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M50 6 H78 C79 36 77 60 64 68 C51 60 49 36 50 6 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "id": "2ee2e38e-cf34-58fa-a8df-fca01d313391",
+  "name": "Halekulani",
+  "slug": "halekulani",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tiki",
+    "bourbon",
+    "fruity",
+    "don-the-beachcomber",
+    "shaken",
+    "vintage"
+  ]
+}

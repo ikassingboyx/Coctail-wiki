@@ -1,0 +1,39 @@
+{
+  "id": "e2a88dc5-7136-596a-9814-3b8ac3f9bebe",
+  "name": "Tom Collins",
+  "slug": "tom-collins",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Collins",
+  "garnish": "Lemon wheel and cherry",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a collins glass with ice.",
+    "Add the gin, lemon juice and sugar syrup.",
+    "Top with the soda water and stir gently.",
+    "Garnish with a lemon wheel and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "refreshing",
+    "sparkling",
+    "gin"
+  ]
+}

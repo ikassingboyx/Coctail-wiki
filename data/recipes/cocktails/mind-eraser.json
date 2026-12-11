@@ -1,0 +1,36 @@
+{
+  "id": "a1cfad8d-866f-5462-a28c-bfcf95fa169b",
+  "name": "Mind Eraser",
+  "slug": "mind-eraser",
+  "difficulty": "medium",
+  "preparationMethod": "layer",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the coffee liqueur.",
+    "Slowly float the vodka on top over the back of a spoon.",
+    "Slowly float the soda water on top over the back of a spoon."
+  ],
+  "tags": [
+    "retro",
+    "vodka",
+    "coffee",
+    "layered",
+    "party"
+  ]
+}

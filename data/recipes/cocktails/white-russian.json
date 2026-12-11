@@ -1,0 +1,34 @@
+{
+  "id": "cb5fa6bb-0652-59d3-86f6-d3f79bc50164",
+  "name": "White Russian",
+  "slug": "white-russian",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the vodka and coffee liqueur.",
+    "Slowly float the cream on top over the back of a spoon."
+  ],
+  "tags": [
+    "creamy",
+    "coffee",
+    "dessert",
+    "vodka"
+  ]
+}

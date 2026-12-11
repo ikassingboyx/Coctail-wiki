@@ -1,0 +1,49 @@
+{
+  "id": "fdd6ea8e-e35c-53a1-810c-1daec0b786f9",
+  "name": "Vieux Carré",
+  "slug": "vieux-carre",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist and cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Peychaud's Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon twist and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "stirred",
+    "strong",
+    "whiskey",
+    "cognac",
+    "iba"
+  ]
+}

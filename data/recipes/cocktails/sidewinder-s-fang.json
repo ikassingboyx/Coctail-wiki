@@ -1,0 +1,50 @@
+{
+  "id": "e31e71c9-27d0-5281-87dc-37e5a24f8930",
+  "name": "Sidewinder's Fang",
+  "slug": "sidewinder-s-fang",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Wine glass",
+  "garnish": "Orange slice and mint sprig",
+  "ingredients": [
+    {
+      "name": "Demerara Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Passion Fruit Syrup",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the soda water to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a large wine glass filled with ice.",
+    "Top with the soda water.",
+    "Garnish with an orange slice and a mint sprig."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "passion-fruit",
+    "sharing",
+    "vintage",
+    "lanai"
+  ]
+}

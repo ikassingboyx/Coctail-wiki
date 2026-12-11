@@ -1,0 +1,37 @@
+{
+  "id": "d67e5e8a-e22f-541d-88f6-a7a640ff1733",
+  "name": "Vesper",
+  "slug": "vesper",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Vodka",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a thin lemon twist."
+  ],
+  "tags": [
+    "strong",
+    "dry",
+    "classic",
+    "gin",
+    "vodka",
+    "iba"
+  ]
+}

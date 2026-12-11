@@ -1,0 +1,40 @@
+{
+  "id": "2ad8a4ca-2709-509e-9085-b80dadb1c29b",
+  "name": "Frozen Margarita",
+  "slug": "frozen-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Margarita glass",
+  "garnish": "Salt rim and lime wheel",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Agave Syrup",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of crushed ice.",
+    "Blend until slushy.",
+    "Pour into a margarita glass.",
+    "Garnish with a salt rim and a lime wheel."
+  ],
+  "tags": [
+    "frozen",
+    "tequila",
+    "citrus",
+    "blended",
+    "party"
+  ]
+}

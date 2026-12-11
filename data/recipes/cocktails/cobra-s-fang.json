@@ -1,0 +1,53 @@
+{
+  "id": "c43fe9af-d5ba-51fe-bdef-e02890a7ca37",
+  "name": "Cobra's Fang",
+  "slug": "cobra-s-fang",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Tiki mug",
+  "garnish": "Mint sprig and lime wheel",
+  "ingredients": [
+    {
+      "name": "Demerara Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Fassionola",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "6 drops"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a tiki mug filled with crushed ice.",
+    "Garnish with a mint sprig and a lime wheel."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "don-the-beachcomber",
+    "fassionola",
+    "vintage",
+    "shaken"
+  ]
+}

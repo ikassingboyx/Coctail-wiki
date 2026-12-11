@@ -1,0 +1,43 @@
+{
+  "id": "388539f6-f9e0-5214-8baa-4ceaf52d2476",
+  "name": "Michelada",
+  "slug": "michelada",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Pint glass",
+  "garnish": "Chili-salt rim and lime wedge",
+  "ingredients": [
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tomato Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lager",
+      "amount": "330 ml"
+    }
+  ],
+  "steps": [
+    "Fill a pint glass with ice.",
+    "Add the lime juice, Tabasco, Worcestershire sauce and tomato juice.",
+    "Top slowly with the lager and stir gently.",
+    "Garnish with a chili-salt rim and a lime wedge."
+  ],
+  "tags": [
+    "mexican",
+    "beer",
+    "savory",
+    "spicy"
+  ]
+}

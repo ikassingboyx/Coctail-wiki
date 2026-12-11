@@ -1,0 +1,29 @@
+{
+  "id": "b14dd236-deb2-5148-8ccc-6d865c1ae5de",
+  "name": "Kir Royale",
+  "slug": "kir-royale",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Champagne",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Crème de Cassis",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Pour the crème de cassis into a flute.",
+    "Top slowly with the Champagne."
+  ],
+  "tags": [
+    "sparkling",
+    "celebration",
+    "berry",
+    "champagne"
+  ]
+}

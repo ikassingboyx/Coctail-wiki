@@ -1,0 +1,41 @@
+{
+  "id": "479bd469-c4ec-5838-b92a-7b8369b9d321",
+  "name": "Bee's Knees",
+  "slug": "bee-s-knees",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "52.5 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "honey",
+    "prohibition",
+    "citrus",
+    "iba"
+  ]
+}

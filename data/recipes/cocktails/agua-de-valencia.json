@@ -1,0 +1,45 @@
+{
+  "id": "1ab34f91-a3ac-52b2-9deb-a2ab7ebf0342",
+  "name": "Agua de Valencia",
+  "slug": "agua-de-valencia",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Orange Juice",
+      "amount": "75 ml"
+    },
+    {
+      "name": "Vodka",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add the orange juice, vodka, gin and sugar syrup to a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into a chilled coupe.",
+    "Top up with chilled prosecco (Spanish cava is traditional).",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "spanish",
+    "sparkling",
+    "fruity",
+    "brunch"
+  ]
+}

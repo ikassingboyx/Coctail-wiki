@@ -1,0 +1,35 @@
+{
+  "id": "1f6b3e25-b76c-5014-a5e4-cc5753036fd2",
+  "name": "B-52",
+  "slug": "b-52",
+  "difficulty": "hard",
+  "preparationMethod": "layer",
+  "glassware": "Shot glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Coffee Liqueur",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Grand Marnier",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Pour the coffee liqueur into a shot glass.",
+    "Slowly layer the Irish cream over the back of a bar spoon.",
+    "Slowly layer the Grand Marnier on top the same way."
+  ],
+  "tags": [
+    "shot",
+    "layered",
+    "coffee",
+    "creamy",
+    "party"
+  ]
+}

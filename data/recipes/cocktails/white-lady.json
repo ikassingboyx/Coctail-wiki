@@ -1,0 +1,35 @@
+{
+  "id": "80f0e2f9-d9ef-5b35-be1f-21b25afbdb90",
+  "name": "White Lady",
+  "slug": "white-lady",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "sour",
+    "citrus",
+    "gin",
+    "iba"
+  ]
+}

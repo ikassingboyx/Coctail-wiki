@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Canchánchara">
+  <title>Canchánchara</title>
+  <!-- Built from templates/glasses/clay-cup (opaque: #liquid is the surface ellipse). Honey, lime, water and white rum stirred over cracked ice: pale hazy honey at the surface, ice cube tops poking above it (templates/garnishes/ice-cube, clipped to the cup opening); garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel). -->
+  <defs>
+    <clipPath id="canchanchara-surface-clip">
+      <path d="M44 0 H84 V37.4 H44 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-body" d="M38 36 C36 48 26 58 26 78 C26 104 44 118 64 118 C84 118 102 104 102 78 C102 58 92 48 90 36 Z" fill="#C46A3A" stroke="#8A3F1E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M34 64 C30 74 32 92 40 102" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+  <path d="M33 60 C50 64 78 64 95 60" fill="none" stroke="#F4ECD8" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#F4ECD8"><circle cx="44" cy="72" r="2.5"/><circle cx="56" cy="74" r="2.5"/><circle cx="68" cy="74" r="2.5"/><circle cx="80" cy="72" r="2.5"/></g>
+  <ellipse id="glass-rim" cx="64" cy="36" rx="26" ry="4" fill="#8A3F1E" stroke="#8A3F1E" stroke-width="3"/>
+  <ellipse id="liquid" cx="64" cy="36.5" rx="23" ry="2.5" fill="#E8D49A"/>
+  <g id="ice">
+    <g clip-path="url(#canchanchara-surface-clip)">
+      <g transform="translate(54 42.5) rotate(14) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.8" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(72 43) rotate(-10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.8" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(86 34) rotate(14) scale(0.85)">
+      <circle r="11" fill="#5E8F1F"/>
+      <circle r="9.6" fill="#F3F7D9"/>
+      <circle r="8.4" fill="#A8D45A"/>
+      <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#F3F7D9" stroke-width="1.1" stroke-linecap="round"/>
+      <circle r="1.4" fill="#F3F7D9"/>
+      <circle r="11" fill="none" stroke="#3F6B12" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

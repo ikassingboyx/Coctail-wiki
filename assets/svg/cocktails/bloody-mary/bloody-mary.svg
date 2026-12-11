@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Bloody Mary">
+  <title>Bloody Mary</title>
+  <!-- Built from templates/glasses/highball. Vodka, tomato juice, lemon, Worcestershire, Tabasco, celery salt, pepper stirred and strained over fresh ice: opaque tomato red with pepper specks, overlapping cubes (templates/garnishes/ice-cube); garnish: celery stalk standing in the drink (templates/garnishes/celery-stalk; the part under the surface is veiled, the part above the rim is clipped) and a lemon wedge slit onto the rim (templates/garnishes/lemon-wedge). -->
+  <defs>
+    <clipPath id="bloody-mary-clip">
+      <path d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z"/>
+    </clipPath>
+    <clipPath id="bloody-mary-above-rim">
+      <rect x="0" y="0" width="128" height="28"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#bloody-mary-clip)">
+    <rect id="liquid" x="0" y="38" width="128" height="68" fill="#B42A1E"/>
+    <rect id="liquid-surface" x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="pepper-specks" fill="#2A1408" opacity="0.8"><circle cx="48" cy="44" r="0.6"/><circle cx="72" cy="52" r="0.5"/><circle cx="82" cy="66" r="0.6"/><circle cx="56" cy="78" r="0.5"/><circle cx="76" cy="92" r="0.5"/></g>
+    <g id="ice">
+      <g transform="translate(57 46) rotate(10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(74 47) rotate(-6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(65 59) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.44" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(53 72) rotate(5) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(75 73) rotate(11) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(63 85) rotate(7) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.51" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(53 96) rotate(-9) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(75 97) rotate(4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+    <g id="garnish-in-glass">
+      <g transform="translate(54 44) rotate(-8) scale(1.15)">
+        <path d="M-3 25 C-3.6 10 -2.6 -6 -1.8 -17 H1.8 C2.6 -6 3.6 10 3 25 Z" fill="#B8D884" stroke="#5E8A2E" stroke-width="1" stroke-linejoin="round"/>
+        <path d="M-1 24 C-1.4 10 -0.8 -4 -0.4 -16 M1.2 24 C1.4 10 1 -4 0.6 -16" fill="none" stroke="#8DB85A" stroke-width="0.7"/>
+        <g fill="#5FA83A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"><path d="M-1 -17 C-4 -20 -5 -23 -3 -25 C-2 -22 -1 -20 -1 -17 Z"/><path d="M1 -18 C4 -21 5 -24 3 -26 C2 -23 1 -21 1 -18 Z"/><path d="M0 -20 C-1.7999999999999998 -23 -2.4 -26 -1.2 -28 C-0.6 -25 0 -23 0 -20 Z"/><path d="M0.5 -21 C2.9000000000000004 -24 3.7 -27 2.1 -29 C1.3 -26 0.5 -24 0.5 -21 Z"/></g>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="39" width="128" height="67" fill="#B42A1E" opacity="0.35"/>
+    <path id="glass-highlight" d="M47 35 H52 V104 H48 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="celery-above-rim" clip-path="url(#bloody-mary-above-rim)">
+    <g transform="translate(54 44) rotate(-8) scale(1.15)">
+      <path d="M-3 25 C-3.6 10 -2.6 -6 -1.8 -17 H1.8 C2.6 -6 3.6 10 3 25 Z" fill="#B8D884" stroke="#5E8A2E" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M-1 24 C-1.4 10 -0.8 -4 -0.4 -16 M1.2 24 C1.4 10 1 -4 0.6 -16" fill="none" stroke="#8DB85A" stroke-width="0.7"/>
+      <g fill="#5FA83A" stroke="#2F6B22" stroke-width="0.6" stroke-linejoin="round"><path d="M-1 -17 C-4 -20 -5 -23 -3 -25 C-2 -22 -1 -20 -1 -17 Z"/><path d="M1 -18 C4 -21 5 -24 3 -26 C2 -23 1 -21 1 -18 Z"/><path d="M0 -20 C-1.7999999999999998 -23 -2.4 -26 -1.2 -28 C-0.6 -25 0 -23 0 -20 Z"/><path d="M0.5 -21 C2.9000000000000004 -24 3.7 -27 2.1 -29 C1.3 -26 0.5 -24 0.5 -21 Z"/></g>
+    </g>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(86 32) rotate(25)">
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="#E8C21A"/>
+      <path d="M0 0 L-9.01 -7.30 A11.6 11.6 0 0 1 9.01 -7.30 Z" fill="#FFF8D6"/>
+      <path d="M0 0 L-8.00 -6.95 A10.6 10.6 0 0 1 8.00 -6.95 Z" fill="#F6E36A"/>
+      <path d="M0 0 L-4.54 -8.91 M0 0 L0.00 -10.00 M0 0 L4.54 -8.91" stroke="#FFF8D6" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0 0 L-10.65 -7.46 A13 13 0 0 1 10.65 -7.46 Z" fill="none" stroke="#A88A00" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.3 106 H85.7" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

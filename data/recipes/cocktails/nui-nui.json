@@ -1,0 +1,53 @@
+{
+  "id": "e3b59c6b-a3b9-5051-9dd5-24ccfc689f60",
+  "name": "Nui Nui",
+  "slug": "nui-nui",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cinnamon Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Vanilla Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Allspice Dram",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a highball glass filled with crushed ice.",
+    "Garnish with a long orange zest."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "spiced",
+    "don-the-beachcomber",
+    "vintage",
+    "shaken"
+  ]
+}

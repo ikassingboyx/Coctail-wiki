@@ -1,0 +1,40 @@
+{
+  "id": "f81281ee-5043-59b9-87ca-13ecca2f92a2",
+  "name": "Canchánchara",
+  "slug": "canchanchara",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Clay cup",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Honey",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Water",
+      "amount": "50 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add the honey, lime juice and water to a clay cup and stir until the honey dissolves.",
+    "Fill the cup with cracked ice and add the white rum.",
+    "Stir vigorously.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "cuban",
+    "rum",
+    "honey",
+    "traditional",
+    "iba"
+  ]
+}

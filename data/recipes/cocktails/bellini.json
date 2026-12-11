@@ -1,0 +1,31 @@
+{
+  "id": "71547846-cbc0-5f1f-870d-e1989ebb887c",
+  "name": "Bellini",
+  "slug": "bellini",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "White Peach Purée",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Pour the white peach purée into a flute.",
+    "Top slowly with the prosecco and stir gently."
+  ],
+  "tags": [
+    "sparkling",
+    "peach",
+    "italian",
+    "brunch",
+    "harrys-bar",
+    "iba"
+  ]
+}
