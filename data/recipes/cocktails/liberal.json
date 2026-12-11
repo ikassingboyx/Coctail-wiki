@@ -1,0 +1,41 @@
+{
+  "id": "a2385e04-8b91-5ef1-a4b6-6e3817ab5d88",
+  "name": "Liberal",
+  "slug": "liberal",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Amer Picon",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "stirred",
+    "amer-picon",
+    "vintage",
+    "manhattan-style"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "35628a7a-2802-5d96-8c7e-3b12e719e3d0",
+  "name": "Mr. Bali Hai",
+  "slug": "mr-bali-hai",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Tiki mug",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dark Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a tiki mug filled with crushed ice.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "coffee",
+    "pineapple",
+    "vintage"
+  ]
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pornstar Martini">
+  <title>Pornstar Martini</title>
+  <!-- Built from templates/glasses/coupe. Shaken vanilla vodka, passion fruit liqueur, passion fruit purée, lime, vanilla syrup, double strained: hazy golden passion-fruit yellow with a pale froth and black seeds; garnish: half passion fruit floating on the drink, cut side up (templates/garnishes/passion-fruit-half). The prosecco shot on the side is not drawn. -->
+  <defs>
+    <clipPath id="pornstar-martini-clip">
+      <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <ellipse cx="64" cy="88" rx="4.5" ry="3" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2"/>
+  </g>
+  <path id="glass-bowl" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#pornstar-martini-clip)">
+    <rect id="liquid" x="0" y="42" width="128" height="86" fill="#F4BC40"/>
+    <rect id="liquid-surface" x="0" y="42" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="passion-fruit-seeds" fill="#2A1A0E" opacity="0.8"><ellipse cx="46" cy="48" rx="0.8" ry="0.6"/><ellipse cx="60" cy="52" rx="0.8" ry="0.6"/><ellipse cx="84" cy="48" rx="0.8" ry="0.6"/></g>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="42" width="128" height="2.5" fill="#FAE0A0"/>
+    <g id="garnish-in-glass">
+      <g transform="translate(72 41) rotate(6) scale(0.85)">
+        <path d="M-10 0 C-10 7 -5 11 0 11 C5 11 10 7 10 0 Z" fill="#5A2448" stroke="#341228" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M-7 4 C-5 5 -3 4 -1 5.4 M2 6.4 C4 5.6 6 6.4 7.4 4.6" fill="none" stroke="#7A3A64" stroke-width="0.8" stroke-linecap="round"/>
+        <ellipse rx="10" ry="3.6" fill="#F7EAD0" stroke="#341228" stroke-width="1"/>
+        <ellipse rx="8.4" ry="2.8" fill="#F2AE24"/>
+        <g fill="#1E120A"><ellipse cx="-4.5" cy="-0.6" rx="0.7" ry="0.5" /><ellipse cx="-2" cy="0.8" rx="0.7" ry="0.5" /><ellipse cx="0.6" cy="-1" rx="0.7" ry="0.5" /><ellipse cx="3" cy="0.6" rx="0.7" ry="0.5" /><ellipse cx="5" cy="-0.4" rx="0.7" ry="0.5" /><ellipse cx="-0.8" cy="1.6" rx="0.7" ry="0.5" /><ellipse cx="1.8" cy="-1.8" rx="0.7" ry="0.5" /><ellipse cx="-3.4" cy="-1.8" rx="0.7" ry="0.5" /></g>
+      </g>
+    </g>
+    <path id="glass-highlight" d="M30 42 C32 52 40 59 50 62 L51 59 C43 56 37 50 36 42 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

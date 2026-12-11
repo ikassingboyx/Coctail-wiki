@@ -1,0 +1,37 @@
+{
+  "id": "9061bbe4-8160-5da3-b7ca-fc74174e4033",
+  "name": "Porto Flip",
+  "slug": "porto-flip",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Tawny Port",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Egg Yolk",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass.",
+    "Dust with grated nutmeg."
+  ],
+  "tags": [
+    "classic",
+    "port",
+    "flip",
+    "egg",
+    "after-dinner",
+    "iba"
+  ]
+}

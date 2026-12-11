@@ -1,0 +1,44 @@
+{
+  "id": "bfc16e00-dc4e-5022-94a2-7c6cb680dfd6",
+  "name": "VE.N.TO",
+  "slug": "ve-n-to",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Small tumbler",
+  "garnish": "Lemon zest and grapes",
+  "ingredients": [
+    {
+      "name": "Grappa",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Chamomile Cordial",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a small tumbler filled with ice.",
+    "Garnish with a lemon zest and grapes."
+  ],
+  "tags": [
+    "modern-classic",
+    "grappa",
+    "chamomile",
+    "italian",
+    "iba"
+  ]
+}

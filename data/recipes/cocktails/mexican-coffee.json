@@ -1,0 +1,38 @@
+{
+  "id": "e3d3e4f0-f5b1-517a-a48c-80cab6698c2b",
+  "name": "Mexican Coffee",
+  "slug": "mexican-coffee",
+  "difficulty": "easy",
+  "preparationMethod": "layer",
+  "glassware": "Irish coffee glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Hot Coffee",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Tequila Reposado",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Warm the glass with boiling water and discard.",
+    "Pour in the hot coffee, tequila and coffee liqueur and stir.",
+    "Slowly float the lightly whipped cream on top over the back of a spoon."
+  ],
+  "tags": [
+    "hot",
+    "coffee",
+    "tequila",
+    "after-dinner"
+  ]
+}

@@ -16,7 +16,7 @@
   <rect x="57" y="36" width="14" height="13" rx="2" fill="#FFFFFF" stroke="#8A99A8" stroke-width="2.5"/>
   <rect x="61" y="30" width="6" height="7" rx="1.5" fill="#FFFFFF" stroke="#8A99A8" stroke-width="2"/>
   <rect id="label" x="50" y="80" width="28" height="28" rx="3" fill="#FFFFFF" stroke="#E2902E" stroke-width="1.5"/>
-  <text id="label-name" x="64" y="89.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7" fill="#1F2933">Orange</text>
-  <text x="64" y="99.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7" fill="#1F2933">Flower</text>
-  <text x="64" y="108.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="5.5" letter-spacing="0.8" fill="#52606D">WATER</text>
+  <text id="label-name" x="64" y="88.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7" fill="#1F2933">Orange</text>
+  <text x="64" y="96.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="7" fill="#1F2933">Flower</text>
+  <text x="64" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="5.5" letter-spacing="0.8" fill="#52606D">WATER</text>
 </svg>

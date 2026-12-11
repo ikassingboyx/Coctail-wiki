@@ -1,0 +1,41 @@
+{
+  "id": "0c1d3854-48b0-553e-ad09-177d5b0acacc",
+  "name": "Floradora",
+  "slug": "floradora",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wheel and raspberries",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Raspberry Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the gin, lime juice and raspberry syrup.",
+    "Top with the ginger beer and stir gently.",
+    "Garnish with a lime wheel and raspberries."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "raspberry",
+    "ginger",
+    "highball",
+    "vintage"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "1bfb07e5-ecfd-5bd2-85ec-9282aac16aa0",
+  "name": "Ramos Fizz",
+  "slug": "ramos-fizz",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    },
+    {
+      "name": "Orange Flower Water",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Vanilla Extract",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the soda water to a shaker without ice and dry shake.",
+    "Add ice and shake hard for about a minute.",
+    "Strain into a highball glass.",
+    "Top with the soda water until the foam rises up out of the glass."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "fizz",
+    "creamy",
+    "new-orleans",
+    "iba"
+  ]
+}

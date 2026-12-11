@@ -1,0 +1,45 @@
+{
+  "id": "f98fb491-e652-52d4-ba57-402d42a6a6bb",
+  "name": "Spicy Fifty",
+  "slug": "spicy-fifty",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Red chili slice",
+  "ingredients": [
+    {
+      "name": "Vanilla Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Elderflower Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Red Chili Pepper",
+      "amount": "2 thin slices"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with a red chili slice."
+  ],
+  "tags": [
+    "modern-classic",
+    "vodka",
+    "spicy",
+    "elderflower",
+    "salvatore-calabrese",
+    "iba"
+  ]
+}

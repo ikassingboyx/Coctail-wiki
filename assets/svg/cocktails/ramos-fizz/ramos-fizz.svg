@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Ramos Fizz">
+  <title>Ramos Fizz</title>
+  <!-- Built from templates/glasses/highball. Gin, lime, lemon, sugar, cream, egg white, orange flower water and vanilla, dry-shaken then shaken, no ice in the glass, topped with soda: opaque creamy ivory with a tall stiff white foam rising out of the glass. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="ramos-fizz-clip">
+      <path d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#ramos-fizz-clip)">
+    <rect id="liquid" x="0" y="30" width="128" height="76" fill="#F2EEDC"/>
+    <rect id="liquid-surface" x="0" y="30" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="52" cy="64" r="0.8"/><circle cx="74" cy="76" r="0.7"/><circle cx="60" cy="90" r="0.8"/><circle cx="70" cy="102" r="0.7"/></g>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="30" width="128" height="14" fill="#FBF8EC"/>
+    <path id="glass-highlight" d="M47 35 H52 V104 H48 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="fizz-head">
+    <path d="M40.8 28.5 C46 16 82 16 87.2 28.5 Z" fill="#FBF8EC" stroke="#DCD5BC" stroke-width="1" stroke-linejoin="round"/>
+    <g fill="none" stroke="#DCD5BC" stroke-width="0.6"><circle cx="54" cy="24" r="0.9"/><circle cx="66" cy="21" r="0.8"/><circle cx="76" cy="24.5" r="0.9"/></g>
+  </g>
+  <path id="glass-outline" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.3 106 H85.7" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

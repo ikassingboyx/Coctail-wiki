@@ -1,0 +1,40 @@
+{
+  "id": "34fe3c0f-db4e-5f07-b3f0-14fed71e0dd9",
+  "name": "Agavoni",
+  "slug": "agavoni",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Grapefruit zest",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a grapefruit zest."
+  ],
+  "tags": [
+    "modern-classic",
+    "tequila",
+    "negroni",
+    "bitter",
+    "equal-parts"
+  ]
+}

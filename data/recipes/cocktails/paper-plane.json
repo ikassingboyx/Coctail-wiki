@@ -1,0 +1,40 @@
+{
+  "id": "83a4d81d-1ecb-5f45-a255-c4eaf622fd81",
+  "name": "Paper Plane",
+  "slug": "paper-plane",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Amaro Nonino",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "modern-classic",
+    "bourbon",
+    "amaro",
+    "equal-parts",
+    "sam-ross",
+    "iba"
+  ]
+}

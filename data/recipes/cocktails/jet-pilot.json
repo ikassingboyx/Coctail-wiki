@@ -1,0 +1,61 @@
+{
+  "id": "9dfa96e6-d491-544a-b47f-6f12c785de53",
+  "name": "Jet Pilot",
+  "slug": "jet-pilot",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Jamaican Rum",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Gold Rum",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Demerara Rum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cinnamon Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "6 drops"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake hard for about 10 seconds.",
+    "Strain into a double old fashioned glass filled with crushed ice.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "cinnamon",
+    "don-the-beachcomber",
+    "strong",
+    "vintage"
+  ]
+}

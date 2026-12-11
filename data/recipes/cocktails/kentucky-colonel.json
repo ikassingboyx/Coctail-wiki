@@ -1,0 +1,33 @@
+{
+  "id": "ca5cae06-c69f-561c-9e93-e490c581cbba",
+  "name": "Kentucky Colonel",
+  "slug": "kentucky-colonel",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "bourbon",
+    "benedictine",
+    "stirred",
+    "two-ingredient",
+    "vintage"
+  ]
+}

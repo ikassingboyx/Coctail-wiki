@@ -1,0 +1,40 @@
+{
+  "id": "23cd3cb8-d898-5178-b498-df129da03e5f",
+  "name": "Gin Basil Smash",
+  "slug": "gin-basil-smash",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Old Fashioned",
+  "garnish": "Basil sprig",
+  "ingredients": [
+    {
+      "name": "Basil",
+      "amount": "10 leaves"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "20 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the basil with the lemon juice in a shaker.",
+    "Add the gin, sugar syrup and ice and shake hard.",
+    "Double strain into an old fashioned glass over fresh ice.",
+    "Garnish with a basil sprig."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "basil",
+    "herbal",
+    "joerg-meyer"
+  ]
+}

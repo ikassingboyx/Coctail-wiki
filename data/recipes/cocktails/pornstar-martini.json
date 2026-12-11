@@ -1,0 +1,45 @@
+{
+  "id": "bfe0e7f2-1557-5856-95e3-01f0efa0f660",
+  "name": "Pornstar Martini",
+  "slug": "pornstar-martini",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Half passion fruit, with a shot of prosecco on the side",
+  "ingredients": [
+    {
+      "name": "Vanilla Vodka",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Passion Fruit Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Passion Fruit Purée",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Vanilla Syrup",
+      "amount": "10 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard for about 10 seconds.",
+    "Double strain into a chilled coupe.",
+    "Garnish with half a passion fruit and serve a shot of prosecco on the side."
+  ],
+  "tags": [
+    "modern-classic",
+    "vodka",
+    "passion-fruit",
+    "vanilla",
+    "douglas-ankrah",
+    "iba"
+  ]
+}

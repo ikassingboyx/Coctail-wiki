@@ -1,0 +1,36 @@
+{
+  "id": "dd32cd98-0cab-5234-99bb-2c5e3ef392c7",
+  "name": "Port Sangaree",
+  "slug": "port-sangaree",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Tawny Port",
+      "amount": "75 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the tawny port, sugar syrup and water.",
+    "Stir well.",
+    "Dust with grated nutmeg."
+  ],
+  "tags": [
+    "classic",
+    "port",
+    "low-abv",
+    "jerry-thomas",
+    "vintage"
+  ]
+}

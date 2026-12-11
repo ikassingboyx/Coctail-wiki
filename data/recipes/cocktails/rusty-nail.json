@@ -1,0 +1,33 @@
+{
+  "id": "329e35b0-cde9-5a76-a7c5-654c7d75d413",
+  "name": "Rusty Nail",
+  "slug": "rusty-nail",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Drambuie",
+      "amount": "25 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the Scotch and Drambuie.",
+    "Stir gently.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "scotch",
+    "drambuie",
+    "after-dinner",
+    "two-ingredient",
+    "iba"
+  ]
+}

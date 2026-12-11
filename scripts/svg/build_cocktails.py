@@ -2431,7 +2431,52 @@ def batch40():
           layers=bubbles([(46, 44, 1), (82, 46, 0.9), (64, 66, 0.8), (52, 58, 0.8), (77, 60, 1)]))
 
 
-BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling, 'moscow-mule': batch_moscow_mule, 'batch17': batch17, 'batch18': batch18, 'batch19': batch19, 'batch20': batch20, 'batch21': batch21, 'batch22': batch22, 'batch23': batch23, 'batch24': batch24, 'batch25': batch25, 'batch26': batch26, 'batch27': batch27, 'batch28': batch28, 'batch29': batch29, 'batch30': batch30, 'batch31': batch31, 'batch32': batch32, 'batch33': batch33, 'batch34': batch34, 'batch35': batch35, 'batch36': batch36, 'batch37': batch37, 'batch38': batch38, 'batch39': batch39, 'batch40': batch40}
+def batch41():
+    """The last ten drinks from data/recipes/allrec.json, added 2026-12-11 (recipes posted through the admin API)."""
+    basil = place('mint-sprig', 92, 50, 14, 0.55).replace('#3FA34D', '#3E9A3A').replace('#23692E', '#246B20').replace('#4E7F2A', '#4A7A24')
+    build('gin-basil-smash', 'Gin Basil Smash', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Basil muddled with lemon, shaken with gin and sugar, double strained over fresh ice: hazy bright basil green, overlapping cubes (templates/garnishes/ice-cube); garnish: basil sprig on the rim (templates/garnishes/mint-sprig recoloured to basil green, drink-specific).',
+          '#B4D46E', froth=('#D6E8A8', 2), ice=cubes(OF_ICE), front=basil)
+    build('illegal', 'Illegal', 'cocktail-glass',
+          f'Built from {CG}. Shaken mezcal, Jamaican rum, falernum, maraschino, lime, sugar: hazy pale straw-lime with thin shaken froth. Recipe has no garnish.',
+          '#E8DCA0', froth=('#F4EED0', 2))
+    build('paper-plane', 'Paper Plane', 'cocktail-glass',
+          f'Built from {CG}. Shaken bourbon, Amaro Nonino, Aperol, lemon in equal parts: hazy amber-orange with thin shaken froth. Recipe has no garnish.',
+          '#E2864A', froth=('#F2C09A', 2))
+    build('planter-s-punch', "Planter's Punch", 'old-fashioned',
+          'Built from templates/glasses/old-fashioned (tumbler). Jamaican rum, lime and sugar cane juice stirred over ice: hazy golden amber, overlapping cubes (templates/garnishes/ice-cube); garnish: orange half-slice slit onto the rim (templates/garnishes/orange-half-slice) and a cherry beside it (templates/garnishes/maraschino-cherry).',
+          '#D49A48', ice=cubes(OF_ICE), rim=place('orange-half-slice', 94, 57, 180, 0.95),
+          front=place('maraschino-cherry', 86, 52, -12, 0.75))
+    build('pornstar-martini', 'Pornstar Martini', 'coupe',
+          'Built from templates/glasses/coupe. Shaken vanilla vodka, passion fruit liqueur, passion fruit purée, lime, vanilla syrup, double strained: hazy golden passion-fruit yellow with a pale froth and black seeds; garnish: half passion fruit floating on the drink, cut side up (templates/garnishes/passion-fruit-half). The prosecco shot on the side is not drawn.',
+          '#F4BC40', froth=('#FAE0A0', 2.5), in_glass=place('passion-fruit-half', 72, 41, 6, 0.85),
+          layers='<g id="passion-fruit-seeds" fill="#2A1A0E" opacity="0.8"><ellipse cx="46" cy="48" rx="0.8" ry="0.6"/><ellipse cx="60" cy="52" rx="0.8" ry="0.6"/><ellipse cx="84" cy="48" rx="0.8" ry="0.6"/></g>')
+    build('porto-flip', 'Porto Flip', 'cocktail-glass',
+          f'Built from {CG}. Shaken brandy, tawny port and egg yolk: creamy opaque dusty rose-brown with a thick froth; garnish: grated nutmeg on the froth (templates/garnishes/nutmeg-dust).',
+          '#A85A48', y=31, froth=('#D8A898', 4), front=place('nutmeg-dust', 64, 33, 0, 1.0))
+    head = ('<g id="fizz-head">\n'
+            '  <path d="M40.8 28.5 C46 16 82 16 87.2 28.5 Z" fill="#FBF8EC" stroke="#DCD5BC" stroke-width="1" stroke-linejoin="round"/>\n'
+            '  <g fill="none" stroke="#DCD5BC" stroke-width="0.6"><circle cx="54" cy="24" r="0.9"/><circle cx="66" cy="21" r="0.8"/><circle cx="76" cy="24.5" r="0.9"/></g>\n'
+            '</g>')
+    build('ramos-fizz', 'Ramos Fizz', 'highball',
+          'Built from templates/glasses/highball. Gin, lime, lemon, sugar, cream, egg white, orange flower water and vanilla, dry-shaken then shaken, no ice in the glass, topped with soda: opaque creamy ivory with a tall stiff white foam rising out of the glass. Recipe has no garnish.',
+          '#F2EEDC', y=30, froth=('#FBF8EC', 14), above_rim=head,
+          layers=bubbles([(52, 64, 0.8), (74, 76, 0.7), (60, 90, 0.8), (70, 102, 0.7)]))
+    build('rusty-nail', 'Rusty Nail', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Scotch and Drambuie over ice: clear deep honey amber, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#C07A30', ice=cubes(OF_ICE), front=place('lemon-twist', 91, 64, 0, 0.85))
+    chili = place('jalapeno-slice', 100, 27, 20, 1.25).replace('#3E7A22', '#C8281E').replace('#244E12', '#7E1410').replace('#B9D98C', '#F4B8A0').replace('#CFE3B0', '#F8D0BC').replace('#E9F2D6', '#FCE4D8')
+    build('spicy-fifty', 'Spicy Fifty', 'cocktail-glass',
+          f'Built from {CG}. Shaken vanilla vodka, elderflower, lime, honey, a little red chili, double strained: hazy pale gold with thin shaken froth and a few red chili flecks; garnish: red chili slice on the rim (templates/garnishes/jalapeno-slice recoloured red, drink-specific).',
+          '#ECE2AE', froth=('#F6F0D4', 2), front=chili,
+          layers='<g id="chili-flecks" fill="#C8281E" opacity="0.7"><circle cx="52" cy="40" r="0.6"/><circle cx="72" cy="46" r="0.5"/><circle cx="62" cy="54" r="0.5"/></g>')
+    grapes = place('green-grape', 84, 54, 10, 0.95) + '\n' + place('green-grape', 90, 57, -20, 0.9)
+    build('ve-n-to', 'VE.N.TO', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned (small tumbler). Shaken grappa, lemon, honey, chamomile cordial and egg white, strained over ice: hazy pale chamomile gold with a thin white froth over the cubes (templates/garnishes/ice-cube); garnish: lemon zest draped over the rim (templates/garnishes/lemon-zest) and green grapes on the rim (templates/garnishes/green-grape).',
+          '#F0E2A8', froth=('#FAF4DC', 3), ice=cubes(OF_ICE), front=place('lemon-zest', 92, 56, -30) + '\n' + grapes)
+
+
+BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling, 'moscow-mule': batch_moscow_mule, 'batch17': batch17, 'batch18': batch18, 'batch19': batch19, 'batch20': batch20, 'batch21': batch21, 'batch22': batch22, 'batch23': batch23, 'batch24': batch24, 'batch25': batch25, 'batch26': batch26, 'batch27': batch27, 'batch28': batch28, 'batch29': batch29, 'batch30': batch30, 'batch31': batch31, 'batch32': batch32, 'batch33': batch33, 'batch34': batch34, 'batch35': batch35, 'batch36': batch36, 'batch37': batch37, 'batch38': batch38, 'batch39': batch39, 'batch40': batch40, 'batch41': batch41}
 
 if __name__ == '__main__':
     make_templates()

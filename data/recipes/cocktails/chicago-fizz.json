@@ -1,0 +1,49 @@
+{
+  "id": "bedfe77f-9785-52e3-8d25-feb9e2337011",
+  "name": "Chicago Fizz",
+  "slug": "chicago-fizz",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Fizz glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Tawny Port",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the soda water to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a fizz glass.",
+    "Top with the soda water."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "port",
+    "fizz",
+    "egg-white",
+    "vintage"
+  ]
+}
