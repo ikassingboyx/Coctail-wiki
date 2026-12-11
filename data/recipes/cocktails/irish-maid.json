@@ -1,0 +1,45 @@
+{
+  "id": "581292eb-8ff9-5384-8018-78e8571ed0a9",
+  "name": "Irish Maid",
+  "slug": "irish-maid",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Cucumber wheel",
+  "ingredients": [
+    {
+      "name": "Cucumber",
+      "amount": "2 slices"
+    },
+    {
+      "name": "Irish Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "St-Germain",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the cucumber in a shaker.",
+    "Add the Irish whiskey, St-Germain, lemon juice and sugar syrup.",
+    "Add ice and shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a cucumber wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "irish-whiskey",
+    "floral",
+    "refreshing",
+    "sour"
+  ]
+}

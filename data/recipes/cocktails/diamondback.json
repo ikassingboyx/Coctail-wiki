@@ -1,0 +1,37 @@
+{
+  "id": "51a26b96-99f0-5807-b59b-8dc5b8ee6321",
+  "name": "Diamondback",
+  "slug": "diamondback",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Calvados",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "spirit-forward",
+    "whiskey",
+    "rye",
+    "herbal",
+    "stirred"
+  ]
+}

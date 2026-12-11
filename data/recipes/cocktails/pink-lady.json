@@ -1,0 +1,45 @@
+{
+  "id": "3fdd738e-5344-5ab2-b175-bbc824a2054c",
+  "name": "Pink Lady",
+  "slug": "pink-lady",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Calvados",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice.",
+    "Dry shake hard for about 15 seconds to froth the egg white.",
+    "Add ice and shake again until well chilled.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "sour",
+    "gin",
+    "egg-white",
+    "fruity"
+  ]
+}

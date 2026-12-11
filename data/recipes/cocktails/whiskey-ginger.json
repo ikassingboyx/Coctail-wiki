@@ -1,0 +1,31 @@
+{
+  "id": "b0053661-620e-58cc-ac23-0c1dd197a410",
+  "name": "Whiskey Ginger",
+  "slug": "whiskey-ginger",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Ginger Ale",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the Irish whiskey.",
+    "Top up with ginger ale and stir lightly.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "classic",
+    "irish-whiskey",
+    "highball",
+    "2-ingredients"
+  ]
+}

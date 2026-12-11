@@ -1,0 +1,39 @@
+{
+  "id": "ace11c83-ee3f-54b6-b3ff-d63c6db22757",
+  "name": "Coconut Margarita",
+  "slug": "coconut-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "45 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "tequila",
+    "margarita",
+    "tropical",
+    "creamy"
+  ]
+}

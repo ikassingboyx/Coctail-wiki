@@ -1,0 +1,32 @@
+{
+  "id": "217f90a8-0a59-5f11-a638-ffbef0e6745c",
+  "name": "Pink Gin",
+  "slug": "pink-gin",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "4 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "spirit-forward",
+    "2-ingredients",
+    "stirred"
+  ]
+}

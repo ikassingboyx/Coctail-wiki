@@ -1,0 +1,49 @@
+{
+  "id": "b6a5b3c8-a3b1-5d49-8f40-269ba17e410f",
+  "name": "Fish House Punch",
+  "slug": "fish-house-punch",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Gold Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Peach Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "classic",
+    "punch",
+    "rum",
+    "cognac",
+    "fruity",
+    "philadelphia"
+  ]
+}

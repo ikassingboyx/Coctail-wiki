@@ -1,0 +1,40 @@
+{
+  "id": "92b540dd-c248-501b-b7b4-e0737a5441c9",
+  "name": "Vodka Collins",
+  "slug": "vodka-collins",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the vodka, lemon juice and sugar syrup and stir.",
+    "Top up with soda water.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "classic",
+    "vodka",
+    "collins",
+    "highball",
+    "refreshing"
+  ]
+}

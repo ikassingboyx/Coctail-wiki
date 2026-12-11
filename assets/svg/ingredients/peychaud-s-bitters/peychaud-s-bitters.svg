@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Peychaud's Bitters">
+  <title>Peychaud's Bitters</title>
+  <defs>
+    <clipPath id="peychaud-s-bitters-clip">
+      <path d="M59 20 H69 V46 C69 52 82 52 82 60 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V60 C46 52 59 52 59 46 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall long-necked bitters bottle, bright red bitters, red screw cap, wrap-around white label -->
+  <path d="M59 20 H69 V46 C69 52 82 52 82 60 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V60 C46 52 59 52 59 46 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#peychaud-s-bitters-clip)">
+    <rect x="0" y="54" width="128" height="70" fill="#C8102E"/>
+    <rect x="0" y="54" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="50" y="60" width="3.5" height="52" rx="1.75" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M59 20 H69 V46 C69 52 82 52 82 60 V116 C82 118.5 80.5 120 78 120 H50 C47.5 120 46 118.5 46 116 V60 C46 52 59 52 59 46 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Neck ring -->
+  <rect x="58" y="24" width="12" height="4" rx="1.5" fill="#EEF7FB" stroke="#6E98AE" stroke-width="1.5"/>
+  <!-- Red screw cap -->
+  <rect x="56.5" y="6" width="15" height="15" rx="2.5" fill="#C8102E" stroke="#8A0B20" stroke-width="2.5"/>
+  <path d="M60 9 V18 M64 9 V18 M68 9 V18" stroke="#8A0B20" stroke-width="1" stroke-linecap="round"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="70" width="40" height="38" rx="2" fill="#FFFFFF" stroke="#8A0B20" stroke-width="1.5"/>
+  <path d="M47 74 H81 M47 104 H81" stroke="#C8102E" stroke-width="1"/>
+  <text x="64" y="87" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.2" fill="#1F2933">Peychaud's</text>
+  <text x="64" y="96" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.2" fill="#1F2933">Bitters</text>
+</svg>

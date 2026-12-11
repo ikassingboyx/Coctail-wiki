@@ -1,0 +1,36 @@
+{
+  "id": "5a3020eb-1002-5bbc-a96b-b0052cc8bdae",
+  "name": "Madras",
+  "slug": "madras",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the vodka and cranberry juice and stir.",
+    "Top with the orange juice.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "classic",
+    "vodka",
+    "fruity",
+    "highball",
+    "3-ingredients"
+  ]
+}

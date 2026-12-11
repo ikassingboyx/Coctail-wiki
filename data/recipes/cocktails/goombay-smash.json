@@ -1,0 +1,43 @@
+{
+  "id": "1c9208bf-469d-53ed-8c8d-fff37b7a9c4d",
+  "name": "Goombay Smash",
+  "slug": "goombay-smash",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coconut Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a hurricane glass over fresh ice.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tropical",
+    "rum",
+    "bahamas",
+    "fruity"
+  ]
+}

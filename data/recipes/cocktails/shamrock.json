@@ -1,0 +1,38 @@
+{
+  "id": "3db2fb29-7388-5cb4-ab80-606dee59589b",
+  "name": "Shamrock",
+  "slug": "shamrock",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Green Chartreuse",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Green Crème de Menthe",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well until chilled.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "irish-whiskey",
+    "savoy",
+    "herbal"
+  ]
+}

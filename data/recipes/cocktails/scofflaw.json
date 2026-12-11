@@ -1,0 +1,43 @@
+{
+  "id": "a9e66bbf-4bbb-5dbb-93e3-a0f1466d1b2e",
+  "name": "Scofflaw",
+  "slug": "scofflaw",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "prohibition",
+    "sour"
+  ]
+}

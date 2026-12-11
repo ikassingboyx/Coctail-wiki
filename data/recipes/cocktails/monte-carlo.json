@@ -1,0 +1,35 @@
+{
+  "id": "5fe32544-090f-53df-bc26-0cac0c081daa",
+  "name": "Monte Carlo",
+  "slug": "monte-carlo",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "herbal",
+    "stirred"
+  ]
+}

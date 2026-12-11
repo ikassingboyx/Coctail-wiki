@@ -1,0 +1,44 @@
+{
+  "id": "b6f7af9f-048d-5cbd-9a60-3785c52731aa",
+  "name": "Whiskey Daisy",
+  "slug": "whiskey-daisy",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Add the bourbon, lemon juice, Cointreau and sugar syrup to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Top with a splash of soda water.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "bourbon",
+    "sour",
+    "daisy"
+  ]
+}

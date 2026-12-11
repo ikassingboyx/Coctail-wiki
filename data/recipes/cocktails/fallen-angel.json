@@ -1,0 +1,39 @@
+{
+  "id": "3ab04558-c480-514b-a398-19b577e336f8",
+  "name": "Fallen Angel",
+  "slug": "fallen-angel",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "White Crème de Menthe",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "savoy",
+    "minty",
+    "sour"
+  ]
+}

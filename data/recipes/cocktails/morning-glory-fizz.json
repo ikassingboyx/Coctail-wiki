@@ -1,0 +1,50 @@
+{
+  "id": "068976cf-ecde-5498-b5a5-1b254c4e61cd",
+  "name": "Morning Glory Fizz",
+  "slug": "morning-glory-fizz",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add everything except the soda water to a shaker without ice.",
+    "Dry shake hard to froth the egg white.",
+    "Add ice and shake again until well chilled.",
+    "Strain into a chilled highball glass without ice.",
+    "Top up with soda water."
+  ],
+  "tags": [
+    "classic",
+    "fizz",
+    "whiskey",
+    "scotch",
+    "egg-white",
+    "brunch"
+  ]
+}

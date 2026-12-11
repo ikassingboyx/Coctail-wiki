@@ -1,0 +1,44 @@
+{
+  "id": "1512aa19-c58a-5835-a2c5-1dbc7b0cb82f",
+  "name": "Greenpoint",
+  "slug": "greenpoint",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "rye",
+    "herbal",
+    "spirit-forward",
+    "stirred"
+  ]
+}

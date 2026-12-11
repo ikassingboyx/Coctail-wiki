@@ -1,0 +1,39 @@
+{
+  "id": "849a0936-6837-5aef-9f34-87616154908e",
+  "name": "Fancy Free",
+  "slug": "fancy-free",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "bourbon",
+    "old-fashioned",
+    "stirred"
+  ]
+}

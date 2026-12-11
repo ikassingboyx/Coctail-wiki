@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Seventh Heaven">
+  <title>Seventh Heaven</title>
+  <!-- Built from templates/glasses/cocktail-glass. Shaken gin, maraschino, grapefruit: hazy pale blush with thin shaken froth; garnish: single mint leaf floating on the drink (templates/garnishes/mint-leaf). -->
+  <defs>
+    <clipPath id="seventh-heaven-clip">
+      <path d="M24 24 H104 C102 46 82 64 67 72 H61 C46 64 26 46 24 24 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="26" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="71" width="4" height="43" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M24 24 H104 C102 46 82 64 67 72 H61 C46 64 26 46 24 24 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#seventh-heaven-clip)">
+    <rect id="liquid" x="0" y="32" width="128" height="96" fill="#F0DCC8"/>
+    <rect id="liquid-surface" x="0" y="32" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="32" width="128" height="2" fill="#F8EEE2"/>
+    <g id="garnish-in-glass">
+      <g transform="translate(68 32) rotate(-8) scale(1.1 0.9)">
+        <path d="M-8 0 C-5 -5 3 -5.5 8 0 C3 5.5 -5 5 -8 0 Z" fill="#3FA34D" stroke="#23692E" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M-10 0.6 L-8 0 H6.5 M-4 0 L-2 -3 M0 0 L2 -3.2 M3.5 0 L5 -2.4 M-4 0 L-2 3 M0 0 L2 3.2 M3.5 0 L5 2.4" fill="none" stroke="#23692E" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
+      </g>
+    </g>
+    <path id="glass-highlight" d="M34 30 C38 44 48 54 56 60 L58 57 C50 50 42 42 39 30 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M24 24 H104 C102 46 82 64 67 72 H61 C46 64 26 46 24 24 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

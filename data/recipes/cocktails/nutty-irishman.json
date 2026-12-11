@@ -1,0 +1,30 @@
+{
+  "id": "2d9bdf92-68ee-586f-97bb-0ff90bccd255",
+  "name": "Nutty Irishman",
+  "slug": "nutty-irishman",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Frangelico",
+      "amount": "45 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Add the Irish cream and Frangelico.",
+    "Stir gently."
+  ],
+  "tags": [
+    "creamy",
+    "nutty",
+    "dessert",
+    "2-ingredients"
+  ]
+}

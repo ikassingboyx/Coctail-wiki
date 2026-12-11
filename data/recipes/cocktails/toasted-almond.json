@@ -1,0 +1,36 @@
+{
+  "id": "d703b54b-d56b-5234-be13-15ff2971b7f2",
+  "name": "Toasted Almond",
+  "slug": "toasted-almond",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Amaretto",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice."
+  ],
+  "tags": [
+    "classic",
+    "amaretto",
+    "coffee",
+    "creamy",
+    "dessert",
+    "3-ingredients"
+  ]
+}

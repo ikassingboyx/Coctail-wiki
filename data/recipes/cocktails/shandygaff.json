@@ -1,0 +1,30 @@
+{
+  "id": "64562c72-28e6-5a0a-90f6-8aa00c244244",
+  "name": "Shandygaff",
+  "slug": "shandygaff",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Pint glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Lager",
+      "amount": "200 ml"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "200 ml"
+    }
+  ],
+  "steps": [
+    "Pour the lager into a chilled pint glass.",
+    "Top up with ginger beer."
+  ],
+  "tags": [
+    "classic",
+    "beer",
+    "british",
+    "low-abv",
+    "2-ingredients"
+  ]
+}

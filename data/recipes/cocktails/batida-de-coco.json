@@ -1,0 +1,36 @@
+{
+  "id": "65ea369e-0f81-5990-b7a3-c46a60b577ea",
+  "name": "Batida de Coco",
+  "slug": "batida-de-coco",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Highball",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Cachaça",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweetened Condensed Milk",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of ice.",
+    "Blend until smooth.",
+    "Pour into a highball glass."
+  ],
+  "tags": [
+    "classic",
+    "brazil",
+    "cachaca",
+    "creamy",
+    "frozen",
+    "dessert"
+  ]
+}

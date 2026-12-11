@@ -1,0 +1,39 @@
+{
+  "id": "d4377549-2d60-5dd5-9e8f-20b1882e43b5",
+  "name": "Cameron's Kick",
+  "slug": "cameron-s-kick",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Irish Whiskey",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "whiskey",
+    "sour",
+    "nutty"
+  ]
+}

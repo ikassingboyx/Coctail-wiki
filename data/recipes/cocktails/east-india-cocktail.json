@@ -1,0 +1,43 @@
+{
+  "id": "f8d3a32e-71d3-5872-841c-9c98bf2f87ce",
+  "name": "East India Cocktail",
+  "slug": "east-india-cocktail",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Pineapple Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "cognac",
+    "harry-johnson",
+    "stirred"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "5f5fe82e-001b-5cb7-a0b5-92cb331df4ad",
+  "name": "Royal Bermuda Yacht Club",
+  "slug": "royal-bermuda-yacht-club",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "daiquiri",
+    "trader-vic"
+  ]
+}

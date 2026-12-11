@@ -1,0 +1,35 @@
+{
+  "id": "a419c266-976c-5bfd-94b1-6c6cbcad534c",
+  "name": "Algonquin",
+  "slug": "algonquin",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake for about 15 seconds until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "classic",
+    "whiskey",
+    "rye",
+    "fruity",
+    "3-ingredients"
+  ]
+}

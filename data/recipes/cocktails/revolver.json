@@ -1,0 +1,36 @@
+{
+  "id": "31c1649d-44eb-5c0b-900d-2503aafe15b4",
+  "name": "Revolver",
+  "slug": "revolver",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Flamed orange peel",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Flame an orange peel over the drink and drop it in."
+  ],
+  "tags": [
+    "modern-classic",
+    "spirit-forward",
+    "bourbon",
+    "coffee",
+    "stirred"
+  ]
+}

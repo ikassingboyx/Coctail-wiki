@@ -1,0 +1,39 @@
+{
+  "id": "412920b8-6308-517b-b6e5-4052069b3a87",
+  "name": "Tequila Sour",
+  "slug": "tequila-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice.",
+    "Dry shake for about 15 seconds to froth the egg white.",
+    "Add ice and shake again until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "tequila",
+    "sour",
+    "egg-white"
+  ]
+}

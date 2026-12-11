@@ -1,0 +1,45 @@
+{
+  "id": "9187023a-a320-5118-9cba-b524e0259467",
+  "name": "Eastside",
+  "slug": "eastside",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Cucumber wheel",
+  "ingredients": [
+    {
+      "name": "Cucumber",
+      "amount": "2 slices"
+    },
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the cucumber and mint in a shaker.",
+    "Add the gin, lime juice and sugar syrup.",
+    "Add ice and shake until well chilled.",
+    "Double strain into a chilled coupe.",
+    "Garnish with a cucumber wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "refreshing",
+    "herbal",
+    "sour"
+  ]
+}

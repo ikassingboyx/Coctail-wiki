@@ -1,0 +1,36 @@
+{
+  "id": "3aabd8ad-15a7-56d4-a7f7-cdecb4338416",
+  "name": "Chrysanthemum",
+  "slug": "chrysanthemum",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Dry Vermouth",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "low-abv",
+    "herbal",
+    "savoy",
+    "stirred"
+  ]
+}

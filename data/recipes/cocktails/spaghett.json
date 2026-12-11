@@ -1,0 +1,35 @@
+{
+  "id": "3c0813f3-38d4-506b-b723-c6a3082a21cf",
+  "name": "Spaghett",
+  "slug": "spaghett",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Pint glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Lager",
+      "amount": "300 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Pour the lager into a chilled pint glass.",
+    "Add the Aperol and lemon juice.",
+    "Stir gently."
+  ],
+  "tags": [
+    "modern-classic",
+    "beer",
+    "aperol",
+    "low-abv",
+    "3-ingredients"
+  ]
+}

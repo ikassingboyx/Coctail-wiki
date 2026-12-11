@@ -1,0 +1,49 @@
+{
+  "id": "3736f6da-07d6-59df-b8fb-9e24f30f29d4",
+  "name": "Swimming Pool",
+  "slug": "swimming-pool",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "20 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "80 ml"
+    },
+    {
+      "name": "Blue Curaçao",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the blue curaçao to a shaker filled with ice.",
+    "Shake until the shaker frosts.",
+    "Strain into a hurricane glass over fresh ice.",
+    "Float the blue curaçao on top.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tropical",
+    "vodka",
+    "rum",
+    "creamy",
+    "schumann"
+  ]
+}

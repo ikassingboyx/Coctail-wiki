@@ -1,0 +1,40 @@
+{
+  "id": "54e5cba2-c7e1-5b29-adaf-180b41a7e33c",
+  "name": "Lucien Gaudin",
+  "slug": "lucien-gaudin",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "bitter",
+    "negroni",
+    "stirred"
+  ]
+}

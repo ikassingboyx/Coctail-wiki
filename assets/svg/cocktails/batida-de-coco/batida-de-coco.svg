@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Batida de Coco">
+  <title>Batida de Coco</title>
+  <!-- Built from templates/glasses/highball. Blended cachaça, cream of coconut, sweetened condensed milk with ice: thick opaque coconut cream with ice-crystal specks, domed above the rim. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="batida-de-coco-clip">
+      <path d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#batida-de-coco-clip)">
+    <rect id="liquid" x="0" y="29" width="128" height="77" fill="#F2EBDA"/>
+    <rect id="liquid-surface" x="0" y="29" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="frozen-texture" fill="#FFFFFF" opacity="0.7"><circle cx="52" cy="44" r="0.8"/><circle cx="72" cy="52" r="0.7"/><circle cx="60" cy="66" r="0.8"/><circle cx="78" cy="78" r="0.7"/><circle cx="50" cy="88" r="0.8"/><circle cx="66" cy="98" r="0.7"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M47 35 H52 V104 H48 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="frozen-dome">
+    <path d="M41 28.5 C43 17 85 17 87 28.5 Z" fill="#F2EBDA" stroke="#D2C6AA" stroke-width="1" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" opacity="0.8"><circle cx="52" cy="24" r="0.7"/><circle cx="64" cy="20" r="0.7"/><circle cx="76" cy="24.5" r="0.6"/></g>
+  </g>
+  <path id="glass-outline" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.3 106 H85.7" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

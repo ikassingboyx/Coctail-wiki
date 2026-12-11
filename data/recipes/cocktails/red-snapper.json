@@ -1,0 +1,52 @@
+{
+  "id": "0a6726d7-9c39-5a38-b4c0-5d53b43a5eb8",
+  "name": "Red Snapper",
+  "slug": "red-snapper",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Tomato Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Celery Salt",
+      "amount": "Pinch"
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "Pinch"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake gently until chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "savory",
+    "brunch",
+    "spicy"
+  ]
+}

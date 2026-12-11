@@ -1,0 +1,44 @@
+{
+  "id": "c897b187-fb06-5eb4-8c2e-fbb809f18764",
+  "name": "Improved Whiskey Cocktail",
+  "slug": "improved-whiskey-cocktail",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "1 dash"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "spirit-forward",
+    "jerry-thomas",
+    "stirred"
+  ]
+}

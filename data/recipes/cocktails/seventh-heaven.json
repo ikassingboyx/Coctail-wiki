@@ -1,0 +1,35 @@
+{
+  "id": "a8fd6e72-90e2-572a-b066-45238e256340",
+  "name": "Seventh Heaven",
+  "slug": "seventh-heaven",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "52.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a mint leaf."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "savoy",
+    "3-ingredients"
+  ]
+}

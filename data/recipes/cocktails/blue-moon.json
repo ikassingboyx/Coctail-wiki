@@ -1,0 +1,35 @@
+{
+  "id": "8ac78ac9-5354-5128-971a-69a75ed7eefe",
+  "name": "Blue Moon",
+  "slug": "blue-moon",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Crème de Violette",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "floral",
+    "3-ingredients"
+  ]
+}

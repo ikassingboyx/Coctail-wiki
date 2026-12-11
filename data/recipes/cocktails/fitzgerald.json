@@ -1,0 +1,38 @@
+{
+  "id": "ae1bd6da-9874-54d8-8176-18555b81dd74",
+  "name": "Fitzgerald",
+  "slug": "fitzgerald",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "sour"
+  ]
+}

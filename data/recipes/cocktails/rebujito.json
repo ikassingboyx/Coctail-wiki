@@ -1,0 +1,33 @@
+{
+  "id": "429a7c94-9fc7-5565-a54c-e75012f9e6cc",
+  "name": "Rebujito",
+  "slug": "rebujito",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Fino Sherry",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the sherry.",
+    "Top up with lemon-lime soda and stir gently.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "classic",
+    "sherry",
+    "spanish",
+    "low-abv",
+    "highball",
+    "2-ingredients"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "10c8590e-d425-5c88-a185-2087607eac27",
+  "name": "Smoky Martini",
+  "slug": "smoky-martini",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Martini glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Scotch Whisky",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled martini glass.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "martini",
+    "smoky",
+    "stirred"
+  ]
+}

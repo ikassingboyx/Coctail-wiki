@@ -1,0 +1,40 @@
+{
+  "id": "8198be3c-2e3e-512b-a698-a5a14777104a",
+  "name": "Honeymoon",
+  "slug": "honeymoon",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Calvados",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "brandy",
+    "apple",
+    "sour",
+    "herbal"
+  ]
+}

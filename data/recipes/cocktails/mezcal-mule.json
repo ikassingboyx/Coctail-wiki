@@ -1,0 +1,50 @@
+{
+  "id": "8b25eec6-ee87-561a-b72f-e38c8e8c6f22",
+  "name": "Mezcal Mule",
+  "slug": "mezcal-mule",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Cucumber wheel",
+  "ingredients": [
+    {
+      "name": "Cucumber",
+      "amount": "3 slices"
+    },
+    {
+      "name": "Mezcal",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Passion Fruit Purée",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Agave Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the cucumber in a shaker.",
+    "Add the mezcal, lime juice, agave syrup and passion purée.",
+    "Add ice and shake until well chilled.",
+    "Double strain into an old fashioned glass over fresh ice.",
+    "Top up with ginger beer.",
+    "Garnish with a cucumber wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "mezcal",
+    "smoky",
+    "fruity",
+    "mule"
+  ]
+}

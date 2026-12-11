@@ -1,0 +1,31 @@
+{
+  "id": "1f7abedb-8c1a-5bfe-8742-1cfc9c7a6a21",
+  "name": "Death in the Afternoon",
+  "slug": "death-in-the-afternoon",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Absinthe",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Pour the absinthe into a chilled flute.",
+    "Slowly top with chilled champagne until it turns milky.",
+    "Stir gently once and serve."
+  ],
+  "tags": [
+    "classic",
+    "sparkling",
+    "absinthe",
+    "2-ingredients",
+    "hemingway"
+  ]
+}

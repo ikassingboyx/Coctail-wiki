@@ -1,0 +1,44 @@
+{
+  "id": "0cb8b534-c2cf-54b6-8b4f-dd22855eacba",
+  "name": "Bajan Rum Punch",
+  "slug": "bajan-rum-punch",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Lime Juice",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Gold Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Water",
+      "amount": "80 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Dust with freshly grated nutmeg."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "punch",
+    "barbados",
+    "fruity"
+  ]
+}

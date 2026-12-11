@@ -1,0 +1,39 @@
+{
+  "id": "3da94375-511c-51db-88fb-0194613897d2",
+  "name": "Industry Sour",
+  "slug": "industry-sour",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Fernet-Branca",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Green Chartreuse",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "modern-classic",
+    "amaro",
+    "herbal",
+    "equal-parts",
+    "sour"
+  ]
+}

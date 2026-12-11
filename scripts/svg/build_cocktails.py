@@ -1301,7 +1301,578 @@ def batch_moscow_mule():
                  rim=place('lime-wedge', 82, 37, 20, 0.85))
 
 
-BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling, 'moscow-mule': batch_moscow_mule}
+FLUTE_BUBBLES = [(58, 26, 0.8), (68, 32, 0.9), (62, 42, 0.7), (70, 20, 0.7), (57, 50, 0.7), (66, 54, 0.8), (60, 14, 0.7)]
+HB_BUBBLES = [(46, 50, 1), (80, 60, 1.1), (48, 78, 0.9), (82, 86, 1), (60, 102, 0.8), (70, 44, 0.9), (64, 66, 0.8)]
+
+
+def batch17():
+    """Twenty classics added 2026-12-09 (recipes posted through the admin API)."""
+    cherry_cg = place('maraschino-cherry', 64, 62, 0, 0.9)
+    build('pink-lady', 'Pink Lady', 'cocktail-glass',
+          f'Built from {CG}. Gin, applejack, lemon, grenadine and egg white, dry-shaken then shaken: soft pink with a thick egg-white foam; garnish: maraschino cherry resting on the foam (templates/garnishes/maraschino-cherry).',
+          '#E8899C', froth=('#FAE8EC', 5), front=place('maraschino-cherry', 76, 29, -12, 0.8))
+    build('corn-n-oil', "Corn 'n' Oil", 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Falernum, lime and Angostura over ice with dark blackstrap rum floated on top: dark molasses brown ("oil") over a golden falernum band at the bottom (#layer-falernum), overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#4E2614', ice=cubes(OF_ICE), rim=place('lime-wedge', 94, 56, 22, 0.9),
+          layers='<rect id="layer-falernum" x="0" y="92" width="128" height="12" fill="#C08A3A"/>\n'
+                 '<rect id="layer-boundary" x="0" y="91.4" width="128" height="1.2" fill="#3A1C0E" opacity="0.6"/>')
+    build('chilcano', 'Chilcano', 'highball',
+          'Built from templates/glasses/highball. Pisco and lime topped with ginger ale and Angostura over ice: pale ginger gold with bubbles, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#E9CF86', ice=cubes(HB_ICE), rim=place('lime-wheel', 87, 26, 10), layers=bubbles(HB_BUBBLES))
+    build('red-hook', 'Red Hook', 'cocktail-glass',
+          f'Built from {CG}. Stirred rye, Punt e Mes, maraschino: clear deep red-brown, no froth; garnish: cherry dropped into the drink, resting in the point of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#7C2A1C', in_glass=cherry_cg, veil=True)
+    build('seelbach', 'Seelbach', 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Bourbon, Cointreau, Angostura and Peychaud\'s stirred, topped with Champagne: bubbly rosy amber; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#E2A062', y=16, layers=bubbles(FLUTE_BUBBLES), front=place('orange-zest', 80, 12, -40, 0.75))
+    build('mexican-firing-squad', 'Mexican Firing Squad', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken reposado tequila, lime, grenadine, Angostura, strained over fresh ice: hazy pomegranate pink-red with thin shaken froth, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel).',
+          '#D9505E', froth=('#F09AA4', 2), ice=cubes(OF_ICE), rim=place('lime-wheel', 96, 50, 12, 0.95))
+    build('blinker', 'Blinker', 'coupe',
+          'Built from templates/glasses/coupe. Shaken rye, grapefruit juice, raspberry syrup: hazy coral pink with shaken froth; garnish: grapefruit zest draped over the rim (templates/garnishes/grapefruit-zest).',
+          '#D86E5E', froth=('#F2B2A4', 2.5), front=place('grapefruit-zest', 103, 37, -35))
+    build('ti-punch', "Ti' Punch", 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Rhum agricole, a squeezed lime coin and cane syrup stirred in the glass, served without ice: a short pour of near-clear pale straw. Recipe has no garnish.',
+          '#EEE3B2', y=84)
+    build('death-in-the-afternoon', 'Death in the Afternoon', 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Absinthe topped with Champagne, which louches it: cloudy opalescent pale green with bubbles. Recipe has no garnish.',
+          '#D9E4C4', y=14, layers=bubbles(FLUTE_BUBBLES))
+    build('gin-rickey', 'Gin Rickey', 'highball',
+          'Built from templates/glasses/highball. Gin and lime topped with soda over ice: near-clear with a faint lime tint and bubbles, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#EDF2D8', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('algonquin', 'Algonquin', 'coupe',
+          'Built from templates/glasses/coupe. Shaken rye, dry vermouth, pineapple juice: hazy pale gold with a pineapple froth. Recipe has no garnish.',
+          '#E3CB84', froth=('#F5E8BE', 3))
+    build('cameron-s-kick', "Cameron's Kick", 'coupe',
+          'Built from templates/glasses/coupe. Shaken Scotch, Irish whiskey, lemon, orgeat: hazy golden with shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#DDB46A', froth=('#F2DCAA', 2.5), front=place('lemon-twist', 99, 46, 0, 0.85))
+    build('widow-s-kiss', "Widow's Kiss", 'coupe',
+          'Built from templates/glasses/coupe. Stirred calvados, Bénédictine, yellow Chartreuse, Angostura: clear deep golden amber, no froth; garnish: cherry dropped into the drink, resting at the bottom of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#B6782C', in_glass=place('maraschino-cherry', 64, 58, 0, 0.85), veil=True)
+    build('diamondback', 'Diamondback', 'cocktail-glass',
+          f'Built from {CG}. Stirred rye, applejack, yellow Chartreuse: clear golden amber, no froth; garnish: cherry dropped into the drink, resting in the point of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#C8963A', in_glass=cherry_cg, veil=True)
+    build('revolver', 'Revolver', 'cocktail-glass',
+          f'Built from {CG}. Stirred bourbon, coffee liqueur, orange bitters: clear dark mahogany, no froth; garnish: flamed orange zest draped over the rim (templates/garnishes/flamed-orange-zest).',
+          '#5C2C16', front=place('flamed-orange-zest', 99, 25, -38))
+    build('bitter-giuseppe', 'Bitter Giuseppe', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred Cynar, sweet vermouth, lemon, orange bitters, strained over fresh ice: clear near-black brown with a red cast, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#4A1E14', ice=cubes(OF_ICE), front=place('lemon-twist', 91, 64, 0, 0.85))
+    build('little-italy', 'Little Italy', 'cocktail-glass',
+          f'Built from {CG}. Stirred rye, sweet vermouth, Cynar: clear deep reddish brown, no froth; garnish: cherry dropped into the drink, resting in the point of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#6E2818', in_glass=cherry_cg, veil=True)
+    build('japanese-cocktail', 'Japanese Cocktail', 'coupe',
+          'Built from templates/glasses/coupe. Stirred cognac, orgeat, Angostura: clear warm amber, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#B8722E', front=place('lemon-twist', 99, 46, 0, 0.85))
+    build('morning-glory-fizz', 'Morning Glory Fizz', 'highball',
+          'Built from templates/glasses/highball. Scotch, lemon, sugar, egg white and absinthe, dry-shaken then shaken, strained into a chilled glass without ice and topped with soda: pale cloudy straw with bubbles under a tall white egg-white head. Recipe has no garnish.',
+          '#EAE0B8', y=36, froth=('#FBF8EC', 8), layers=bubbles(HB_BUBBLES))
+    build('fish-house-punch', 'Fish House Punch', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken gold rum, cognac, peach brandy, lemon, sugar and water, strained over one large cube resting on the base (templates/garnishes/big-ice-cube): hazy golden peach; garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel).',
+          '#E2A24E', ice=place('big-ice-cube', 67, 83.6, 0, 1.1), rim=place('lemon-wheel', 96, 50, 12, 0.95))
+
+
+def batch18():
+    """Ten more classics added 2026-12-09 (recipes posted through the admin API)."""
+    coupe_bubbles = bubbles([(44, 46, 0.8), (84, 47, 0.9), (56, 54, 0.7), (72, 58, 0.8), (64, 48, 0.7)])
+    build('bourbon-renewal', 'Bourbon Renewal', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken bourbon, lemon, crème de cassis, sugar, Angostura, strained over fresh ice: hazy blackcurrant ruby with thin shaken froth, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel).',
+          '#A8344A', froth=('#D9828E', 2), ice=cubes(OF_ICE), rim=place('lemon-wheel', 96, 50, 12, 0.95))
+    build('monte-cassino', 'Monte Cassino', 'coupe',
+          'Built from templates/glasses/coupe. Shaken rye, Bénédictine, yellow Chartreuse, lemon: hazy golden yellow with shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#E2BE5A', froth=('#F3DE9E', 2.5), front=place('lemon-twist', 99, 46, 0, 0.85))
+    build('la-louisiane', 'La Louisiane', 'coupe',
+          'Built from templates/glasses/coupe. Stirred rye, sweet vermouth, Bénédictine, absinthe, Peychaud\'s: clear deep reddish amber, no froth; garnish: cherry dropped into the drink, resting at the bottom of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#8E3A20', in_glass=place('maraschino-cherry', 64, 58, 0, 0.85), veil=True)
+    build('brandy-milk-punch', 'Brandy Milk Punch', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken brandy, whole milk, sugar, vanilla, strained over fresh ice: creamy off-white with a light milk froth over the cubes (templates/garnishes/ice-cube); garnish: grated nutmeg on the froth (templates/garnishes/nutmeg-dust).',
+          '#EFE4CC', ice=cubes(OF_ICE), froth=('#FAF4E6', 4), front=place('nutmeg-dust', 64, 68.5, 0, 0.9))
+    build('eastside', 'Eastside', 'coupe',
+          'Built from templates/glasses/coupe. Muddled cucumber and mint, gin, lime, sugar, shaken and double strained: hazy pale cucumber green with shaken froth; garnish: cucumber wheel slit onto the rim (templates/garnishes/cucumber-wheel), behind #glass-outline.',
+          '#CFE3A4', froth=('#E8F1CF', 2.5), rim=place('cucumber-wheel', 104, 32, 12, 0.9))
+    build('airmail', 'Airmail', 'coupe',
+          'Built from templates/glasses/coupe. Shaken gold rum, lime, honey syrup, topped with Champagne: bubbly pale honey gold; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#EBCF84', layers=coupe_bubbles, rim=place('lime-wheel', 104, 32, 12, 0.9))
+    build('kingston-negroni', 'Kingston Negroni', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred Jamaican rum, Campari, sweet vermouth, strained over one large cube resting on the base (templates/garnishes/big-ice-cube): clear deep red; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#8E1E1E', ice=place('big-ice-cube', 67, 83.6, 0, 1.1), front=place('orange-zest', 92, 56, -30))
+    build('rosita', 'Rosita', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred reposado tequila, Campari, sweet and dry vermouth, Angostura, strained over fresh ice: clear rosy red, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#B8323A', ice=cubes(OF_ICE), front=place('lemon-twist', 91, 64, 0, 0.85))
+    build('lion-s-tail', "Lion's Tail", 'coupe',
+          'Built from templates/glasses/coupe. Shaken bourbon, allspice dram, lime, sugar, Angostura: hazy deep amber with shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#B0682C', froth=('#DCA470', 2.5), front=place('lemon-twist', 99, 46, 0, 0.85))
+    build('ranch-water', 'Ranch Water', 'highball',
+          'Built from templates/glasses/highball. Tequila blanco and lime topped with sparkling mineral water over ice: near-clear with a faint lime tint and lots of bubbles, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#E9F0D2', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25),
+          layers=bubbles(HB_BUBBLES + [(56, 58, 0.8), (74, 92, 0.9), (52, 40, 0.7)]))
+
+
+def batch19():
+    """Ten more classics added 2026-12-09 (recipes posted through the admin API)."""
+    build('bloody-maria', 'Bloody Maria', 'highball',
+          'Built from templates/glasses/highball. Tequila, tomato juice, lime, Worcestershire, Tabasco, celery salt and pepper shaken gently, strained over fresh ice: opaque tomato red with pepper specks, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#B8301F', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25),
+          layers='<g id="pepper-specks" fill="#2A1408" opacity="0.8"><circle cx="48" cy="44" r="0.6"/><circle cx="72" cy="52" r="0.5"/><circle cx="82" cy="66" r="0.6"/><circle cx="56" cy="78" r="0.5"/><circle cx="76" cy="92" r="0.5"/></g>')
+    build('brave-bull', 'Brave Bull', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Tequila and coffee liqueur built over ice: clear dark coffee brown, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#3C1E10', ice=cubes(OF_ICE), front=place('lemon-twist', 91, 64, 0, 0.85))
+    build('matador', 'Matador', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken tequila, pineapple juice, lime, strained over fresh ice: hazy pineapple yellow with a pineapple froth, overlapping cubes (templates/garnishes/ice-cube); garnish: pineapple wedge slit onto the rim (templates/garnishes/pineapple-wedge).',
+          '#EDD176', froth=('#F8E7B0', 3), ice=cubes(OF_ICE), rim=place('pineapple-wedge', 90, 52, 10, 0.75))
+    build('greenpoint', 'Greenpoint', 'coupe',
+          'Built from templates/glasses/coupe. Stirred rye, sweet vermouth, yellow Chartreuse, Angostura and orange bitters: clear warm amber, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#B0702A', front=place('lemon-twist', 99, 46, 0, 0.85))
+    build('industry-sour', 'Industry Sour', 'coupe',
+          'Built from templates/glasses/coupe. Shaken Fernet-Branca, green Chartreuse, lime, sugar: murky olive brown with shaken froth. Recipe has no garnish.',
+          '#5E5426', froth=('#A69A62', 2.5))
+    defs, ice, mound = crushed_old_fashioned('bitter-mai-tai')
+    mint = '<g id="garnish-mint">\n' + indent(place('mint-sprig', 72, 52, 0, 0.85), 2) + '\n</g>'
+    build('bitter-mai-tai', 'Bitter Mai Tai', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken Campari, Jamaican rum, orange curaçao, orgeat, lime, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: hazy Campari orange-red; garnish: mint sprig standing in the ice (templates/garnishes/mint-sprig).',
+          '#D4503A', y=57, defs=defs, ice=ice, above_rim=mint + '\n' + mound)
+    build('fitzgerald', 'Fitzgerald', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken gin, lemon, sugar, Angostura, strained over fresh ice: hazy pale lemon with a faint pink cast and thin shaken froth, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#E6D296', froth=('#F5EBCB', 2), ice=cubes(OF_ICE), rim=place('lemon-wedge', 94, 56, 22, 0.9))
+    build('southside-royale', 'Southside Royale', 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Gin, mint, lime and sugar shaken and double strained, topped with Champagne: bubbly pale mint gold; garnish: single mint leaf floating on the drink (templates/garnishes/mint-leaf).',
+          '#E2E6AE', y=16, layers=bubbles(FLUTE_BUBBLES), front=place('mint-leaf', 66, 16.5, -10, 0.7, sx=0.8))
+    build('jalisco-flower', 'Jalisco Flower', 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Reposado tequila, St-Germain and grapefruit juice shaken and strained, topped with Champagne: bubbly pale grapefruit blush; garnish: grapefruit zest draped over the rim (templates/garnishes/grapefruit-zest).',
+          '#F0C2A4', y=16, layers=bubbles(FLUTE_BUBBLES), front=place('grapefruit-zest', 80, 12, -40, 0.75))
+    build('pink-gin', 'Pink Gin', 'coupe',
+          'Built from templates/glasses/coupe. Stirred gin and Angostura: clear pale pink, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#EFC2BC', front=place('lemon-twist', 99, 46, 0, 0.85))
+
+
+def batch20():
+    """Ten more classics added 2026-12-09 (recipes posted through the admin API)."""
+    lime_wheel_coupe = place('lime-wheel', 104, 32, 12, 0.9)
+    twist_coupe = place('lemon-twist', 99, 46, 0, 0.85)
+    build('toreador', 'Toreador', 'coupe',
+          'Built from templates/glasses/coupe. Shaken tequila blanco, apricot brandy, lime: hazy apricot gold with shaken froth; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#E6AE5E', froth=('#F5D6A0', 2.5), rim=lime_wheel_coupe)
+    build('bensonhurst', 'Bensonhurst', 'coupe',
+          'Built from templates/glasses/coupe. Stirred rye, dry vermouth, maraschino, Cynar: clear pale golden amber, no froth. Recipe has no garnish.',
+          '#D4A458')
+    build('cuban-manhattan', 'Cuban Manhattan', 'cocktail-glass',
+          f'Built from {CG}. Stirred aged rum, sweet vermouth, Angostura: clear deep reddish brown, no froth; garnish: cherry dropped into the drink, resting in the point of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#7C381C', in_glass=place('maraschino-cherry', 64, 62, 0, 0.9), veil=True)
+    build('brandy-daisy', 'Brandy Daisy', 'coupe',
+          'Built from templates/glasses/coupe. Shaken brandy, orange curaçao, lemon, topped with a splash of soda: hazy golden amber with thin froth and a few bubbles; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#DFAA5C', froth=('#F2D49E', 2), front=twist_coupe,
+          layers=bubbles([(46, 50, 0.8), (82, 50, 0.9), (60, 58, 0.7), (72, 54, 0.8)]))
+    build('bajan-rum-punch', 'Bajan Rum Punch', 'highball',
+          'Built from templates/glasses/highball. Lime, sugar, gold rum, water and Angostura shaken, strained over fresh ice: hazy warm amber, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: grated nutmeg on the surface (templates/garnishes/nutmeg-dust).',
+          '#D89E50', ice=cubes(HB_ICE), front=place('nutmeg-dust', 64, 39.5, 0, 0.8))
+    build('fifty-fifty-martini', 'Fifty-Fifty Martini', 'cocktail-glass',
+          f'Built from {CG}. Stirred gin, dry vermouth, orange bitters: near-clear pale straw, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#EEE4C0', front=place('lemon-twist', 95, 34, 0, 0.85))
+    build('honeysuckle', 'Honeysuckle', 'coupe',
+          'Built from templates/glasses/coupe. Shaken white rum, lime, honey syrup: hazy pale honey with shaken froth; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#E6D898', froth=('#F4ECC8', 2.5), rim=lime_wheel_coupe)
+    build('honeymoon', 'Honeymoon', 'coupe',
+          'Built from templates/glasses/coupe. Shaken calvados, Bénédictine, orange curaçao, lemon: hazy deep golden amber with shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#D49A48', froth=('#EECB90', 2.5), front=twist_coupe)
+    build('mamie-taylor', 'Mamie Taylor', 'highball',
+          'Built from templates/glasses/highball. Scotch and lime topped with ginger beer over ice: cloudy ginger amber with bubbles, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#D6AE5E', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('scofflaw', 'Scofflaw', 'coupe',
+          'Built from templates/glasses/coupe. Shaken rye, dry vermouth, lemon, grenadine, orange bitters: hazy rosy amber with shaken froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#D67E64', froth=('#EFB6A2', 2.5), front=place('orange-zest', 103, 37, -35))
+
+
+def batch21():
+    """Ten more classics added 2026-12-09 (recipes posted through the admin API)."""
+    twist_coupe = place('lemon-twist', 99, 46, 0, 0.85)
+    orange_coupe = place('orange-zest', 103, 37, -35)
+    build('twelve-mile-limit', 'Twelve Mile Limit', 'coupe',
+          'Built from templates/glasses/coupe. Shaken white rum, rye, brandy, grenadine, lemon: hazy rosy amber with shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#D6724E', froth=('#EEB09A', 2.5), front=twist_coupe)
+    build('star-cocktail', 'Star Cocktail', 'coupe',
+          'Built from templates/glasses/coupe. Stirred calvados, sweet vermouth, Angostura: clear deep reddish amber, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#8E3C22', front=orange_coupe)
+    build('presbyterian', 'Presbyterian', 'highball',
+          'Built from templates/glasses/highball. Scotch topped with ginger ale and soda over ice: pale ginger amber with bubbles, overlapping cubes resting on the base (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#E0C27C', ice=cubes(HB_ICE), layers=bubbles(HB_BUBBLES), front=place('lemon-twist', 82, 38, 0, 0.85))
+    build('leap-year', 'Leap Year', 'cocktail-glass',
+          f'Built from {CG}. Shaken gin, Grand Marnier, sweet vermouth, lemon: hazy pale amber with thin shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#E4BC76', froth=('#F3DCAE', 2), front=place('lemon-twist', 95, 34, 0, 0.85))
+    build('satan-s-whiskers', "Satan's Whiskers", 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, sweet and dry vermouth, orange juice, Grand Marnier, orange bitters: hazy orange amber with shaken froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#DE9856', froth=('#F1C896', 2.5), front=orange_coupe)
+    build('journalist', 'Journalist', 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, dry and sweet vermouth, triple sec, lemon, Angostura: hazy pale amber with thin shaken froth. Recipe has no garnish.',
+          '#E0C286', froth=('#F1DFB4', 2))
+    defs, ice, mound = crushed_old_fashioned('port-light')
+    build('port-light', 'Port Light', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken bourbon, lemon, passion fruit syrup, grenadine, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: hazy passion-fruit orange-red. Recipe has no garnish.',
+          '#D6763E', y=57, defs=defs, ice=ice, above_rim=mound)
+    build('boothby', 'Boothby', 'coupe',
+          'Built from templates/glasses/coupe. Stirred rye, sweet vermouth, Angostura and orange bitters, topped with Champagne: reddish amber with a few bubbles; garnish: cherry dropped into the drink, resting at the bottom of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#9C4826', in_glass=place('maraschino-cherry', 64, 58, 0, 0.85), veil=True,
+          layers=bubbles([(46, 48, 0.8), (82, 48, 0.9), (56, 56, 0.7), (74, 54, 0.8)]))
+    build('royal-hawaiian', 'Royal Hawaiian', 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, pineapple juice, lemon, orgeat: hazy pale pineapple cream with a pineapple froth. Recipe has no garnish.',
+          '#ECD99A', froth=('#F8EDC6', 3))
+    build('chrysanthemum', 'Chrysanthemum', 'coupe',
+          'Built from templates/glasses/coupe. Stirred dry vermouth, Bénédictine, absinthe: clear pale gold, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#E0C07A', front=orange_coupe)
+
+
+def batch22():
+    """Ten more drinks added 2026-12-09 (recipes posted through the admin API)."""
+    build('income-tax', 'Income Tax', 'cocktail-glass',
+          f'Built from {CG}. Shaken gin, dry and sweet vermouth, orange juice, Angostura: hazy orange amber with thin shaken froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#E0A45E', froth=('#F2CC9A', 2), front=place('orange-zest', 99, 25, -38))
+    build('periodista', 'Periodista', 'coupe',
+          'Built from templates/glasses/coupe. Shaken aged rum, apricot brandy, triple sec, lime: hazy apricot amber with shaken froth; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#C8843C', froth=('#E8BE88', 2.5), rim=place('lime-wheel', 104, 32, 12, 0.9))
+    build('kentucky-buck', 'Kentucky Buck', 'highball',
+          'Built from templates/glasses/highball. Muddled strawberry, bourbon, lemon, sugar, Angostura shaken, strained over fresh ice and topped with ginger beer: hazy strawberry-ginger amber with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel), behind #glass-outline.',
+          '#CE8654', ice=cubes(HB_ICE), rim=place('lemon-wheel', 87, 26, 10), layers=bubbles(HB_BUBBLES))
+    build('gin-buck', 'Gin Buck', 'highball',
+          'Built from templates/glasses/highball. Gin and lemon topped with ginger ale over ice: pale ginger straw with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#ECE2B6', ice=cubes(HB_ICE), rim=place('lemon-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('lucien-gaudin', 'Lucien Gaudin', 'coupe',
+          'Built from templates/glasses/coupe. Stirred gin, Campari, Cointreau, dry vermouth: clear coral red, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#D8574A', front=place('orange-zest', 103, 37, -35))
+    build('rebujito', 'Rebujito', 'highball',
+          'Built from templates/glasses/highball. Fino sherry topped with lemon-lime soda over ice: pale straw with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: mint sprig standing in the ice, its foot hidden by the rim (templates/garnishes/mint-sprig).',
+          '#EEE8BE', ice=cubes(HB_ICE), layers=bubbles(HB_BUBBLES), rim=place('mint-sprig', 74, 30, 6, 0.62))
+    build('kalimotxo', 'Kalimotxo', 'highball',
+          'Built from templates/glasses/highball. Red wine topped with cola over ice: near-black wine-cola red with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#4C1A1E', ice=cubes(HB_ICE), rim=place('lemon-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('tinto-de-verano', 'Tinto de Verano', 'wine-glass',
+          'Built from templates/glasses/wine-glass. Red wine topped with lemon soda over ice: bright ruby red with bubbles, overlapping cubes resting in the bowl (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#8C1E2C', y=34, ice=cubes(WINE_ICE), rim=place('lemon-wedge', 86, 16, 20, 0.85),
+          layers=bubbles([(46, 44, 1), (82, 46, 0.9), (64, 66, 0.8), (86, 38, 0.8)]))
+    build('spaghett', 'Spaghett', 'pint-glass',
+          'Built from templates/glasses/pint-glass. Lager with Aperol and lemon: hazy orange-amber with rising bubbles and a white head. Recipe has no garnish.',
+          '#EE9E3E', y=26, froth=('#FBEEDC', 5),
+          layers=bubbles([(54, 44, 0.9), (70, 52, 0.8), (60, 66, 0.9), (74, 78, 0.8), (58, 90, 0.8), (68, 102, 0.7), (64, 112, 0.7), (50, 58, 0.7)]))
+    build('rattlesnake', 'Rattlesnake', 'coupe',
+          'Built from templates/glasses/coupe. Rye, lemon, sugar, egg white and absinthe, dry-shaken then shaken: pale cloudy straw with a thick egg-white foam. Recipe has no garnish.',
+          '#E2CC8C', y=40, froth=('#FBF5E4', 5))
+
+
+def batch23():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    build('mezcal-mule', 'Mezcal Mule', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Muddled cucumber, mezcal, lime, passion fruit purée, agave, shaken and double strained over fresh ice, topped with ginger beer: hazy passion-fruit gold with thin froth and bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: cucumber wheel slit onto the rim (templates/garnishes/cucumber-wheel).',
+          '#E6B24E', froth=('#F4D896', 2), ice=cubes(OF_ICE), rim=place('cucumber-wheel', 96, 50, 12, 0.95),
+          layers=bubbles([(44, 70, 0.9), (84, 76, 0.8), (52, 92, 0.8), (76, 98, 0.7)]))
+    build('improved-whiskey-cocktail', 'Improved Whiskey Cocktail', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred rye, maraschino, sugar, absinthe, Angostura, strained over one large cube resting on the base (templates/garnishes/big-ice-cube): clear deep amber; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#A85E24', ice=place('big-ice-cube', 67, 83.6, 0, 1.1), front=place('lemon-twist', 91, 64, 0, 0.85))
+    build('irish-maid', 'Irish Maid', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Muddled cucumber, Irish whiskey, St-Germain, lemon, sugar, shaken and strained over fresh ice: hazy pale golden with a cucumber cast and thin froth, overlapping cubes (templates/garnishes/ice-cube); garnish: cucumber wheel slit onto the rim (templates/garnishes/cucumber-wheel).',
+          '#DCCB86', froth=('#EEE6BC', 2), ice=cubes(OF_ICE), rim=place('cucumber-wheel', 96, 50, 12, 0.95))
+    build('emerald', 'Emerald', 'coupe',
+          'Built from templates/glasses/coupe. Stirred Irish whiskey, sweet vermouth, orange bitters: clear reddish amber, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#94461F', front=place('orange-zest', 103, 37, -35))
+    build('metropolitan', 'Metropolitan', 'cocktail-glass',
+          f'Built from {CG}. Stirred brandy, sweet vermouth, sugar, Angostura: clear deep reddish brown, no froth. Recipe has no garnish.',
+          '#844020')
+    build('saratoga', 'Saratoga', 'cocktail-glass',
+          f'Built from {CG}. Stirred brandy, rye, sweet vermouth, Angostura: clear reddish amber, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#8E4620', front=place('lemon-twist', 95, 34, 0, 0.85))
+    build('harvard', 'Harvard', 'coupe',
+          'Built from templates/glasses/coupe. Stirred cognac, sweet vermouth, sugar, Angostura, topped with a splash of soda: reddish amber with a few bubbles; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#8C3E20', front=place('orange-zest', 103, 37, -35),
+          layers=bubbles([(46, 48, 0.8), (82, 48, 0.9), (58, 56, 0.7), (72, 54, 0.8)]))
+    build('lime-rickey', 'Lime Rickey', 'highball',
+          'Built from templates/glasses/highball. Lime and sugar topped with soda over ice (no alcohol): near-clear pale lime with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#E8F0CC', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    defs, ice, mound = crushed_old_fashioned('test-pilot')
+    build('test-pilot', 'Test Pilot', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken Jamaican and white rum, Cointreau, falernum, lime, Angostura, absinthe, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: hazy golden amber. Recipe has no garnish.',
+          '#D49A4C', y=57, defs=defs, ice=ice, above_rim=mound)
+    build('daiquiri-mulata', 'Daiquiri Mulata', 'coupe',
+          'Built from templates/glasses/coupe. Shaken aged rum, lime, dark crème de cacao, demerara syrup: hazy cocoa brown with shaken froth; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#8A5A32', froth=('#C49A72', 2.5), rim=place('lime-wheel', 104, 32, 12, 0.9))
+
+
+def batch24():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    orange_hb = place('orange-half-slice', 84, 31, 180, 0.95)
+    defs, ice, mound = crushed_old_fashioned('absinthe-frappe')
+    mint = '<g id="garnish-mint">\n' + indent(place('mint-sprig', 72, 52, 0, 0.85), 2) + '\n</g>'
+    build('absinthe-frappe', 'Absinthe Frappé', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Absinthe and sugar shaken, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim, with a splash of soda: cloudy louched pale green; garnish: mint sprig standing in the ice (templates/garnishes/mint-sprig).',
+          '#C6DAA6', y=57, defs=defs, ice=ice, above_rim=mint + '\n' + mound)
+    build('milano-torino', 'Milano-Torino', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Campari and sweet vermouth built over ice: clear deep red, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice tucked into the glass (templates/garnishes/orange-half-slice), submerged part veiled.',
+          '#8E1E1E', ice=cubes(OF_ICE), in_glass=place('orange-half-slice', 47, 64, -10, 1.3), veil=True)
+    build('st-germain-spritz', 'St-Germain Spritz', 'wine-glass',
+          'Built from templates/glasses/wine-glass. St-Germain topped with prosecco and soda over ice: bubbly pale elderflower gold, overlapping cubes resting in the bowl (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#F0E4B2', y=34, ice=cubes(WINE_ICE), front=place('lemon-twist', 86, 22, 0, 0.85),
+          layers=bubbles([(46, 44, 1), (82, 46, 0.9), (64, 66, 0.8), (86, 38, 0.8), (56, 58, 0.7)]))
+    build('colorado-bulldog', 'Colorado Bulldog', 'highball',
+          'Built from templates/glasses/highball. Vodka, coffee liqueur and cream topped with cola over ice: creamy cola-coffee brown with bubbles, overlapping cubes (templates/garnishes/ice-cube). Recipe has no garnish.',
+          '#9A6C4A', ice=cubes(HB_ICE), layers=bubbles(HB_BUBBLES))
+    build('toasted-almond', 'Toasted Almond', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken amaretto, coffee liqueur, cream, strained over fresh ice: creamy tan with a pale froth over the cubes (templates/garnishes/ice-cube). Recipe has no garnish.',
+          '#C29E7C', froth=('#E2CCB0', 3), ice=cubes(OF_ICE))
+    build('bocce-ball', 'Bocce Ball', 'highball',
+          'Built from templates/glasses/highball. Amaretto and orange juice topped with soda over ice: pale hazy orange with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice).',
+          '#F2B65E', ice=cubes(HB_ICE), rim=orange_hb, layers=bubbles(HB_BUBBLES))
+    build('freddie-fudpucker', 'Freddie Fudpucker', 'highball',
+          'Built from templates/glasses/highball. Tequila and orange juice over ice with Galliano floated on top: orange with a thin golden-yellow Galliano layer at the top, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice).',
+          '#F4A23A', ice=cubes(HB_ICE), rim=orange_hb,
+          layers='<rect id="layer-galliano" x="0" y="38" width="128" height="5" fill="#F2D23E"/>\n<rect x="0" y="43" width="128" height="3" fill="#F2D23E" opacity="0.5"/>')
+    build('madras', 'Madras', 'highball',
+          'Built from templates/glasses/highball. Vodka and cranberry over ice, topped with orange juice: cranberry red blushing to orange at the top, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#C63C48', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25),
+          layers='<rect x="0" y="38" width="128" height="10" fill="#F08A48" opacity="0.6"/>')
+    build('long-beach-iced-tea', 'Long Beach Iced Tea', 'highball',
+          'Built from templates/glasses/highball. Vodka, gin, rum, tequila, triple sec, lemon and sugar shaken, strained over fresh ice and topped with cranberry: hazy cranberry rose, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel), behind #glass-outline.',
+          '#C9505A', ice=cubes(HB_ICE), rim=place('lemon-wheel', 87, 26, 10))
+    build('brandy-sour', 'Brandy Sour', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken brandy, lemon, sugar, Angostura, strained over fresh ice: hazy golden amber with thin shaken froth, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#D6A256', froth=('#F0D6A0', 2), ice=cubes(OF_ICE), rim=place('lemon-wedge', 94, 56, 22, 0.9))
+
+
+def batch25():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    build('blue-margarita', 'Blue Margarita', 'margarita-glass',
+          'Built from templates/glasses/margarita-glass. Shaken tequila blanco, blue curaçao, lime: bright hazy turquoise-blue with thin shaken froth; garnish: salt rim around the whole rim (templates/garnishes/salt-rim, two copies side by side) and a lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#3AA6D0', froth=('#9ED4E8', 2), rim=place('lime-wheel', 106, 22, 12, 0.9),
+          front=place('salt-rim', 40, 26) + '\n' + place('salt-rim', 88, 26))
+    build('electric-lemonade', 'Electric Lemonade', 'highball',
+          'Built from templates/glasses/highball. Vodka, blue curaçao and sweet & sour shaken, strained over fresh ice and topped with lemon-lime soda: bright electric blue with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel), behind #glass-outline.',
+          '#3FA8D8', ice=cubes(HB_ICE), rim=place('lemon-wheel', 87, 26, 10), layers=bubbles(HB_BUBBLES))
+    build('el-capitan', 'El Capitán', 'coupe',
+          'Built from templates/glasses/coupe. Stirred pisco, sweet vermouth, Angostura: clear reddish amber, no froth; garnish: green olive on a pick leaning in the glass (templates/garnishes/olive-pick), submerged part veiled.',
+          '#9C4A24', in_glass=place('olive-pick', 66, 48, 0, 0.9), veil=True)
+    texture = ('<g id="frozen-texture" fill="#FFFFFF" opacity="0.7"><circle cx="52" cy="44" r="0.8"/><circle cx="72" cy="52" r="0.7"/>'
+               '<circle cx="60" cy="66" r="0.8"/><circle cx="78" cy="78" r="0.7"/><circle cx="50" cy="88" r="0.8"/><circle cx="66" cy="98" r="0.7"/></g>')
+    dome = ('<g id="frozen-dome">\n'
+            '  <path d="M41 28.5 C43 17 85 17 87 28.5 Z" fill="#F2EBDA" stroke="#D2C6AA" stroke-width="1" stroke-linejoin="round"/>\n'
+            '  <g fill="#FFFFFF" opacity="0.8"><circle cx="52" cy="24" r="0.7"/><circle cx="64" cy="20" r="0.7"/><circle cx="76" cy="24.5" r="0.6"/></g>\n'
+            '</g>')
+    build('batida-de-coco', 'Batida de Coco', 'highball',
+          'Built from templates/glasses/highball. Blended cachaça, cream of coconut, sweetened condensed milk with ice: thick opaque coconut cream with ice-crystal specks, domed above the rim. Recipe has no garnish.',
+          '#F2EBDA', y=29, layers=texture, above_rim=dome)
+    build('buck-s-fizz', "Buck's Fizz", 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Orange juice topped with Champagne, no ice: bubbly pale orange. Recipe has no garnish.',
+          '#F4BE5C', y=16, layers=bubbles(FLUTE_BUBBLES))
+    build('poinsettia', 'Poinsettia', 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Cranberry juice and triple sec topped with Champagne: bubbly cranberry pink, deeper at the bottom of the flute; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#E06A7C', y=16, front=place('orange-zest', 80, 12, -40, 0.75),
+          layers='<rect x="0" y="48" width="128" height="20" fill="#B8304A" opacity="0.5"/>\n' + bubbles(FLUTE_BUBBLES))
+    build('washington-apple', 'Washington Apple', 'cocktail-glass',
+          f'Built from {CG}. Shaken whisky, sour apple liqueur, cranberry: hazy cranberry-apple red with thin shaken froth. Recipe has no garnish.',
+          '#C0444A', froth=('#E2969A', 2))
+    build('conference', 'Conference', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred rye, bourbon, calvados, cognac, demerara syrup, Angostura, strained over one large cube resting on the base (templates/garnishes/big-ice-cube): clear deep amber; garnish: orange zest draped over the rim (templates/garnishes/orange-zest) and a lemon twist hooked over the rim beside it (templates/garnishes/lemon-twist).',
+          '#A65A22', ice=place('big-ice-cube', 67, 83.6, 0, 1.1),
+          front=place('orange-zest', 82, 54, -20, 0.9) + '\n' + place('lemon-twist', 93, 64, 0, 0.85))
+    defs, ice, mound = crushed_old_fashioned('ancient-mariner')
+    build('ancient-mariner', 'Ancient Mariner', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken demerara and Jamaican rum, lime, grapefruit, sugar, allspice dram, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: hazy deep amber. Recipe has no garnish.',
+          '#B8743A', y=57, defs=defs, ice=ice, above_rim=mound)
+    build('fancy-free', 'Fancy Free', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Stirred bourbon, maraschino, Angostura and orange bitters, strained over one large cube resting on the base (templates/garnishes/big-ice-cube): clear warm amber; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#B0682A', ice=place('big-ice-cube', 67, 83.6, 0, 1.1), front=place('orange-zest', 92, 56, -30))
+
+
+def batch26():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    twist_coupe = place('lemon-twist', 99, 46, 0, 0.85)
+    orange_of = place('orange-half-slice', 94, 57, 180, 0.95)
+    cherry_of = place('maraschino-cherry', 50, 76, -10, 0.85)
+    build('vodka-collins', 'Vodka Collins', 'highball',
+          'Built from templates/glasses/highball. Vodka, lemon and sugar stirred over ice and topped with soda: near-clear pale lemon with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel), behind #glass-outline.',
+          '#EEEDCC', ice=cubes(HB_ICE), rim=place('lemon-wheel', 87, 26, 10), layers=bubbles(HB_BUBBLES))
+    build('amaretto-stone-sour', 'Amaretto Stone Sour', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken amaretto, orange juice, lemon, sugar, strained over fresh ice: hazy golden orange with shaken froth, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice) and a cherry dropped in, resting on the ice (templates/garnishes/maraschino-cherry), veiled.',
+          '#E8A84E', froth=('#F6D29A', 2.5), ice=cubes(OF_ICE), rim=orange_of, in_glass=cherry_of, veil=True)
+    build('red-snapper', 'Red Snapper', 'highball',
+          'Built from templates/glasses/highball. Gin, tomato juice, lemon, Worcestershire, Tabasco, celery salt and pepper shaken gently, strained over fresh ice: opaque tomato red with pepper specks, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#B42E1E', ice=cubes(HB_ICE), rim=place('lemon-wedge', 86, 32, 25),
+          layers='<g id="pepper-specks" fill="#2A1408" opacity="0.8"><circle cx="48" cy="44" r="0.6"/><circle cx="72" cy="52" r="0.5"/><circle cx="82" cy="66" r="0.6"/><circle cx="56" cy="78" r="0.5"/><circle cx="76" cy="92" r="0.5"/></g>')
+    build('perfect-manhattan', 'Perfect Manhattan', 'coupe',
+          'Built from templates/glasses/coupe. Stirred rye, sweet and dry vermouth, Angostura: clear amber with a reddish cast, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#A4542A', front=twist_coupe)
+    build('brandy-old-fashioned', 'Brandy Old Fashioned', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Sugar cube, Angostura and orange muddled in the glass, brandy over ice, topped with a splash of lemon-lime soda: warm amber with a few bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice) and a cherry dropped in, resting on the ice (templates/garnishes/maraschino-cherry), veiled.',
+          '#C27C38', ice=cubes(OF_ICE), rim=orange_of, in_glass=cherry_of, veil=True,
+          layers=bubbles([(44, 72, 0.9), (84, 78, 0.8), (56, 94, 0.8), (78, 98, 0.7)]))
+    build('cynar-spritz', 'Cynar Spritz', 'wine-glass',
+          'Built from templates/glasses/wine-glass. Cynar topped with prosecco and soda over ice: bubbly deep amber-brown, overlapping cubes resting in the bowl (templates/garnishes/ice-cube); garnish: orange slice tucked into the glass (templates/garnishes/orange-half-slice), submerged part veiled.',
+          '#8A4A22', y=34, ice=cubes(WINE_ICE), in_glass=place('orange-half-slice', 76, 37, 12, 1.2), veil=True,
+          layers=bubbles([(46, 44, 1), (82, 46, 0.9), (64, 66, 0.8), (52, 58, 0.8), (77, 60, 1), (86, 38, 0.8)]))
+    build('french-95', 'French 95', 'champagne-flute',
+          'Built from templates/glasses/champagne-flute. Bourbon, lemon and sugar shaken and strained, topped with Champagne: bubbly pale honey amber; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#E6BE72', y=16, layers=bubbles(FLUTE_BUBBLES), front=place('orange-zest', 80, 12, -40, 0.75))
+    build('gin-daisy', 'Gin Daisy', 'highball',
+          'Built from templates/glasses/highball. Gin, lemon, grenadine and sugar shaken, strained over fresh ice and topped with soda: pale rosy pink with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice).',
+          '#F0B2AE', ice=cubes(HB_ICE), rim=place('orange-half-slice', 84, 31, 180, 0.95), layers=bubbles(HB_BUBBLES))
+    build('whiskey-ginger', 'Whiskey Ginger', 'highball',
+          'Built from templates/glasses/highball. Irish whiskey topped with ginger ale over ice: pale ginger amber with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#DDB86E', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('brainstorm', 'Brainstorm', 'coupe',
+          'Built from templates/glasses/coupe. Stirred Irish whiskey, dry vermouth, Bénédictine: clear golden amber, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#C8902E', front=twist_coupe)
+
+
+def batch27():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    twist_coupe = place('lemon-twist', 99, 46, 0, 0.85)
+    build('golden-fizz', 'Golden Fizz', 'highball',
+          'Built from templates/glasses/highball. Gin, lemon, sugar and egg yolk, dry-shaken then shaken, strained into a chilled glass without ice and topped with soda: golden yellow with bubbles under a pale golden head. Recipe has no garnish.',
+          '#EBCB72', y=36, froth=('#F8E8BC', 6), layers=bubbles(HB_BUBBLES))
+    build('b-and-b', 'B&amp;B', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Layered, no ice: golden Bénédictine below (#layer-benedictine), brandy floated on top (the top layer is #liquid itself). Recipe has no garnish.',
+          '#A05A20', y=80,
+          layers='<rect id="layer-benedictine" x="0" y="92" width="128" height="12" fill="#D49A2C"/>\n'
+                 '<rect id="layer-boundary" x="0" y="91.4" width="128" height="1.2" fill="#7A4414" opacity="0.6"/>')
+    build('kentucky-maid', 'Kentucky Maid', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Muddled cucumber and mint, bourbon, lime, sugar, shaken and double strained over fresh ice: hazy golden with a green cast and thin froth, overlapping cubes (templates/garnishes/ice-cube); garnish: cucumber wheel slit onto the rim (templates/garnishes/cucumber-wheel).',
+          '#D6C27A', froth=('#EDE2B2', 2), ice=cubes(OF_ICE), rim=place('cucumber-wheel', 96, 50, 12, 0.95))
+    build('slope', 'Slope', 'cocktail-glass',
+          f'Built from {CG}. Stirred rye, Punt e Mes, apricot brandy, Angostura: clear deep reddish brown, no froth; garnish: cherry dropped into the drink, resting in the point of the bowl (templates/garnishes/maraschino-cherry), veiled.',
+          '#7A3218', in_glass=place('maraschino-cherry', 64, 62, 0, 0.9), veil=True)
+    build('mexican-martini', 'Mexican Martini', 'martini-glass',
+          'Built from templates/glasses/martini-glass. Shaken reposado tequila, Cointreau, lime, orange juice, olive brine: hazy pale gold with thin shaken froth; garnish: green olives on a pick (templates/garnishes/olives-pick) leaning in the glass; submerged part veiled.',
+          '#E2CC86', froth=('#F2E4B6', 2), in_glass=place('olives-pick', 60, 54, 0, 1.0), veil=True)
+    build('treacle', 'Treacle', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Dark rum, sugar and Angostura stirred over ice, cloudy apple juice floated on top: dark molasses brown (#layer-dark-rum) under a hazy golden apple band (the top layer is #liquid itself), overlapping cubes (templates/garnishes/ice-cube); garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#D8B266', ice=cubes(OF_ICE), front=place('lemon-twist', 91, 64, 0, 0.85),
+          layers='<rect id="layer-dark-rum" x="0" y="75" width="128" height="29" fill="#5A2C14"/>\n'
+                 '<rect id="layer-boundary" x="0" y="74.4" width="128" height="1.2" fill="#3A1C0E" opacity="0.5"/>')
+    build('seventh-heaven', 'Seventh Heaven', 'cocktail-glass',
+          f'Built from {CG}. Shaken gin, maraschino, grapefruit: hazy pale blush with thin shaken froth; garnish: single mint leaf floating on the drink (templates/garnishes/mint-leaf).',
+          '#F0DCC8', froth=('#F8EEE2', 2), in_glass=place('mint-leaf', 68, 32, -8, 0.9, sx=1.1))
+    build('east-india-cocktail', 'East India Cocktail', 'coupe',
+          'Built from templates/glasses/coupe. Stirred cognac, orange curaçao, pineapple syrup, maraschino, Angostura: clear warm amber, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#B8702C', front=twist_coupe)
+    build('monte-carlo', 'Monte Carlo', 'coupe',
+          'Built from templates/glasses/coupe. Stirred rye, Bénédictine, Angostura: clear golden amber, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#BC7A2C', front=twist_coupe)
+    dome = ('<g id="frozen-dome">\n'
+            '  <path d="M44.5 22.5 C46 11 82 11 83.5 22.5 Z" fill="#F4EACA" stroke="#D8CA98" stroke-width="1" stroke-linejoin="round"/>\n'
+            '  <g fill="#FFFFFF" opacity="0.8"><circle cx="52" cy="19" r="0.7"/><circle cx="62" cy="14" r="0.7"/><circle cx="74" cy="17" r="0.6"/></g>\n'
+            '</g>')
+    build('chi-chi', 'Chi Chi', 'hurricane',
+          'Built from templates/glasses/hurricane. Blended vodka, pineapple juice, cream of coconut with ice: thick opaque creamy pale pineapple with ice-crystal specks, domed above the rim; garnish: pineapple wedge slit onto the rim (templates/garnishes/pineapple-wedge).',
+          '#F4EACA', y=23, above_rim=dome, rim=place('pineapple-wedge', 81, 31, 15, 0.72),
+          layers='<g id="frozen-texture" fill="#FFFFFF" opacity="0.8"><circle cx="56" cy="40" r="0.8"/><circle cx="70" cy="50" r="0.7"/><circle cx="62" cy="64" r="0.8"/><circle cx="52" cy="80" r="0.7"/><circle cx="76" cy="84" r="0.8"/><circle cx="64" cy="94" r="0.7"/></g>')
+
+
+def batch28():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    build('maiden-s-prayer', "Maiden's Prayer", 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, Cointreau, lemon, orange juice: hazy pale orange-gold with shaken froth. Recipe has no garnish.',
+          '#EED08A', froth=('#F8E8BE', 2.5))
+    build('fallen-angel', 'Fallen Angel', 'cocktail-glass',
+          f'Built from {CG}. Shaken gin, lime, white crème de menthe, Angostura: hazy pale lime with a faint blush and thin shaken froth. Recipe has no garnish.',
+          '#E6E6C2', froth=('#F2F2DC', 2))
+    build('italian-margarita', 'Italian Margarita', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken tequila blanco, amaretto, triple sec, lime, strained over fresh ice: hazy golden amber with thin shaken froth, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#E0B460', froth=('#F2D8A2', 2), ice=cubes(OF_ICE), rim=place('lime-wedge', 94, 56, 22, 0.9))
+    build('campari-soda', 'Campari Soda', 'highball',
+          'Built from templates/glasses/highball. Campari topped with soda over ice: bright translucent red with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice).',
+          '#D8343A', ice=cubes(HB_ICE), rim=place('orange-half-slice', 84, 31, 180, 0.95), layers=bubbles(HB_BUBBLES))
+    build('suze-and-tonic', 'Suze &amp; Tonic', 'highball',
+          'Built from templates/glasses/highball. Suze topped with tonic over ice: pale gentian yellow with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lemon wedge slit onto the rim (templates/garnishes/lemon-wedge).',
+          '#F0E28A', ice=cubes(HB_ICE), rim=place('lemon-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('coronation', 'Coronation', 'coupe',
+          'Built from templates/glasses/coupe. Stirred dry vermouth, fino sherry, maraschino, orange bitters: clear pale straw, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#EEE2B4', front=place('lemon-twist', 99, 46, 0, 0.85))
+    build('shandygaff', 'Shandygaff', 'pint-glass',
+          'Built from templates/glasses/pint-glass. Lager topped with ginger beer: hazy golden ginger with rising bubbles and a white head. Recipe has no garnish.',
+          '#E2B656', y=26, froth=('#FBF4E0', 6),
+          layers=bubbles([(54, 44, 0.9), (70, 52, 0.8), (60, 66, 0.9), (74, 78, 0.8), (58, 90, 0.8), (68, 102, 0.7), (64, 112, 0.7), (50, 58, 0.7)]))
+    build('lemon-lime-and-bitters', 'Lemon Lime &amp; Bitters', 'highball',
+          'Built from templates/glasses/highball. Lime and Angostura topped with lemon-lime soda over ice: pale blush pink with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: lime wedge slit onto the rim (templates/garnishes/lime-wedge).',
+          '#F2CCC0', ice=cubes(HB_ICE), rim=place('lime-wedge', 86, 32, 25), layers=bubbles(HB_BUBBLES))
+    build('leite-de-onca', 'Leite de Onça', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken cachaça, condensed milk, whole milk, dark crème de cacao, strained over fresh ice: creamy milk-chocolate tan with a pale froth over the cubes (templates/garnishes/ice-cube); garnish: ground cinnamon dusted on the froth (templates/garnishes/cinnamon-dust).',
+          '#D6BC9A', froth=('#EEE0CC', 3.5), ice=cubes(OF_ICE), front=place('cinnamon-dust', 64, 68, 0, 0.9))
+    build('smoky-martini', 'Smoky Martini', 'martini-glass',
+          'Built from templates/glasses/martini-glass. Stirred gin, dry vermouth, a splash of peated Scotch: near-clear with a faint smoky straw tint, no froth; garnish: lemon twist hooked over the rim, hanging into the drink (templates/garnishes/lemon-twist).',
+          '#EEE6C8', front=place('lemon-twist', 95, 36, 0, 0.85))
+
+
+def batch29():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    pineapple_hc = place('pineapple-wedge', 81, 31, 15, 0.72)
+    build('whiskey-daisy', 'Whiskey Daisy', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken bourbon, lemon, Cointreau, sugar, strained over fresh ice and topped with a splash of soda: hazy golden amber with thin froth and a few bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: orange slice (half wheel) slit onto the rim (templates/garnishes/orange-half-slice).',
+          '#D6A254', froth=('#F0D49E', 2), ice=cubes(OF_ICE), rim=place('orange-half-slice', 94, 57, 180, 0.95),
+          layers=bubbles([(44, 72, 0.9), (84, 78, 0.8), (56, 94, 0.8), (78, 98, 0.7)]))
+    build('french-pearl', 'French Pearl', 'coupe',
+          'Built from templates/glasses/coupe. Muddled mint, lime, sugar, gin and absinthe, shaken and double strained: cloudy pearly pale green with shaken froth; garnish: single mint leaf floating on the drink (templates/garnishes/mint-leaf).',
+          '#DCE4C2', froth=('#EEF0DE', 2.5), in_glass=place('mint-leaf', 72, 42, -8, 0.9, sx=1.1))
+    build('floridita', 'Floridita', 'cocktail-glass',
+          f'Built from {CG}. Shaken white rum, lime, sweet vermouth, white crème de cacao, grenadine: hazy rosy coral with thin shaken froth. Recipe has no garnish.',
+          '#E29E88', froth=('#F2C8B8', 2))
+    build('swimming-pool', 'Swimming Pool', 'hurricane',
+          'Built from templates/glasses/hurricane. Vodka, white rum, cream of coconut, cream and pineapple shaken, strained over fresh ice, blue curaçao floated on top: creamy pale pineapple with a bright blue curaçao layer at the top (#layer-blue-curacao), overlapping cubes resting in the bulb (templates/garnishes/ice-cube); garnish: pineapple wedge slit onto the rim (templates/garnishes/pineapple-wedge).',
+          '#F2EAD0', y=30, ice=cubes(HURRICANE_ICE), rim=pineapple_hc,
+          layers='<rect id="layer-blue-curacao" x="0" y="30" width="128" height="8" fill="#2E9AD0"/>\n<rect x="0" y="38" width="128" height="6" fill="#2E9AD0" opacity="0.45"/>')
+    build('tequila-mockingbird', 'Tequila Mockingbird', 'coupe',
+          'Built from templates/glasses/coupe. Shaken tequila blanco, green crème de menthe, lime: bright mint green with shaken froth; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#6CC47A', froth=('#B6E2B6', 2.5), rim=place('lime-wheel', 104, 32, 12, 0.9))
+    build('chocolate-martini', 'Chocolate Martini', 'martini-glass',
+          'Built from templates/glasses/martini-glass. Shaken vodka, dark crème de cacao, cream: creamy cocoa brown with a pale froth; garnish: grated chocolate on the froth (templates/garnishes/grated-chocolate).',
+          '#7A4E36', froth=('#B48C70', 3), front=place('grated-chocolate', 64, 32.5, 0, 1.3))
+    build('nutty-irishman', 'Nutty Irishman', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Irish cream and Frangelico stirred over ice: creamy hazelnut tan, overlapping cubes (templates/garnishes/ice-cube). Recipe has no garnish.',
+          '#C8A27C', ice=cubes(OF_ICE))
+    build('goombay-smash', 'Goombay Smash', 'hurricane',
+          'Built from templates/glasses/hurricane. Shaken dark and coconut rum, apricot brandy, pineapple and orange juice, strained over fresh ice: hazy golden orange, overlapping cubes resting in the bulb (templates/garnishes/ice-cube); garnish: pineapple wedge slit onto the rim (templates/garnishes/pineapple-wedge).',
+          '#EEB04C', y=30, ice=cubes(HURRICANE_ICE), rim=pineapple_hc)
+    build('tequila-sour', 'Tequila Sour', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Tequila, lime, sugar, egg white, dry-shaken then shaken, strained over fresh ice: pale cloudy agave straw with a thick egg-white foam over the cubes (templates/garnishes/ice-cube); garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel).',
+          '#E4DCA2', ice=cubes(OF_ICE), froth=('#FBF7E6', 6), rim=place('lime-wheel', 96, 50, 12, 0.95))
+    defs, ice, mound = crushed_old_fashioned('whiskey-cobbler')
+    mint = '<g id="garnish-mint">\n' + indent(place('mint-sprig', 72, 52, 0, 0.85), 2) + '\n</g>'
+    build('whiskey-cobbler', 'Whiskey Cobbler', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Muddled orange, sugar and bourbon shaken, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: warm orange-tinged amber; garnish: mint sprig standing in the ice (templates/garnishes/mint-sprig).',
+          '#C8883A', y=57, defs=defs, ice=ice, above_rim=mint + '\n' + mound)
+
+
+def batch30():
+    """Ten more drinks added 2026-12-10 (recipes posted through the admin API)."""
+    orange_coupe = place('orange-zest', 103, 37, -35)
+    orange_cg = place('orange-zest', 99, 25, -38)
+    build('shamrock', 'Shamrock', 'cocktail-glass',
+          f'Built from {CG}. Shaken Irish whiskey, dry vermouth, green Chartreuse, green crème de menthe: hazy pale green-gold with thin shaken froth. Recipe has no garnish.',
+          '#D6D69A', froth=('#EAEAC6', 2))
+    defs, ice, mound = crushed_old_fashioned('gin-fix')
+    build('gin-fix', 'Gin Fix', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken gin, lemon, sugar, strained over crushed ice (templates/garnishes/crushed-ice-chip, multiplied) mounded above the rim: hazy pale lemon; garnish: lemon wheel slit onto the rim (templates/garnishes/lemon-wheel).',
+          '#EEE6B4', y=57, defs=defs, ice=ice, above_rim=mound, rim=place('lemon-wheel', 96, 50, 12, 0.95))
+    build('delmonico', 'Delmonico', 'cocktail-glass',
+          f'Built from {CG}. Stirred gin, cognac, dry and sweet vermouth, Angostura: clear warm amber, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#C8883C', front=orange_cg)
+    build('ford-cocktail', 'Ford Cocktail', 'cocktail-glass',
+          f'Built from {CG}. Stirred Old Tom gin, dry vermouth, Bénédictine, orange bitters: clear pale gold, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#E8D49A', front=orange_cg)
+    build('london-calling', 'London Calling', 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, fino sherry, lemon, sugar, orange bitters: hazy pale straw with shaken froth; garnish: grapefruit zest draped over the rim (templates/garnishes/grapefruit-zest).',
+          '#EAE0B0', froth=('#F6F0D4', 2.5), front=place('grapefruit-zest', 103, 37, -35))
+    build('water-lily', 'Water Lily', 'coupe',
+          'Built from templates/glasses/coupe. Shaken gin, triple sec, crème de violette, lemon: hazy lavender with shaken froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#B8A2D2', froth=('#DCD0EA', 2.5), front=orange_coupe)
+    build('blue-moon', 'Blue Moon', 'cocktail-glass',
+          f'Built from {CG}. Shaken gin, crème de violette, lemon: hazy pale violet-blue with thin shaken froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist).',
+          '#B4B4DC', froth=('#D8D8EE', 2), front=place('lemon-twist', 95, 34, 0, 0.85))
+    build('royal-bermuda-yacht-club', 'Royal Bermuda Yacht Club', 'coupe',
+          'Built from templates/glasses/coupe. Shaken aged rum, lime, falernum, Cointreau, demerara syrup: hazy golden amber with shaken froth; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline.',
+          '#D8AC5C', froth=('#EED4A0', 2.5), rim=place('lime-wheel', 104, 32, 12, 0.9))
+    build('turf-club', 'Turf Club', 'coupe',
+          'Built from templates/glasses/coupe. Stirred Old Tom gin, sweet vermouth, Angostura: clear reddish amber, no froth; garnish: orange zest draped over the rim (templates/garnishes/orange-zest).',
+          '#9C4E26', front=orange_coupe)
+    build('coconut-margarita', 'Coconut Margarita', 'old-fashioned',
+          'Built from templates/glasses/old-fashioned. Shaken tequila blanco, triple sec, lime, cream of coconut, strained over fresh ice: creamy opaque pale coconut with a light froth over the cubes (templates/garnishes/ice-cube); garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel).',
+          '#F0ECD8', froth=('#FAF8EE', 3), ice=cubes(OF_ICE), rim=place('lime-wheel', 96, 50, 12, 0.95))
+
+
+BATCHES = {'batch3': batch3, 'batch4': batch4, 'batch5': batch5, 'batch6': batch6, 'batch7': batch7, 'batch8': batch8, 'batch9': batch9, 'batch10': batch10, 'batch11': batch11, 'batch12': batch12, 'batch13': batch13, 'batch14': batch14, 'batch15': batch15, 'batch16': batch16, 'whiskey-sour': batch_whiskey_sour, 'singapore-sling': batch_singapore_sling, 'moscow-mule': batch_moscow_mule, 'batch17': batch17, 'batch18': batch18, 'batch19': batch19, 'batch20': batch20, 'batch21': batch21, 'batch22': batch22, 'batch23': batch23, 'batch24': batch24, 'batch25': batch25, 'batch26': batch26, 'batch27': batch27, 'batch28': batch28, 'batch29': batch29, 'batch30': batch30}
 
 if __name__ == '__main__':
     make_templates()

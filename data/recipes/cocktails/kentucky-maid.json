@@ -1,0 +1,45 @@
+{
+  "id": "56e68a14-a7d4-5848-a98d-70ce1e9d1b7d",
+  "name": "Kentucky Maid",
+  "slug": "kentucky-maid",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Cucumber wheel",
+  "ingredients": [
+    {
+      "name": "Cucumber",
+      "amount": "3 slices"
+    },
+    {
+      "name": "Mint",
+      "amount": "6 leaves"
+    },
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the cucumber and mint in a shaker.",
+    "Add the bourbon, lime juice and sugar syrup.",
+    "Add ice and shake until well chilled.",
+    "Double strain into an old fashioned glass over fresh ice.",
+    "Garnish with a cucumber wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "bourbon",
+    "refreshing",
+    "herbal",
+    "sour"
+  ]
+}

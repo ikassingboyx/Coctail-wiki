@@ -1,0 +1,35 @@
+{
+  "id": "fe355ff9-290d-5f29-a5f9-dcdc171239de",
+  "name": "Freddie Fudpucker",
+  "slug": "freddie-fudpucker",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Tequila Reposado",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Galliano",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice and add the tequila and orange juice.",
+    "Stir, then float the Galliano on top.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "tequila",
+    "fruity",
+    "highball",
+    "3-ingredients"
+  ]
+}

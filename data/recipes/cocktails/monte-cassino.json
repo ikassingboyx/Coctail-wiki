@@ -1,0 +1,40 @@
+{
+  "id": "f0a45531-c480-5b88-86bf-5aeeed4135c9",
+  "name": "Monte Cassino",
+  "slug": "monte-cassino",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Double strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "rye",
+    "herbal",
+    "equal-parts",
+    "sour"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "f196d824-64e8-527d-b6d3-033f6169775f",
+  "name": "Mexican Martini",
+  "slug": "mexican-martini",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Martini glass",
+  "garnish": "Green olives on a pick",
+  "ingredients": [
+    {
+      "name": "Tequila Reposado",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Olive Brine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake for about 15 seconds until well chilled.",
+    "Strain into a chilled martini glass.",
+    "Garnish with green olives on a pick."
+  ],
+  "tags": [
+    "tequila",
+    "austin",
+    "margarita",
+    "savory"
+  ]
+}

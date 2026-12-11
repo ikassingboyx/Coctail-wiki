@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Eastside">
+  <title>Eastside</title>
+  <!-- Built from templates/glasses/coupe. Muddled cucumber and mint, gin, lime, sugar, shaken and double strained: hazy pale cucumber green with shaken froth; garnish: cucumber wheel slit onto the rim (templates/garnishes/cucumber-wheel), behind #glass-outline. -->
+  <defs>
+    <clipPath id="eastside-clip">
+      <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <ellipse cx="64" cy="88" rx="4.5" ry="3" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2"/>
+  </g>
+  <path id="glass-bowl" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#eastside-clip)">
+    <rect id="liquid" x="0" y="42" width="128" height="86" fill="#CFE3A4"/>
+    <rect id="liquid-surface" x="0" y="42" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="42" width="128" height="2.5" fill="#E8F1CF"/>
+    <path id="glass-highlight" d="M30 42 C32 52 40 59 50 62 L51 59 C43 56 37 50 36 42 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(104 32) rotate(12) scale(0.9)">
+      <circle r="9" fill="#E3F2C8" stroke="#2F6B22" stroke-width="1.8"/>
+      <circle r="7.4" fill="none" stroke="#B9DC8E" stroke-width="1"/>
+      <g fill="#F7FBEA" stroke="#B9DC8E" stroke-width="0.4"><ellipse cx="0" cy="-2.6" rx="0.9" ry="1.5"/><ellipse cx="2.4" cy="1.4" rx="0.9" ry="1.5" transform="rotate(120 2.4 1.4)"/><ellipse cx="-2.4" cy="1.4" rx="0.9" ry="1.5" transform="rotate(240 -2.4 1.4)"/></g>
+    </g>
+  </g>
+  <path id="glass-outline" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

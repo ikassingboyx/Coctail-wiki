@@ -1,0 +1,40 @@
+{
+  "id": "098f4cb0-ba07-5cb6-a504-39f891aadbd9",
+  "name": "Corn 'n' Oil",
+  "slug": "corn-n-oil",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Falernum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Pour in the falernum, lime juice and bitters.",
+    "Float the dark (blackstrap) rum on top.",
+    "Stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "barbados",
+    "spirit-forward"
+  ]
+}

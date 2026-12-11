@@ -1,0 +1,35 @@
+{
+  "id": "ad98dc19-a911-5f90-a54a-e0b42146c4a0",
+  "name": "Brainstorm",
+  "slug": "brainstorm",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "irish-whiskey",
+    "herbal",
+    "stirred"
+  ]
+}

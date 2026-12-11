@@ -1,0 +1,44 @@
+{
+  "id": "dfbff771-74a3-5c31-afb6-89731ea2cc4c",
+  "name": "Seelbach",
+  "slug": "seelbach",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Champagne flute",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "4 dashes"
+    },
+    {
+      "name": "Peychaud's Bitters",
+      "amount": "4 dashes"
+    },
+    {
+      "name": "Champagne",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the bourbon, Cointreau, Angostura bitters and Peychaud's bitters to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled champagne flute.",
+    "Top up with chilled champagne.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "sparkling",
+    "bourbon",
+    "celebration"
+  ]
+}

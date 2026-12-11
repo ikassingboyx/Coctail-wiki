@@ -1,0 +1,39 @@
+{
+  "id": "39b5391e-903c-5893-a407-28e9b10e4585",
+  "name": "Slope",
+  "slug": "slope",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Punt e Mes",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir for about 15 seconds until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "modern-classic",
+    "rye",
+    "manhattan",
+    "stirred"
+  ]
+}

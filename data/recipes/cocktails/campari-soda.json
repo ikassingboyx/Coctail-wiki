@@ -1,0 +1,32 @@
+{
+  "id": "d1d0e6f2-2e40-57d4-97aa-e4e470732750",
+  "name": "Campari Soda",
+  "slug": "campari-soda",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Campari",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the Campari.",
+    "Top up with soda water and stir gently.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "aperitivo",
+    "bitter",
+    "low-abv",
+    "2-ingredients"
+  ]
+}

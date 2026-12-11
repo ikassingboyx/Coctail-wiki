@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="El Capitán">
+  <title>El Capitán</title>
+  <!-- Built from templates/glasses/coupe. Stirred pisco, sweet vermouth, Angostura: clear reddish amber, no froth; garnish: green olive on a pick leaning in the glass (templates/garnishes/olive-pick), submerged part veiled. -->
+  <defs>
+    <clipPath id="el-capitan-clip">
+      <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <ellipse cx="64" cy="88" rx="4.5" ry="3" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2"/>
+  </g>
+  <path id="glass-bowl" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#el-capitan-clip)">
+    <rect id="liquid" x="0" y="42" width="128" height="86" fill="#9C4A24"/>
+    <rect id="liquid-surface" x="0" y="42" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <g id="garnish-in-glass">
+      <g transform="translate(66 48) scale(0.9)">
+        <path d="M-3 6 L17 -34" stroke="#A0703F" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="17" cy="-34" r="2.2" fill="#C1121F" stroke="#7F0A14" stroke-width="1"/>
+        <ellipse rx="8" ry="6" transform="rotate(-63)" fill="#8DA33B" stroke="#5B6E1E" stroke-width="1.8"/>
+        <circle cx="3" cy="-6" r="2.3" fill="#D7301F" stroke="#8F1C12" stroke-width="0.8"/>
+        <ellipse cx="-3" cy="1" rx="1.4" ry="2.6" transform="rotate(-25 -3 1)" fill="#FFFFFF" opacity="0.55"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="43" width="128" height="85" fill="#9C4A24" opacity="0.35"/>
+    <path id="glass-highlight" d="M30 42 C32 52 40 59 50 62 L51 59 C43 56 37 50 36 42 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

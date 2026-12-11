@@ -1,0 +1,39 @@
+{
+  "id": "5fbb4b6b-86c2-5172-844b-ca31a80f05e7",
+  "name": "Water Lily",
+  "slug": "water-lily",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Crème de Violette",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "floral",
+    "equal-parts"
+  ]
+}

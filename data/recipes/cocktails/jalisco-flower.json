@@ -1,0 +1,40 @@
+{
+  "id": "0ad67ce2-4718-5239-af19-baf0d406762e",
+  "name": "Jalisco Flower",
+  "slug": "jalisco-flower",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Champagne flute",
+  "garnish": "Grapefruit twist",
+  "ingredients": [
+    {
+      "name": "Tequila Reposado",
+      "amount": "30 ml"
+    },
+    {
+      "name": "St-Germain",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the tequila, St-Germain and grapefruit juice to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled champagne flute.",
+    "Top up with chilled champagne.",
+    "Garnish with a grapefruit twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "tequila",
+    "sparkling",
+    "floral"
+  ]
+}

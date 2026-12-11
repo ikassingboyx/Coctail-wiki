@@ -1,0 +1,36 @@
+{
+  "id": "c289c70a-8718-5c17-a9e8-0a3fe2208d98",
+  "name": "Kingston Negroni",
+  "slug": "kingston-negroni",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "rum",
+    "bitter",
+    "negroni",
+    "stirred"
+  ]
+}

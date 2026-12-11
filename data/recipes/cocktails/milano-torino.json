@@ -1,0 +1,32 @@
+{
+  "id": "7df1ec6c-1b09-51cb-86fd-c943192d1cc6",
+  "name": "Milano-Torino",
+  "slug": "milano-torino",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Add the Campari and sweet vermouth.",
+    "Stir for about 10 seconds.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "aperitivo",
+    "bitter",
+    "low-abv",
+    "2-ingredients"
+  ]
+}

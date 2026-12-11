@@ -1,0 +1,35 @@
+{
+  "id": "e0db3908-eb41-50fb-90a8-115eba31999f",
+  "name": "Lemon Lime & Bitters",
+  "slug": "lemon-lime-and-bitters",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "4 dashes"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the lime juice and Angostura bitters.",
+    "Top up with lemon-lime soda and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "australian",
+    "low-abv",
+    "refreshing",
+    "3-ingredients"
+  ]
+}

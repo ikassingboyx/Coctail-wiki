@@ -1,0 +1,39 @@
+{
+  "id": "a9c453ac-c917-50f2-b964-d9b8495c2b2b",
+  "name": "Maiden's Prayer",
+  "slug": "maiden-s-prayer",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "savoy",
+    "sour",
+    "fruity"
+  ]
+}

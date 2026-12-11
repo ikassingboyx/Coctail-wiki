@@ -1,0 +1,36 @@
+{
+  "id": "d8a8a508-d7ff-5955-b10f-ba109cfef0e7",
+  "name": "Chi Chi",
+  "slug": "chi-chi",
+  "difficulty": "easy",
+  "preparationMethod": "blend",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a blender with a cup of ice.",
+    "Blend until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "classic",
+    "vodka",
+    "tropical",
+    "creamy",
+    "frozen"
+  ]
+}

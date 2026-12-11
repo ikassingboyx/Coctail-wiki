@@ -1,0 +1,41 @@
+{
+  "id": "971ff131-7e95-5083-8118-8e34b973c025",
+  "name": "Airmail",
+  "slug": "airmail",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Gold Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the rum, lime juice and honey syrup to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Top up with chilled champagne.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "sparkling",
+    "honey",
+    "celebration"
+  ]
+}

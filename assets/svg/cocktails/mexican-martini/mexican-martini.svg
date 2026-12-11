@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Mexican Martini">
+  <title>Mexican Martini</title>
+  <!-- Built from templates/glasses/martini-glass. Shaken reposado tequila, Cointreau, lime, orange juice, olive brine: hazy pale gold with thin shaken froth; garnish: green olives on a pick (templates/garnishes/olives-pick) leaning in the glass; submerged part veiled. -->
+  <defs>
+    <clipPath id="mexican-martini-clip">
+      <path d="M22 22 H106 L66 70 H62 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="26" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62.25" y="69" width="3.5" height="45" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+  </g>
+  <path id="glass-bowl" d="M22 22 H106 L66 70 H62 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#mexican-martini-clip)">
+    <rect id="liquid" x="0" y="30" width="128" height="98" fill="#E2CC86"/>
+    <rect id="liquid-surface" x="0" y="30" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="30" width="128" height="2" fill="#F2E4B6"/>
+    <g id="garnish-in-glass">
+      <g transform="translate(60 54)">
+        <path d="M-3 6 L17 -34" stroke="#A0703F" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="17" cy="-34" r="2.2" fill="#C1121F" stroke="#7F0A14" stroke-width="1"/>
+        <ellipse cx="9.6" cy="-19.2" rx="6.4" ry="5" transform="rotate(-63 9.6 -19.2)" fill="#8DA33B" stroke="#5B6E1E" stroke-width="1.6"/>
+        <circle cx="12" cy="-23.8" r="1.9" fill="#D7301F" stroke="#8F1C12" stroke-width="0.7"/>
+        <ellipse cx="7.2" cy="-18.4" rx="1.1" ry="2.1" transform="rotate(-25 7.2 -18.4)" fill="#FFFFFF" opacity="0.55"/>
+        <ellipse cx="4.8" cy="-9.6" rx="6.4" ry="5" transform="rotate(-63 4.8 -9.6)" fill="#8DA33B" stroke="#5B6E1E" stroke-width="1.6"/>
+        <circle cx="7.2" cy="-14.2" r="1.9" fill="#D7301F" stroke="#8F1C12" stroke-width="0.7"/>
+        <ellipse cx="2.4" cy="-8.8" rx="1.1" ry="2.1" transform="rotate(-25 2.4 -8.8)" fill="#FFFFFF" opacity="0.55"/>
+        <ellipse cx="0" cy="0" rx="6.4" ry="5" transform="rotate(-63 0 0)" fill="#8DA33B" stroke="#5B6E1E" stroke-width="1.6"/>
+        <circle cx="2.4" cy="-4.6" r="1.9" fill="#D7301F" stroke="#8F1C12" stroke-width="0.7"/>
+        <ellipse cx="-2.4" cy="0.8" rx="1.1" ry="2.1" transform="rotate(-25 -2.4 0.8)" fill="#FFFFFF" opacity="0.55"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="31" width="128" height="97" fill="#E2CC86" opacity="0.35"/>
+    <path id="glass-highlight" d="M33 28 L56 56 L59 53 L39 28 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M22 22 H106 L66 70 H62 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

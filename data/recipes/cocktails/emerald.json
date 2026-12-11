@@ -1,0 +1,35 @@
+{
+  "id": "698532a0-799a-5361-9d25-0ce5e3b80d02",
+  "name": "Emerald",
+  "slug": "emerald",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Irish Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "irish-whiskey",
+    "manhattan",
+    "stirred"
+  ]
+}

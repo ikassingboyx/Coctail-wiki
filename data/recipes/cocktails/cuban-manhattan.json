@@ -1,0 +1,36 @@
+{
+  "id": "e84e2320-c321-5a4c-b0c0-c7ad452d3576",
+  "name": "Cuban Manhattan",
+  "slug": "cuban-manhattan",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Aged Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "spirit-forward",
+    "manhattan",
+    "stirred"
+  ]
+}

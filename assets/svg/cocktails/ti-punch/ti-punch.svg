@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Ti' Punch">
+  <title>Ti' Punch</title>
+  <!-- Built from templates/glasses/old-fashioned. Rhum agricole, a squeezed lime coin and cane syrup stirred in the glass, served without ice: a short pour of near-clear pale straw. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="ti-punch-clip">
+      <path d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#ti-punch-clip)">
+    <rect id="liquid" x="0" y="84" width="128" height="20" fill="#EEE3B2"/>
+    <rect id="liquid-surface" x="0" y="84" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M38 62 H43 V104 H39 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M30 54 H98 L95 113 C95 116.5 93 118 90 118 H38 C35 118 33 116.5 33 113 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M33.5 104 H94.5" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

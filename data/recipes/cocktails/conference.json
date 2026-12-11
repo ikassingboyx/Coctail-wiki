@@ -1,0 +1,48 @@
+{
+  "id": "124a19a7-74b5-5e9f-8c9d-7b4e5a2e701b",
+  "name": "Conference",
+  "slug": "conference",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist and orange twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Bourbon",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Calvados",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a lemon twist and an orange twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "old-fashioned",
+    "split-base",
+    "spirit-forward",
+    "stirred"
+  ]
+}

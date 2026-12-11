@@ -1,0 +1,35 @@
+{
+  "id": "e62d8e94-95ef-5140-ba42-94d10c986134",
+  "name": "Lime Rickey",
+  "slug": "lime-rickey",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the lime juice and sugar syrup.",
+    "Top up with soda water and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "non-alcoholic",
+    "mocktail",
+    "refreshing",
+    "3-ingredients"
+  ]
+}

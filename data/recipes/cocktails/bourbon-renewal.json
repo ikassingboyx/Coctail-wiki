@@ -1,0 +1,43 @@
+{
+  "id": "aff7004e-1027-501f-8157-b28252bc7fcd",
+  "name": "Bourbon Renewal",
+  "slug": "bourbon-renewal",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Crème de Cassis",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "bourbon",
+    "sour",
+    "fruity"
+  ]
+}

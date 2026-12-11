@@ -1,0 +1,36 @@
+{
+  "id": "8eefd72a-9c1a-596a-b949-740194ba9b68",
+  "name": "Gin Rickey",
+  "slug": "gin-rickey",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the gin and lime juice.",
+    "Top up with soda water and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "classic",
+    "highball",
+    "gin",
+    "refreshing",
+    "3-ingredients"
+  ]
+}

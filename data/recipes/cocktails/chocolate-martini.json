@@ -1,0 +1,36 @@
+{
+  "id": "d93cc059-a2dc-5f8e-8b27-43b400262323",
+  "name": "Chocolate Martini",
+  "slug": "chocolate-martini",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Martini glass",
+  "garnish": "Grated chocolate",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dark Crème de Cacao",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled martini glass.",
+    "Garnish with grated chocolate."
+  ],
+  "tags": [
+    "vodka",
+    "chocolate",
+    "creamy",
+    "dessert",
+    "3-ingredients"
+  ]
+}

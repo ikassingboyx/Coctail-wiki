@@ -1,0 +1,45 @@
+{
+  "id": "7a75521b-d4dd-58a6-82cb-f8946b9606dd",
+  "name": "Southside Royale",
+  "slug": "southside-royale",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Champagne flute",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the mint, gin, lime juice and sugar syrup to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Double strain into a chilled champagne flute.",
+    "Top up with chilled champagne.",
+    "Garnish with a mint leaf."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "sparkling",
+    "herbal",
+    "celebration"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "f10e9703-494c-59a9-8a82-758d45841bb5",
+  "name": "Colorado Bulldog",
+  "slug": "colorado-bulldog",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the vodka, coffee liqueur and cream.",
+    "Top up with cola and stir gently."
+  ],
+  "tags": [
+    "classic",
+    "vodka",
+    "coffee",
+    "creamy"
+  ]
+}

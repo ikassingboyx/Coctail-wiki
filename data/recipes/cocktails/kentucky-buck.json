@@ -1,0 +1,50 @@
+{
+  "id": "8996dc9b-bb61-5f68-88e6-c07ffe00f288",
+  "name": "Kentucky Buck",
+  "slug": "kentucky-buck",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Strawberries",
+      "amount": "1"
+    },
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Muddle the strawberries in a shaker (one ripe berry is enough).",
+    "Add the bourbon, lemon juice, sugar syrup and Angostura bitters.",
+    "Add ice and shake until well chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Top up with ginger beer.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "modern-classic",
+    "bourbon",
+    "highball",
+    "fruity",
+    "buck"
+  ]
+}

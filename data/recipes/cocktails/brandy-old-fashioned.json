@@ -1,0 +1,44 @@
+{
+  "id": "7e1b9bed-31d1-5119-bad1-5e6d095c001f",
+  "name": "Brandy Old Fashioned",
+  "slug": "brandy-old-fashioned",
+  "difficulty": "medium",
+  "preparationMethod": "muddle",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice and cherry",
+  "ingredients": [
+    {
+      "name": "Sugar Cube",
+      "amount": "1"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Orange",
+      "amount": "1 slice"
+    },
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Muddle the sugar cube, Angostura bitters and orange in an old fashioned glass.",
+    "Fill the glass with ice and add the brandy.",
+    "Top with a splash of lemon-lime soda and stir gently.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "tags": [
+    "classic",
+    "brandy",
+    "old-fashioned",
+    "wisconsin",
+    "sweet"
+  ]
+}

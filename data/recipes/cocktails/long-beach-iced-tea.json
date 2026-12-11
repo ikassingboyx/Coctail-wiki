@@ -1,0 +1,58 @@
+{
+  "id": "fbb0afc3-ff6e-5f7c-9c8b-d6ba345c4a2e",
+  "name": "Long Beach Iced Tea",
+  "slug": "long-beach-iced-tea",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "15 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Tequila Blanco",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the cranberry to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Top with cranberry juice.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "party",
+    "vodka",
+    "gin",
+    "rum",
+    "tequila",
+    "strong"
+  ]
+}

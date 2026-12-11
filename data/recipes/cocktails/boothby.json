@@ -1,0 +1,44 @@
+{
+  "id": "67f7b346-cfc1-5b9e-bda8-8c43c0562c77",
+  "name": "Boothby",
+  "slug": "boothby",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Champagne",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add the rye, sweet vermouth, Angostura bitters and orange bitters to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Top with chilled champagne.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "sparkling",
+    "manhattan"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "f28cd238-21de-54d5-8e9e-2d0d7c7d7702",
+  "name": "Red Hook",
+  "slug": "red-hook",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Punt e Mes",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "modern-classic",
+    "spirit-forward",
+    "whiskey",
+    "rye",
+    "stirred"
+  ]
+}

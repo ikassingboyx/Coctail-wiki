@@ -1,0 +1,39 @@
+{
+  "id": "a54fbc28-96e0-5b37-b630-0fb01304f7e1",
+  "name": "Mexican Firing Squad",
+  "slug": "mexican-firing-squad",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Tequila Reposado",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "4 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "tequila",
+    "sour",
+    "fruity"
+  ]
+}

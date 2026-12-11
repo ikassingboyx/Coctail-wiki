@@ -1,0 +1,36 @@
+{
+  "id": "36963ed0-3070-5068-bdcc-f47cdcd05b91",
+  "name": "St-Germain Spritz",
+  "slug": "st-germain-spritz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "St-Germain",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add the St-Germain.",
+    "Top up with prosecco and soda water, then stir gently.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "spritz",
+    "sparkling",
+    "floral",
+    "low-abv"
+  ]
+}

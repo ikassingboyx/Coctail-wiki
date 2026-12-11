@@ -1,0 +1,45 @@
+{
+  "id": "caf25276-c8cb-53a2-9a53-d9f5eaa48491",
+  "name": "Golden Fizz",
+  "slug": "golden-fizz",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Egg Yolk",
+      "amount": "1"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add everything except the soda water to a shaker without ice.",
+    "Dry shake hard to emulsify the egg yolk.",
+    "Add ice and shake again until well chilled.",
+    "Strain into a chilled highball glass without ice.",
+    "Top up with soda water."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "fizz",
+    "egg-yolk",
+    "brunch"
+  ]
+}

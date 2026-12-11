@@ -1,0 +1,35 @@
+{
+  "id": "d3c5739b-087e-520b-9355-fd8aafd878ec",
+  "name": "Turf Club",
+  "slug": "turf-club",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "martini",
+    "stirred"
+  ]
+}

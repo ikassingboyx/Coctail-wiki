@@ -1,0 +1,46 @@
+{
+  "id": "bbe1c293-f4a8-5133-bcdd-2b27b32ae0e6",
+  "name": "Ancient Mariner",
+  "slug": "ancient-mariner",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Demerara Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grapefruit Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Allspice Dram",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake for about 15 seconds until well chilled.",
+    "Strain into an old fashioned glass over crushed ice."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "spiced",
+    "beachbum-berry"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "e577d764-0db5-572e-9bbf-f24fc1c2c7ff",
+  "name": "Brandy Daisy",
+  "slug": "brandy-daisy",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Splash"
+    }
+  ],
+  "steps": [
+    "Add the brandy, orange curaçao and lemon juice to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Top with a splash of soda water.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "brandy",
+    "sour",
+    "jerry-thomas"
+  ]
+}

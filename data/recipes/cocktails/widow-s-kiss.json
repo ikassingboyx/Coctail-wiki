@@ -1,0 +1,41 @@
+{
+  "id": "ec09d848-ce4f-5ef1-b3cd-92ca96a1e494",
+  "name": "Widow's Kiss",
+  "slug": "widow-s-kiss",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Calvados",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "spirit-forward",
+    "brandy",
+    "apple",
+    "herbal",
+    "stirred"
+  ]
+}

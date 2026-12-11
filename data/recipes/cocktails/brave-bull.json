@@ -1,0 +1,31 @@
+{
+  "id": "4b6c064c-d50e-5557-bbe4-cf0a54e05660",
+  "name": "Brave Bull",
+  "slug": "brave-bull",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Add the tequila and coffee liqueur.",
+    "Stir gently.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "tequila",
+    "coffee",
+    "2-ingredients"
+  ]
+}

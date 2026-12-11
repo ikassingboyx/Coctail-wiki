@@ -1,0 +1,38 @@
+{
+  "id": "d206f87b-6c5e-50f3-abea-07fb4ffd3d4d",
+  "name": "Brandy Sour",
+  "slug": "brandy-sour",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "classic",
+    "brandy",
+    "sour"
+  ]
+}

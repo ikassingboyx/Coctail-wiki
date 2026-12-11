@@ -1,0 +1,33 @@
+{
+  "id": "adaf760e-b11b-5928-a546-d603b70bf027",
+  "name": "Kalimotxo",
+  "slug": "kalimotxo",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Dry Red Wine",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Cola",
+      "amount": "90 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the red wine.",
+    "Top up with cola and stir gently.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "classic",
+    "wine",
+    "spanish",
+    "basque",
+    "low-abv",
+    "2-ingredients"
+  ]
+}

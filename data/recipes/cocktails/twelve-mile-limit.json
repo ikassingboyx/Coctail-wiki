@@ -1,0 +1,43 @@
+{
+  "id": "4dd4a38a-ae91-5fa3-89ad-b5ef4e518f67",
+  "name": "Twelve Mile Limit",
+  "slug": "twelve-mile-limit",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Rye Whiskey",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Brandy",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake for about 15 seconds until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "prohibition",
+    "rum",
+    "sour"
+  ]
+}

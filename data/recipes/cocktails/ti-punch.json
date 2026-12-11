@@ -1,0 +1,36 @@
+{
+  "id": "73d06084-c50b-50c9-9f3d-3a59e0550265",
+  "name": "Ti' Punch",
+  "slug": "ti-punch",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Rhum Agricole",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "1 lime coin, squeezed"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "5 ml"
+    }
+  ],
+  "steps": [
+    "Pour the syrup (cane syrup is traditional) into an old fashioned glass.",
+    "Add the lime juice by squeezing a coin of lime, mostly peel, into the glass, then drop the coin in.",
+    "Add the rhum agricole.",
+    "Stir with a bar spoon and serve without ice, or with a single cube if you prefer."
+  ],
+  "tags": [
+    "classic",
+    "rum",
+    "martinique",
+    "spirit-forward",
+    "3-ingredients"
+  ]
+}

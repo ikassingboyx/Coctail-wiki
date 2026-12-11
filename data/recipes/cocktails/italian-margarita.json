@@ -1,0 +1,40 @@
+{
+  "id": "fa2c0c76-0bcf-5a24-9bb5-6fb11a0f50ce",
+  "name": "Italian Margarita",
+  "slug": "italian-margarita",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "tequila",
+    "margarita",
+    "amaretto",
+    "sour",
+    "fruity"
+  ]
+}

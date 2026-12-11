@@ -1,0 +1,35 @@
+{
+  "id": "1d3bc8e9-519c-5209-a284-4da544777f86",
+  "name": "Poinsettia",
+  "slug": "poinsettia",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Cranberry Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Triple Sec",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Pour the cranberry juice and triple sec into a chilled flute.",
+    "Top up with chilled champagne.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "sparkling",
+    "holiday",
+    "celebration",
+    "fruity",
+    "3-ingredients"
+  ]
+}

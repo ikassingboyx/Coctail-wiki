@@ -1,0 +1,40 @@
+{
+  "id": "4811d7c6-2354-53bc-bcf2-9fa3e8475842",
+  "name": "Treacle",
+  "slug": "treacle",
+  "difficulty": "easy",
+  "preparationMethod": "layer",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Dark Rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Cloudy Apple Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Fill an old fashioned glass with ice.",
+    "Add the dark rum, sugar syrup and Angostura bitters and stir.",
+    "Float the apple juice on top.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "rum",
+    "old-fashioned",
+    "apple",
+    "london"
+  ]
+}

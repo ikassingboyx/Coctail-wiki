@@ -1,0 +1,36 @@
+{
+  "id": "27db0983-0030-5ab0-bc35-d909cbf8c7ec",
+  "name": "Whiskey Cobbler",
+  "slug": "whiskey-cobbler",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Orange",
+      "amount": "2 slices"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the orange with the sugar syrup in a shaker.",
+    "Add the bourbon.",
+    "Add ice and shake until well chilled.",
+    "Strain into an old fashioned glass over crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "classic",
+    "bourbon",
+    "cobbler",
+    "jerry-thomas"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "dd5c6925-c763-5444-b491-ffea06845811",
+  "name": "Tequila Mockingbird",
+  "slug": "tequila-mockingbird",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Green Crème de Menthe",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "tequila",
+    "minty",
+    "sour",
+    "3-ingredients"
+  ]
+}

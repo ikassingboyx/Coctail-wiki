@@ -1,0 +1,32 @@
+{
+  "id": "9344e928-cde1-557b-89e7-76fd8bb9e2bd",
+  "name": "Tinto de Verano",
+  "slug": "tinto-de-verano",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Dry Red Wine",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a large glass with ice.",
+    "Add the red wine.",
+    "Top up with lemon-lime soda (Spanish lemon soda such as La Casera is traditional) and stir gently.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "classic",
+    "wine",
+    "spanish",
+    "low-abv",
+    "2-ingredients"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "99aead30-975a-51b6-9c88-95c3032f2b87",
+  "name": "Amaretto Stone Sour",
+  "slug": "amaretto-stone-sour",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice and cherry",
+  "ingredients": [
+    {
+      "name": "Amaretto",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "tags": [
+    "amaretto",
+    "sour",
+    "fruity",
+    "nutty"
+  ]
+}

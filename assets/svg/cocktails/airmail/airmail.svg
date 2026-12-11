@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Airmail">
+  <title>Airmail</title>
+  <!-- Built from templates/glasses/coupe. Shaken gold rum, lime, honey syrup, topped with Champagne: bubbly pale honey gold; garnish: lime wheel slit onto the rim (templates/garnishes/lime-wheel), behind #glass-outline. -->
+  <defs>
+    <clipPath id="airmail-clip">
+      <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <ellipse cx="64" cy="88" rx="4.5" ry="3" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2"/>
+  </g>
+  <path id="glass-bowl" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#airmail-clip)">
+    <rect id="liquid" x="0" y="42" width="128" height="86" fill="#EBCF84"/>
+    <rect id="liquid-surface" x="0" y="42" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="44" cy="46" r="0.8"/><circle cx="84" cy="47" r="0.9"/><circle cx="56" cy="54" r="0.7"/><circle cx="72" cy="58" r="0.8"/><circle cx="64" cy="48" r="0.7"/></g>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M30 42 C32 52 40 59 50 62 L51 59 C43 56 37 50 36 42 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="garnish-rim">
+    <g transform="translate(104 32) rotate(12) scale(0.9)">
+      <circle r="11" fill="#5E8F1F"/>
+      <circle r="9.6" fill="#F3F7D9"/>
+      <circle r="8.4" fill="#A8D45A"/>
+      <path d="M0 0 L8 0 M0 0 L5.7 5.7 M0 0 L0 8 M0 0 L-5.7 5.7 M0 0 L-8 0 M0 0 L-5.7 -5.7 M0 0 L0 -8 M0 0 L5.7 -5.7" stroke="#F3F7D9" stroke-width="1.1" stroke-linecap="round"/>
+      <circle r="1.4" fill="#F3F7D9"/>
+      <circle r="11" fill="none" stroke="#3F6B12" stroke-width="1.6"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

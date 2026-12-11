@@ -1,0 +1,44 @@
+{
+  "id": "e39a3736-cda4-5024-b116-07cdd623e82d",
+  "name": "La Louisiane",
+  "slug": "la-louisiane",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Peychaud's Bitters",
+      "amount": "3 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a maraschino cherry."
+  ],
+  "tags": [
+    "classic",
+    "new-orleans",
+    "rye",
+    "spirit-forward",
+    "stirred"
+  ]
+}

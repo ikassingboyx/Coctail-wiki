@@ -1,0 +1,36 @@
+{
+  "id": "a42c93ef-9c4d-58e6-8ccb-e719825909f1",
+  "name": "Gin Buck",
+  "slug": "gin-buck",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Ale",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the gin and lemon juice.",
+    "Top up with ginger ale and stir gently.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "highball",
+    "buck",
+    "3-ingredients"
+  ]
+}

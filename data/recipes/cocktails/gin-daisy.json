@@ -1,0 +1,45 @@
+{
+  "id": "c7a7c157-62de-58b3-b90b-c8c20c7c05ea",
+  "name": "Gin Daisy",
+  "slug": "gin-daisy",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the gin, lemon juice, grenadine and sugar syrup to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Top up with soda water.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "sour",
+    "fizzy",
+    "jerry-thomas"
+  ]
+}

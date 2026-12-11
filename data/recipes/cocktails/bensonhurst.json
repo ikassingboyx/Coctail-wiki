@@ -1,0 +1,39 @@
+{
+  "id": "e2d35023-58a2-5d8c-a93e-2e2f8022cda7",
+  "name": "Bensonhurst",
+  "slug": "bensonhurst",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Cynar",
+      "amount": "5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "modern-classic",
+    "rye",
+    "bitter",
+    "spirit-forward",
+    "stirred"
+  ]
+}

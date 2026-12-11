@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pink Gin">
+  <title>Pink Gin</title>
+  <!-- Built from templates/glasses/coupe. Stirred gin and Angostura: clear pale pink, no froth; garnish: lemon twist hooked over the rim (templates/garnishes/lemon-twist). -->
+  <defs>
+    <clipPath id="pink-gin-clip">
+      <path d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="24" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="62" y="67" width="4" height="47" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <ellipse cx="64" cy="88" rx="4.5" ry="3" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2"/>
+  </g>
+  <path id="glass-bowl" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#pink-gin-clip)">
+    <rect id="liquid" x="0" y="42" width="128" height="86" fill="#EFC2BC"/>
+    <rect id="liquid-surface" x="0" y="42" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="ice"></g>
+    <path id="glass-highlight" d="M30 42 C32 52 40 59 50 62 L51 59 C43 56 37 50 36 42 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path id="glass-outline" d="M20 36 H108 C108 58 90 68 64 68 C38 68 20 58 20 36 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <g id="garnish-front">
+    <g transform="translate(99 46) scale(0.85)">
+      <path d="M-6 -13 C6 -13 6 -6 0 -5 C-6 -4 -6 3 0 3 C6 3 6 10 -6 12" fill="none" stroke="#B08F00" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-6 -13 C6 -13 6 -6 0 -5 C-6 -4 -6 3 0 3 C6 3 6 10 -6 12" fill="none" stroke="#F2CF1D" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

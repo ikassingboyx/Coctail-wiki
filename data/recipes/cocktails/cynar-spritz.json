@@ -1,0 +1,36 @@
+{
+  "id": "cfe8b61b-4cd8-5b39-8aa2-fb194083aeb6",
+  "name": "Cynar Spritz",
+  "slug": "cynar-spritz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Wine glass",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Cynar",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Prosecco",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add the Cynar.",
+    "Top up with prosecco and soda water, then stir gently.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "modern-classic",
+    "spritz",
+    "amaro",
+    "bitter",
+    "low-abv"
+  ]
+}

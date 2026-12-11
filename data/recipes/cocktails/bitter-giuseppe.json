@@ -1,0 +1,40 @@
+{
+  "id": "00b1de95-658f-5366-9d72-3af9841e3366",
+  "name": "Bitter Giuseppe",
+  "slug": "bitter-giuseppe",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Cynar",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "6 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir for about 30 seconds until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "bitter",
+    "amaro",
+    "low-abv",
+    "stirred"
+  ]
+}

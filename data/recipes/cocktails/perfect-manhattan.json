@@ -1,0 +1,39 @@
+{
+  "id": "c2526f0a-53ca-5b10-af23-766fbbe8f5c0",
+  "name": "Perfect Manhattan",
+  "slug": "perfect-manhattan",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "manhattan",
+    "stirred"
+  ]
+}

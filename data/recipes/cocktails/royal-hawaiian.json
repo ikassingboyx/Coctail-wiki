@@ -1,0 +1,38 @@
+{
+  "id": "221ce049-3025-5875-acd7-d3ba3adcb33b",
+  "name": "Royal Hawaiian",
+  "slug": "royal-hawaiian",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "tropical",
+    "nutty"
+  ]
+}

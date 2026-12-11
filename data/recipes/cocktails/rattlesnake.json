@@ -1,0 +1,44 @@
+{
+  "id": "e50ad170-7049-538e-aa18-e0442a40cd2c",
+  "name": "Rattlesnake",
+  "slug": "rattlesnake",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice.",
+    "Dry shake hard to froth the egg white.",
+    "Add ice and shake again until well chilled.",
+    "Double strain into a chilled coupe."
+  ],
+  "tags": [
+    "classic",
+    "rye",
+    "sour",
+    "egg-white",
+    "savoy"
+  ]
+}

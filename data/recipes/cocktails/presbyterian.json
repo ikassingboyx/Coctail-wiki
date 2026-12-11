@@ -1,0 +1,36 @@
+{
+  "id": "2853083e-a0fa-5a18-86c6-eebdfc485cc4",
+  "name": "Presbyterian",
+  "slug": "presbyterian",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Scotch Whisky",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Ginger Ale",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the scotch.",
+    "Top up with ginger ale and soda water, then stir gently.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "whiskey",
+    "scotch",
+    "highball",
+    "3-ingredients"
+  ]
+}

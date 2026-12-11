@@ -1,0 +1,32 @@
+{
+  "id": "ea8fccd5-5018-56e3-bf13-b66c2437d07d",
+  "name": "Suze & Tonic",
+  "slug": "suze-and-tonic",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Suze",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Tonic Water",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the Suze.",
+    "Top up with tonic water and stir gently.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "aperitif",
+    "french",
+    "bitter",
+    "low-abv",
+    "2-ingredients"
+  ]
+}

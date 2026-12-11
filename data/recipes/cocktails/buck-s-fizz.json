@@ -1,0 +1,31 @@
+{
+  "id": "9dbcc6b2-d7ad-5093-bc8b-8c929ce2454d",
+  "name": "Buck's Fizz",
+  "slug": "buck-s-fizz",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Champagne flute",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Orange Juice",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Champagne",
+      "amount": "100 ml"
+    }
+  ],
+  "steps": [
+    "Pour the orange juice into a chilled flute.",
+    "Top up slowly with chilled champagne.",
+    "Stir gently."
+  ],
+  "tags": [
+    "classic",
+    "sparkling",
+    "brunch",
+    "celebration",
+    "2-ingredients"
+  ]
+}

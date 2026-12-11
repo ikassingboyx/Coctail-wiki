@@ -1,0 +1,45 @@
+{
+  "id": "00e4409c-3609-5c64-a1ad-b5df05840c56",
+  "name": "French Pearl",
+  "slug": "french-pearl",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Mint leaf",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "6 leaves"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Absinthe",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the mint with the lime juice and sugar syrup in a shaker.",
+    "Add the gin and absinthe.",
+    "Add ice and shake hard until well chilled.",
+    "Double strain into a chilled coupe.",
+    "Garnish with a mint leaf."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "absinthe",
+    "herbal",
+    "pegu-club"
+  ]
+}

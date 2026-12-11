@@ -1,0 +1,40 @@
+{
+  "id": "a4bcd8e3-d25c-5648-aab1-f133acb9a10d",
+  "name": "Coronation",
+  "slug": "coronation",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Dry Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fino Sherry",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "sherry",
+    "low-abv",
+    "aperitif",
+    "stirred"
+  ]
+}

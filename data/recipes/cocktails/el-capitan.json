@@ -1,0 +1,36 @@
+{
+  "id": "0d236457-4aa6-5d38-845c-6ec922a1df72",
+  "name": "El Capitán",
+  "slug": "el-capitan",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Green olive",
+  "ingredients": [
+    {
+      "name": "Pisco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sweet Red Vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "1 dash"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a green olive."
+  ],
+  "tags": [
+    "classic",
+    "pisco",
+    "peru",
+    "manhattan",
+    "stirred"
+  ]
+}

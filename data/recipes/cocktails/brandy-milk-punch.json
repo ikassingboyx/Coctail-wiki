@@ -1,0 +1,40 @@
+{
+  "id": "e43c30ce-604a-5e08-8850-15c079cbdd22",
+  "name": "Brandy Milk Punch",
+  "slug": "brandy-milk-punch",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Whole Milk",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Vanilla Extract",
+      "amount": "2.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard until frothy and well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Dust with freshly grated nutmeg."
+  ],
+  "tags": [
+    "classic",
+    "new-orleans",
+    "brandy",
+    "creamy",
+    "brunch"
+  ]
+}

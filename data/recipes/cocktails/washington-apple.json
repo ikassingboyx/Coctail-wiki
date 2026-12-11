@@ -1,0 +1,35 @@
+{
+  "id": "27d20f01-e64b-594e-8e59-e51ef81641d8",
+  "name": "Washington Apple",
+  "slug": "washington-apple",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Whisky",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sour Apple Liqueur",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cranberry Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake for about 20 seconds until well chilled.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "whisky",
+    "apple",
+    "fruity",
+    "party",
+    "3-ingredients"
+  ]
+}

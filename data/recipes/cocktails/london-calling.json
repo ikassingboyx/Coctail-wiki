@@ -1,0 +1,43 @@
+{
+  "id": "2335f799-6c32-55c2-86f9-cd50c6514cad",
+  "name": "London Calling",
+  "slug": "london-calling",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grapefruit twist",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Fino Sherry",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a grapefruit twist."
+  ],
+  "tags": [
+    "modern-classic",
+    "gin",
+    "sherry",
+    "sour"
+  ]
+}

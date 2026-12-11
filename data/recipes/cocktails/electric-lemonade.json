@@ -1,0 +1,40 @@
+{
+  "id": "70e89f91-7419-51c4-9d87-3a91f6a01556",
+  "name": "Electric Lemonade",
+  "slug": "electric-lemonade",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lemon wheel",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Blue Curaçao",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet & Sour Mix",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon-Lime Soda",
+      "amount": "Top up"
+    }
+  ],
+  "steps": [
+    "Add the vodka, blue curaçao and sweet & sour mix to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Top up with lemon-lime soda.",
+    "Garnish with a lemon wheel."
+  ],
+  "tags": [
+    "party",
+    "vodka",
+    "fruity",
+    "highball"
+  ]
+}

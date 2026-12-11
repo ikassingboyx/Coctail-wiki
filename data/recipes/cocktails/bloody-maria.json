@@ -1,0 +1,52 @@
+{
+  "id": "9a38d301-abbb-58c4-a3d9-c59ab8c77e6a",
+  "name": "Bloody Maria",
+  "slug": "bloody-maria",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Tequila Blanco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Tomato Juice",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "4 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "4 dashes"
+    },
+    {
+      "name": "Celery Salt",
+      "amount": "Pinch"
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "Pinch"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake gently until chilled.",
+    "Strain into a highball glass over fresh ice.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "classic",
+    "tequila",
+    "savory",
+    "brunch",
+    "spicy"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "f95c0de4-d6d3-57bb-b8b8-c50485ac1613",
+  "name": "Chilcano",
+  "slug": "chilcano",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Pisco",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ginger Ale",
+      "amount": "Top up"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the pisco and lime juice.",
+    "Top up with ginger ale.",
+    "Add the bitters on top and stir briefly to keep the fizz.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "classic",
+    "highball",
+    "pisco",
+    "peru",
+    "refreshing"
+  ]
+}

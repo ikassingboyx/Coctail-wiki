@@ -1,0 +1,36 @@
+{
+  "id": "dfeff49a-a2b4-5616-b317-876b760198a8",
+  "name": "Japanese Cocktail",
+  "slug": "japanese-cocktail",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Cognac",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "classic",
+    "spirit-forward",
+    "cognac",
+    "nutty",
+    "jerry-thomas"
+  ]
+}

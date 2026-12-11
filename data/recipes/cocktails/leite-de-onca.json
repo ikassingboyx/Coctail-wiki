@@ -1,0 +1,40 @@
+{
+  "id": "d50672e0-080a-537b-9c03-1f3adbf33861",
+  "name": "Leite de Onça",
+  "slug": "leite-de-onca",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Ground cinnamon",
+  "ingredients": [
+    {
+      "name": "Cachaça",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Sweetened Condensed Milk",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Whole Milk",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Dark Crème de Cacao",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Dust with ground cinnamon."
+  ],
+  "tags": [
+    "brazil",
+    "cachaca",
+    "creamy",
+    "chocolate",
+    "dessert"
+  ]
+}

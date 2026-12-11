@@ -1,0 +1,38 @@
+{
+  "id": "81af65d6-986e-5a29-ad51-aa7ce415c417",
+  "name": "Port Light",
+  "slug": "port-light",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Passion Fruit Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake until well chilled.",
+    "Strain into an old fashioned glass over crushed ice."
+  ],
+  "tags": [
+    "tiki",
+    "bourbon",
+    "trader-vic",
+    "fruity"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "941bb2f7-8638-5ab8-8331-6f5c4991712b",
+  "name": "Ford Cocktail",
+  "slug": "ford-cocktail",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange twist",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Dry Vermouth",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Bénédictine",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with an orange twist."
+  ],
+  "tags": [
+    "classic",
+    "gin",
+    "martini",
+    "herbal",
+    "stirred"
+  ]
+}
