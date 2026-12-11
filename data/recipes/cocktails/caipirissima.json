@@ -1,0 +1,35 @@
+{
+  "id": "8a09a330-545c-5ff8-b54b-8b400e2ff5b0",
+  "name": "Caipirissima",
+  "slug": "caipirissima",
+  "difficulty": "easy",
+  "preparationMethod": "muddle",
+  "glassware": "Old Fashioned",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Lime",
+      "amount": "4 wedges"
+    },
+    {
+      "name": "Sugar",
+      "amount": "4 tsp"
+    },
+    {
+      "name": "White Rum",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Muddle the lime wedges with the sugar in an old fashioned glass.",
+    "Fill the glass with crushed ice.",
+    "Add the white rum and stir."
+  ],
+  "tags": [
+    "rum",
+    "lime",
+    "brazil",
+    "caipirinha-twist",
+    "refreshing"
+  ]
+}

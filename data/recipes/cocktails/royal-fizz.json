@@ -1,0 +1,44 @@
+{
+  "id": "6017feae-5680-501a-b1f3-0450bcc62518",
+  "name": "Royal Fizz",
+  "slug": "royal-fizz",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Fizz glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Whole Egg",
+      "amount": "1"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the soda water to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a fizz glass.",
+    "Top with the soda water."
+  ],
+  "tags": [
+    "fizz",
+    "gin",
+    "egg",
+    "classic",
+    "vintage"
+  ]
+}

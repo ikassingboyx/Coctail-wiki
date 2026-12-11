@@ -1,0 +1,36 @@
+{
+  "id": "2941f531-28bc-54f8-8e29-a80b71b3ca49",
+  "name": "Unusual Negroni",
+  "slug": "unusual-negroni",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Aperol",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "gin",
+    "aperol",
+    "negroni-twist",
+    "equal-parts",
+    "bittersweet"
+  ]
+}

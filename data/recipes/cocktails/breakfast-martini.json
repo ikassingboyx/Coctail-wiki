@@ -1,0 +1,40 @@
+{
+  "id": "fd753a88-2965-5727-883f-2e5181932cac",
+  "name": "Breakfast Martini",
+  "slug": "breakfast-martini",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Orange zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Marmalade",
+      "amount": "1 bar spoon"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with an orange zest."
+  ],
+  "tags": [
+    "gin",
+    "marmalade",
+    "citrus",
+    "modern",
+    "brunch"
+  ]
+}

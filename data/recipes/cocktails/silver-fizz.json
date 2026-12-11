@@ -1,0 +1,45 @@
+{
+  "id": "e9b3a49d-04d8-5454-8a70-4f3ddb498b1c",
+  "name": "Silver Fizz",
+  "slug": "silver-fizz",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Fizz glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Egg White",
+      "amount": "1"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the soda water to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a fizz glass.",
+    "Top with the soda water."
+  ],
+  "tags": [
+    "fizz",
+    "gin",
+    "egg-white",
+    "classic",
+    "refreshing",
+    "vintage"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "7d3e8167-a8c8-56a1-90c1-5f08fed0326b",
+  "name": "Princeton",
+  "slug": "princeton",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Coupe",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Old Tom Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tawny Port",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add the Old Tom gin and orange bitters to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe.",
+    "Slowly float the tawny port on top.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "gin",
+    "port",
+    "stirred",
+    "vintage",
+    "jerry-thomas"
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Crème de Noyaux">
+  <title>Crème de Noyaux</title>
+  <defs>
+    <clipPath id="creme-de-noyaux-clip">
+      <path d="M58 20 H70 V32 L86 40 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V40 L58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Tall square bottle of bright pink-red almond (noyaux) liqueur, gold cap -->
+  <path d="M58 20 H70 V32 L86 40 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V40 L58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#creme-de-noyaux-clip)">
+    <rect x="0" y="44" width="128" height="80" fill="#D8325E"/>
+    <rect x="0" y="44" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="50" y="50" width="4" height="62" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 20 H70 V32 L86 40 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V40 L58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M48 40 V118 M80 40 V118" stroke="#6E98AE" stroke-width="1.2" opacity="0.7"/>
+  <!-- Cap -->
+  <rect x="56" y="8" width="16" height="13" rx="2.5" fill="#C9A44A" stroke="#8C6E20" stroke-width="2.5"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="72.00" width="40" height="24.00" rx="3" fill="#FFFFFF" stroke="#6E98AE" stroke-width="1.5"/>
+  <text x="64" y="82.6" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.2" fill="#1F2933">Crème de</text>
+  <text x="64" y="91.6" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="7.2" fill="#1F2933">Noyaux</text>
+</svg>

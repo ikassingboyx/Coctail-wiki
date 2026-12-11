@@ -1,0 +1,32 @@
+{
+  "id": "eff84f7f-69da-5b50-9ce0-f47042b2bda2",
+  "name": "Doctor",
+  "slug": "doctor",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Swedish Punsch",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "swedish-punsch",
+    "sour",
+    "vintage",
+    "savoy",
+    "easy"
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Orange Marmalade">
+  <title>Orange Marmalade</title>
+  <defs>
+    <clipPath id="orange-marmalade-clip">
+      <path d="M34 52 C34 46 38 44 42 44 H86 C90 44 94 46 94 52 V112 C94 116 90 120 86 120 H42 C38 120 34 116 34 112 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Glass jar of orange marmalade with peel shreds -->
+  <path d="M34 52 C34 46 38 44 42 44 H86 C90 44 94 46 94 52 V112 C94 116 90 120 86 120 H42 C38 120 34 116 34 112 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#orange-marmalade-clip)">
+    <rect x="30" y="56" width="68" height="68" fill="#E8841E"/>
+    <rect x="30" y="56" width="68" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="40" y="62" width="4.5" height="50" rx="2.25" fill="#FFFFFF" opacity="0.5"/>
+    <g stroke="#B85A0A" stroke-width="2" stroke-linecap="round" opacity="0.8"><path d="M50 66 L58 64"/><path d="M72 70 L80 67"/><path d="M54 106 L62 109"/><path d="M76 104 L84 106"/></g>
+  </g>
+  <path d="M34 52 C34 46 38 44 42 44 H86 C90 44 94 46 94 52 V112 C94 116 90 120 86 120 H42 C38 120 34 116 34 112 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Screw lid -->
+  <rect x="31" y="34" width="66" height="12" rx="3" fill="#E8841E" stroke="#A85A0E" stroke-width="3"/>
+  <path d="M38 40 H90" stroke="#FFFFFF" stroke-width="1.5" opacity="0.5"/>
+  <!-- Label -->
+  <rect id="label" x="40" y="80.00" width="48" height="20.00" rx="3" fill="#F4ECD8" stroke="#A85A0E" stroke-width="1.5"/>
+  <text x="64" y="88.4" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.6" fill="#1F2933">Orange</text>
+  <text x="64" y="96.2" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="6.6" fill="#1F2933">Marmalade</text>
+</svg>

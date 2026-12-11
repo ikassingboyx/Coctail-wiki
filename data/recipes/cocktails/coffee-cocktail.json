@@ -1,0 +1,41 @@
+{
+  "id": "aee87f31-700c-5b26-b2c5-6f4c3a499f10",
+  "name": "Coffee Cocktail",
+  "slug": "coffee-cocktail",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Tawny Port",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Whole Egg",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a chilled cocktail glass.",
+    "Dust with grated nutmeg."
+  ],
+  "tags": [
+    "flip",
+    "port",
+    "cognac",
+    "egg",
+    "jerry-thomas",
+    "vintage"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "6e3c8f44-57fe-5b15-9dce-88bda91fa968",
+  "name": "Lava Flow",
+  "slug": "lava-flow",
+  "difficulty": "medium",
+  "preparationMethod": "blend",
+  "glassware": "Hurricane",
+  "garnish": "Pineapple wedge",
+  "ingredients": [
+    {
+      "name": "Strawberry Purée",
+      "amount": "60 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coconut Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Banana",
+      "amount": "1"
+    },
+    {
+      "name": "Pineapple Juice",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Cream of Coconut",
+      "amount": "45 ml"
+    }
+  ],
+  "steps": [
+    "Pour the strawberry purée into a hurricane glass.",
+    "Add the white rum, coconut rum, banana, pineapple juice and cream of coconut to a blender with crushed ice.",
+    "Blend until smooth.",
+    "Slowly pour into the hurricane glass.",
+    "Garnish with a pineapple wedge."
+  ],
+  "tags": [
+    "tiki",
+    "frozen",
+    "rum",
+    "coconut",
+    "strawberry",
+    "fruity",
+    "hawaii"
+  ]
+}

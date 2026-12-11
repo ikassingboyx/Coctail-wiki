@@ -1,0 +1,35 @@
+{
+  "id": "8dd05d6f-94c3-577b-867d-d928717a7693",
+  "name": "Pink Squirrel",
+  "slug": "pink-squirrel",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Crème de Noyaux",
+      "amount": "30 ml"
+    },
+    {
+      "name": "White Crème de Cacao",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "tags": [
+    "dessert",
+    "creamy",
+    "almond",
+    "1950s",
+    "wisconsin"
+  ]
+}

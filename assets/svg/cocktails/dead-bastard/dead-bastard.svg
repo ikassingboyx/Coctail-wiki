@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Dead Bastard">
+  <title>Dead Bastard</title>
+  <!-- Built from templates/glasses/highball. Shaken bourbon, brandy, gin, white rum, lime, Angostura over ice, topped with ginger beer: hazy ginger amber with bubbles, overlapping cubes (templates/garnishes/ice-cube); garnish: mint sprig standing in the glass (templates/garnishes/mint-sprig). -->
+  <defs>
+    <clipPath id="dead-bastard-clip">
+      <path d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#dead-bastard-clip)">
+    <rect id="liquid" x="0" y="38" width="128" height="68" fill="#D8A050"/>
+    <rect id="liquid-surface" x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="46" cy="50" r="1"/><circle cx="80" cy="60" r="1.1"/><circle cx="48" cy="78" r="0.9"/><circle cx="82" cy="86" r="1"/><circle cx="60" cy="102" r="0.8"/><circle cx="70" cy="44" r="0.9"/><circle cx="64" cy="66" r="0.8"/></g>
+    <g id="ice">
+      <g transform="translate(57 46) rotate(10) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(74 47) rotate(-6) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.4" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(65 59) rotate(-8) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.44" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(53 72) rotate(5) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(75 73) rotate(11) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.48" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(63 85) rotate(7) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.51" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(53 96) rotate(-9) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+      <g transform="translate(75 97) rotate(4) scale(1.1)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.55" stroke="#9FC3D6" stroke-width="1.5"/><path d="M-5 -4 V2 M-5 -5 H1" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/></g>
+    </g>
+    <path id="glass-highlight" d="M47 35 H52 V104 H48 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g transform="translate(58 22) rotate(-6) scale(0.5)">
+    <path d="M0 0 C-1 -12 1 -24 0 -34" fill="none" stroke="#4E7F2A" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#3FA34D" stroke="#23692E" stroke-width="1.3">
+      <ellipse cx="-7" cy="-12" rx="7.5" ry="4.2" transform="rotate(-25 -7 -12)"/>
+      <ellipse cx="7" cy="-17" rx="7.5" ry="4.2" transform="rotate(25 7 -17)"/>
+      <ellipse cx="-6" cy="-26" rx="6.5" ry="3.8" transform="rotate(-40 -6 -26)"/>
+      <ellipse cx="6" cy="-30" rx="6" ry="3.5" transform="rotate(40 6 -30)"/>
+      <ellipse cx="0" cy="-37" rx="3.4" ry="6"/>
+    </g>
+    <path d="M-1 -11 L-12 -14 M1 -16 L12 -19 M-1 -25 L-10 -29 M1 -29 L10 -33 M0 -32 V-41" stroke="#23692E" stroke-width="0.8" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <path id="glass-outline" d="M40.3 28 H87.7 L86 114 C86 117 84 118 82 118 H46 C44 118 42 117 42 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.3 106 H85.7" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

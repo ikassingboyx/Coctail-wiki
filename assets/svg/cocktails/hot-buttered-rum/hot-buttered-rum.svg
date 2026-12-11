@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Hot Buttered Rum">
+  <title>Hot Buttered Rum</title>
+  <!-- Built from templates/glasses/heatproof-mug. Butter, demerara syrup and cinnamon with dark rum, topped with hot water: cloudy warm caramel amber with melted butter beads on the surface, steam rising; garnish: cinnamon stick standing in the drink (templates/garnishes/cinnamon-stick; the part under the surface is veiled, the part above the rim is clipped). -->
+  <defs>
+    <clipPath id="hot-buttered-rum-clip">
+      <path d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z"/>
+    </clipPath>
+    <clipPath id="hot-buttered-rum-above-rim">
+      <rect x="0" y="0" width="128" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+    <ellipse cx="64" cy="116" rx="22" ry="4" fill="#EEF7FB" stroke="#6E98AE" stroke-width="3"/>
+    <rect x="60" y="95" width="8" height="19" rx="1" fill="#EEF7FB" stroke="#6E98AE" stroke-width="2.5"/>
+    <path d="M89 34 C104 34 106 40 106 52 C106 66 102 72 87 72" fill="none" stroke="#6E98AE" stroke-width="7" stroke-linecap="round"/>
+    <path d="M89 34 C104 34 106 40 106 52 C106 66 102 72 87 72" fill="none" stroke="#EEF7FB" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path id="glass-bowl" d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#hot-buttered-rum-clip)">
+    <rect id="liquid" x="0" y="30" width="128" height="98" fill="#B8743A"/>
+    <rect id="liquid-surface" x="0" y="30" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="butter-flecks" fill="#F6D870" opacity="0.85"><ellipse cx="60" cy="32" rx="3" ry="1"/><ellipse cx="72" cy="31.8" rx="2.2" ry="0.8"/><ellipse cx="82" cy="32.2" rx="1.6" ry="0.6"/></g>
+    <g id="ice"></g>
+    <g id="garnish-in-glass">
+      <g transform="translate(52 26) rotate(-14)">
+        <rect x="-2.6" y="-17" width="5.2" height="34" rx="1.6" fill="#9A5228" stroke="#5E2E12" stroke-width="1"/>
+        <path d="M-0.6 -16 V16" stroke="#C07040" stroke-width="1" opacity="0.8"/>
+        <path d="M1.4 -15 V15" stroke="#6E3816" stroke-width="0.6" opacity="0.8"/>
+        <path d="M-2 -10 H2 M-2 -2 H2 M-2 7 H2" stroke="#6E3816" stroke-width="0.5" opacity="0.6"/>
+        <ellipse cx="0" cy="-17" rx="2.6" ry="1.1" fill="#7A3E1A" stroke="#5E2E12" stroke-width="0.6"/>
+        <path d="M-1.4 -17 C-0.6 -17.8 1 -17.6 1 -16.8" fill="none" stroke="#C07040" stroke-width="0.6"/>
+      </g>
+    </g>
+    <rect id="liquid-veil" x="0" y="31" width="128" height="97" fill="#B8743A" opacity="0.35"/>
+    <path id="glass-highlight" d="M45 30 H50 L50 82 H47 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="steam" fill="none" stroke="#B9CAD4" stroke-width="2" stroke-linecap="round" opacity="0.75"><path d="M62 18 C59.5 13 64.5 9 62 4 C59.5 0 64.5 -2 62 -4" /><path d="M72 18 C74.5 13 69.5 9 72 4 C74.5 0 69.5 -2 72 -4" /></g>
+  <g id="cinnamon-above-rim" clip-path="url(#hot-buttered-rum-above-rim)">
+    <g transform="translate(52 26) rotate(-14)">
+      <rect x="-2.6" y="-17" width="5.2" height="34" rx="1.6" fill="#9A5228" stroke="#5E2E12" stroke-width="1"/>
+      <path d="M-0.6 -16 V16" stroke="#C07040" stroke-width="1" opacity="0.8"/>
+      <path d="M1.4 -15 V15" stroke="#6E3816" stroke-width="0.6" opacity="0.8"/>
+      <path d="M-2 -10 H2 M-2 -2 H2 M-2 7 H2" stroke="#6E3816" stroke-width="0.5" opacity="0.6"/>
+      <ellipse cx="0" cy="-17" rx="2.6" ry="1.1" fill="#7A3E1A" stroke="#5E2E12" stroke-width="0.6"/>
+      <path d="M-1.4 -17 C-0.6 -17.8 1 -17.6 1 -16.8" fill="none" stroke="#C07040" stroke-width="0.6"/>
+    </g>
+  </g>
+  <path id="glass-outline" d="M38 22 H90 L87 82 C86 90 78 96 64 96 C50 96 42 90 41 82 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+</svg>

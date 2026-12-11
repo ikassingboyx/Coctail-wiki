@@ -1,0 +1,50 @@
+{
+  "id": "c77dd952-718f-59d6-9db9-7073a3d83909",
+  "name": "Demerara Dry Float",
+  "slug": "demerara-dry-float",
+  "difficulty": "hard",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Demerara Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Passion Fruit Syrup",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "amount": "5 ml"
+    },
+    {
+      "name": "Overproof Demerara Rum",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients except the overproof demerara rum to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into an old fashioned glass filled with crushed ice.",
+    "Slowly float the overproof demerara rum on top.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "tiki",
+    "rum",
+    "don-the-beachcomber",
+    "passion-fruit",
+    "strong",
+    "vintage"
+  ]
+}

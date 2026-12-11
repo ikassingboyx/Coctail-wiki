@@ -1,0 +1,37 @@
+{
+  "id": "eeba4137-13f3-5c9f-a6d7-91433aacdafe",
+  "name": "Sherry Flip",
+  "slug": "sherry-flip",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Oloroso Sherry",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Whole Egg",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a chilled coupe.",
+    "Dust with grated nutmeg."
+  ],
+  "tags": [
+    "flip",
+    "sherry",
+    "egg",
+    "vintage",
+    "low-abv",
+    "dessert"
+  ]
+}

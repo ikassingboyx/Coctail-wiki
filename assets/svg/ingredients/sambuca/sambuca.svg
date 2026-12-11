@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Sambuca">
+  <title>Sambuca</title>
+  <defs>
+    <clipPath id="sambuca-clip">
+      <path d="M58 10 H70 V32 C70 42 86 44 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 44 58 42 58 32 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Clear bottle of clear anise sambuca with a silver capsule -->
+  <path d="M58 10 H70 V32 C70 42 86 44 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 44 58 42 58 32 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#sambuca-clip)">
+    <rect x="0" y="50" width="128" height="74" fill="#E8F2F6"/>
+    <rect x="0" y="50" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="47" y="58" width="4.5" height="54" rx="2.25" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <path d="M58 10 H70 V32 C70 42 86 44 86 56 V116 C86 118.5 84.5 120 82 120 H46 C43.5 120 42 118.5 42 116 V56 C42 44 58 42 58 32 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Silver capsule -->
+  <rect x="57" y="8" width="14" height="22" rx="2" fill="#C8D0D8" stroke="#7A8794" stroke-width="2"/>
+  <rect x="56" y="4" width="16" height="6" rx="1.5" fill="#C8D0D8" stroke="#7A8794" stroke-width="2"/>
+  <!-- Label -->
+  <rect id="label" x="44" y="74.55" width="40" height="22.90" rx="3" fill="#F4ECD8" stroke="#8C7D58" stroke-width="1.5"/>
+  <text x="64" y="89.4" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="8.0" fill="#1F2933">Sambuca</text>
+</svg>

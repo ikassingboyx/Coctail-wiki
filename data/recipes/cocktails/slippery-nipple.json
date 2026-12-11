@@ -1,0 +1,30 @@
+{
+  "id": "726002ca-3cbf-584d-8c5e-a5a22b8fd259",
+  "name": "Slippery Nipple",
+  "slug": "slippery-nipple",
+  "difficulty": "easy",
+  "preparationMethod": "layer",
+  "glassware": "Shot glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Sambuca",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Pour the sambuca into a shot glass.",
+    "Slowly layer the Irish cream on top over the back of a bar spoon."
+  ],
+  "tags": [
+    "shot",
+    "layered",
+    "anise",
+    "creamy",
+    "party"
+  ]
+}

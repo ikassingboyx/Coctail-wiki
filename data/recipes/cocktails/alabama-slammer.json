@@ -1,0 +1,40 @@
+{
+  "id": "7c57b77d-722a-5605-ad96-dc62b6b8186f",
+  "name": "Alabama Slammer",
+  "slug": "alabama-slammer",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Highball",
+  "garnish": "Orange slice and maraschino cherry",
+  "ingredients": [
+    {
+      "name": "Amaretto",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sloe Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Southern Comfort",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "60 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a highball glass filled with ice.",
+    "Garnish with an orange slice and a maraschino cherry."
+  ],
+  "tags": [
+    "party",
+    "fruity",
+    "amaretto",
+    "sloe-gin",
+    "1970s"
+  ]
+}

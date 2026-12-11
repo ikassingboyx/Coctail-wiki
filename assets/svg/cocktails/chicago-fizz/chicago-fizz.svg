@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Chicago Fizz">
+  <title>Chicago Fizz</title>
+  <!-- Built from templates/glasses/fizz-glass. Jamaican rum, tawny port, lemon, sugar and egg white dry-shaken then shaken, no ice in the glass, topped with soda: hazy dusty rose-mauve with fine bubbles and a tall blush-white fizz head rising just above the rim. Recipe has no garnish. -->
+  <defs>
+    <clipPath id="chicago-fizz-clip">
+      <path d="M42 36 H86 L84 114 C84 117 82 118 80 118 H48 C46 118 44 117 44 114 Z"/>
+    </clipPath>
+  </defs>
+  <g id="glass-back">
+  </g>
+  <path id="glass-bowl" d="M42 36 H86 L84 114 C84 117 82 118 80 118 H48 C46 118 44 117 44 114 Z" fill="#EEF7FB"/>
+  <g clip-path="url(#chicago-fizz-clip)">
+    <rect id="liquid" x="0" y="38" width="128" height="70" fill="#C68A84"/>
+    <rect id="liquid-surface" x="0" y="38" width="128" height="2.5" fill="#FFFFFF" opacity="0.45"/>
+    <g id="bubbles" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.75"><circle cx="52" cy="60" r="0.9"/><circle cx="74" cy="70" r="0.8"/><circle cx="60" cy="84" r="0.9"/><circle cx="70" cy="96" r="0.8"/><circle cx="56" cy="102" r="0.7"/><circle cx="78" cy="54" r="0.8"/></g>
+    <g id="ice"></g>
+    <rect id="foam" x="0" y="38" width="128" height="8" fill="#F8EEE8"/>
+    <path id="glass-highlight" d="M49 44 H53 V106 H49 Z" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g id="fizz-head">
+    <path d="M42.6 36.5 C50 31 78 31 85.4 36.5 Z" fill="#F8EEE8" stroke="#D8C4BC" stroke-width="1" stroke-linejoin="round"/>
+    <g fill="none" stroke="#D8C4BC" stroke-width="0.6"><circle cx="54" cy="34.5" r="0.9"/><circle cx="66" cy="33" r="0.8"/><circle cx="76" cy="34.6" r="0.9"/></g>
+  </g>
+  <path id="glass-outline" d="M42 36 H86 L84 114 C84 117 82 118 80 118 H48 C46 118 44 117 44 114 Z" fill="none" stroke="#6E98AE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44.2 108 H83.8" stroke="#6E98AE" stroke-width="2" opacity="0.6"/>
+</svg>

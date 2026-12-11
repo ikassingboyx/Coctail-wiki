@@ -1,0 +1,45 @@
+{
+  "id": "5f99f72b-4f50-5363-9e49-eccf1d74171d",
+  "name": "Tia Mia",
+  "slug": "tia-mia",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig and lime wheel",
+  "ingredients": [
+    {
+      "name": "Mezcal",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Jamaican Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into an old fashioned glass filled with crushed ice.",
+    "Garnish with a mint sprig and a lime wheel."
+  ],
+  "tags": [
+    "tiki",
+    "mezcal",
+    "rum",
+    "modern",
+    "smoky",
+    "mai-tai-twist"
+  ]
+}

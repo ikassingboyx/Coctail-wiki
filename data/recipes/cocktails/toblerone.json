@@ -1,0 +1,44 @@
+{
+  "id": "1aed7d90-de00-59f9-93e9-f7bf1af92e40",
+  "name": "Toblerone",
+  "slug": "toblerone",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Grated chocolate",
+  "ingredients": [
+    {
+      "name": "Irish Cream Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Frangelico",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Coffee Liqueur",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Honey Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Cream",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with grated chocolate."
+  ],
+  "tags": [
+    "dessert",
+    "creamy",
+    "chocolate",
+    "hazelnut",
+    "honey"
+  ]
+}

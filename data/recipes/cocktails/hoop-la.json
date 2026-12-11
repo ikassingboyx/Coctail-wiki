@@ -1,0 +1,39 @@
+{
+  "id": "21ff4dda-024b-566c-a29f-90c4d7da6607",
+  "name": "Hoop-La",
+  "slug": "hoop-la",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Cointreau",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lillet Blanc",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a chilled coupe."
+  ],
+  "tags": [
+    "brandy",
+    "equal-parts",
+    "sour",
+    "vintage",
+    "savoy"
+  ]
+}

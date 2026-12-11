@@ -1,0 +1,36 @@
+{
+  "id": "b8a39540-2207-5102-a56f-885ea816e6af",
+  "name": "Hairy Navel",
+  "slug": "hairy-navel",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Peach Schnapps",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka, peach schnapps and orange juice.",
+    "Stir gently.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "vodka",
+    "peach",
+    "fruity",
+    "party",
+    "easy"
+  ]
+}

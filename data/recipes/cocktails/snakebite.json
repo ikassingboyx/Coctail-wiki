@@ -1,0 +1,30 @@
+{
+  "id": "868754e4-60dc-594a-aa27-d33c297af4d7",
+  "name": "Snakebite",
+  "slug": "snakebite",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Pint glass",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Dry Cider",
+      "amount": "240 ml"
+    },
+    {
+      "name": "Lager",
+      "amount": "240 ml"
+    }
+  ],
+  "steps": [
+    "Pour the dry cider into a chilled pint glass.",
+    "Top slowly with the lager."
+  ],
+  "tags": [
+    "beer",
+    "cider",
+    "pub",
+    "uk",
+    "long"
+  ]
+}

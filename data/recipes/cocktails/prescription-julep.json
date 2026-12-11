@@ -1,0 +1,40 @@
+{
+  "id": "ae22692c-470e-5671-8f95-ff7f094dabfb",
+  "name": "Prescription Julep",
+  "slug": "prescription-julep",
+  "difficulty": "medium",
+  "preparationMethod": "muddle",
+  "glassware": "Julep cup",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Cognac",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Rye Whiskey",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Gently muddle the mint with the sugar syrup in a julep cup.",
+    "Fill the cup with crushed ice and add the cognac and rye whiskey.",
+    "Stir until the cup frosts over.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "julep",
+    "cognac",
+    "rye",
+    "mint",
+    "vintage"
+  ]
+}

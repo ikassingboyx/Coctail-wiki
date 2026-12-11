@@ -1,0 +1,40 @@
+{
+  "id": "d36144fc-c905-559c-b7f7-063821ca3077",
+  "name": "Cable Car",
+  "slug": "cable-car",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Cocktail glass",
+  "garnish": "Cinnamon-sugar rim and orange zest",
+  "ingredients": [
+    {
+      "name": "Spiced Rum",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Orange Curaçao",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake hard.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a cinnamon-sugar rim and an orange zest."
+  ],
+  "tags": [
+    "rum",
+    "spiced",
+    "sour",
+    "modern",
+    "san-francisco"
+  ]
+}

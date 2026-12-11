@@ -1,0 +1,37 @@
+{
+  "id": "1a9b07ed-163b-5053-9ddf-5d0a558643c5",
+  "name": "Brandy Flip",
+  "slug": "brandy-flip",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Grated nutmeg",
+  "ingredients": [
+    {
+      "name": "Brandy",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Whole Egg",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker without ice and dry shake.",
+    "Add ice and shake hard.",
+    "Strain into a chilled coupe.",
+    "Dust with grated nutmeg."
+  ],
+  "tags": [
+    "flip",
+    "brandy",
+    "egg",
+    "vintage",
+    "dessert",
+    "winter"
+  ]
+}

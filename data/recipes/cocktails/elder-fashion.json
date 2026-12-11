@@ -1,0 +1,36 @@
+{
+  "id": "cbab36af-6fc7-563f-9d6f-deba9b6bf087",
+  "name": "Elder Fashion",
+  "slug": "elder-fashion",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Grapefruit zest",
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "60 ml"
+    },
+    {
+      "name": "St-Germain",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Orange Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a grapefruit zest."
+  ],
+  "tags": [
+    "gin",
+    "elderflower",
+    "stirred",
+    "modern",
+    "floral"
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Butter">
+  <title>Butter</title>
+  <!-- Opened paper wrapper -->
+  <path d="M12 96 L40 70 H116 L92 104 Z" fill="#F4F6F8" stroke="#9AA8B4" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Block of butter, one end sliced off -->
+  <path d="M30 84 L48 66 H96 L78 84 Z" fill="#FCEBA0" stroke="#C8A834" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M30 84 H78 V104 H30 Z" fill="#F6DA70" stroke="#C8A834" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M78 84 L96 66 V86 L78 104 Z" fill="#EAC850" stroke="#C8A834" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M36 89 H70" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Cut pat -->
+  <path d="M100 96 L108 88 H118 L110 96 Z" fill="#FCEBA0" stroke="#C8A834" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M100 96 H110 V102 H100 Z" fill="#F6DA70" stroke="#C8A834" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M110 96 L118 88 V94 L110 102 Z" fill="#EAC850" stroke="#C8A834" stroke-width="2" stroke-linejoin="round"/>
+</svg>

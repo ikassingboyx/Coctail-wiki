@@ -1,0 +1,37 @@
+{
+  "id": "1425147e-1fcd-5643-95b0-22296a6f35b6",
+  "name": "Charlie Chaplin",
+  "slug": "charlie-chaplin",
+  "difficulty": "easy",
+  "preparationMethod": "shake",
+  "glassware": "Coupe",
+  "garnish": "Lime wheel",
+  "ingredients": [
+    {
+      "name": "Sloe Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Apricot Brandy",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "30 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with ice.",
+    "Shake well.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "tags": [
+    "sloe-gin",
+    "apricot",
+    "equal-parts",
+    "sour",
+    "vintage",
+    "fruity"
+  ]
+}

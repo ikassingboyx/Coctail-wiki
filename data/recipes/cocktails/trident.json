@@ -1,0 +1,41 @@
+{
+  "id": "8f01bda3-46ad-54f8-8bec-e26b7a70ab8b",
+  "name": "Trident",
+  "slug": "trident",
+  "difficulty": "easy",
+  "preparationMethod": "stir",
+  "glassware": "Cocktail glass",
+  "garnish": "Lemon twist",
+  "ingredients": [
+    {
+      "name": "Aquavit",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Cynar",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Fino Sherry",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Peach Bitters",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "tags": [
+    "aquavit",
+    "bitter",
+    "sherry",
+    "stirred",
+    "modern",
+    "equal-parts"
+  ]
+}

@@ -438,6 +438,15 @@ class Ingredient:
 
 
 # ----------------------------------------------------------------------------- recipe -> actions
+def mask_longer(s, ing, ings):
+    """Blank out longer ingredient names that contain ing's name ("overproof demerara rum" is not Demerara Rum)."""
+    for g in ings:
+        gl = g.name.lower()
+        if g is not ing and len(gl) > len(ing.name.lower()) and ing.name.lower() in gl:
+            s = re.sub(r'(?<![a-z])%s(?![a-z])' % re.escape(gl), lambda m: ' ' * len(m.group(0)), s)
+    return s
+
+
 def parse_steps(recipe):
     """Each step -> (text, [(action, arg), ...]). Rules: assets/animationsvg.md section 5."""
     ings = [Ingredient(i['name'], i['amount']) for i in recipe['ingredients']]
@@ -451,7 +460,7 @@ def parse_steps(recipe):
         secs = re.search(r'(\d+(?:\s*[–-]\s*\d+)?)\s*(sec|min)', s)
         secs = secs.group(1).replace(' ', '') + (' min' if secs.group(2) == 'min' else ' s') if secs else None
         sm = re.split(r'\b(until|till)\b', s)[0]                    # "stir until the honey dissolves": not an addition
-        info = {id(i): i.mention(sm) for i in ings}
+        info = {id(i): i.mention(mask_longer(sm, i, ings)) for i in ings}
         fulls = [i for i in ings if info[id(i)][1]]
         # "grapefruit soda" names Grapefruit Soda: drop Grapefruit Juice, whose only matched word sits in that full name
         hits = sorted([(info[id(i)][0], k, i) for k, i in enumerate(ings) if info[id(i)][0] >= 0
@@ -492,7 +501,7 @@ def parse_steps(recipe):
         ex = re.search(r'\b(except|but not|without the)\b', s)
         if ex and re.search(r'\b(everything|all)\b', s):            # "Shake everything except sherry with ice."
             after = s[ex.end():]
-            mentioned = [i for i in ings if i.mentioned_at(after) < 0 and not any(   # "except bitters"
+            mentioned = [i for i in ings if i.mentioned_at(mask_longer(after, i, ings)) < 0 and not any(   # "except bitters"
                 re.search(r'\b%s\b' % gw, after) and gw in i.slug.split('-')
                 for gw in ('bitters', 'juice', 'syrup', 'soda', 'wine', 'liqueur', 'vermouth'))]
         if re.search(r'\b(remaining|other|rest of the) ingredients\b|\bthe rest\b', s):   # "Add the rest and ice"
@@ -520,7 +529,7 @@ def parse_steps(recipe):
                     added.add(id(ing))
                     acts.append(('add_solid' if ing.solid else 'dash' if ing.dashes else 'pour', ing))
             if 'strain' in s and s.find('strain') < re.search(r'\b(garnish|dust|sprinkle|grate)\b', s).start():
-                acts.append(('strain', {'double': 'double' in s, 'over_ice': over_ice, 'strainer': True}))
+                acts.append(('strain', {'double': re.search(r'double(?!\s+(?:old|rocks))', s) is not None, 'over_ice': over_ice, 'strainer': True}))
                 vessel = 'served'                                  # "Strain into the glass and garnish with lime."
                 acts.append(('use_vessel', 'served'))
             if 'settle' in s:
@@ -533,7 +542,7 @@ def parse_steps(recipe):
                 pours()
             acts.append(('dry_shake', secs))
         elif 'strain' in s:
-            acts.append(('strain', {'double': 'double' in s, 'over_ice': over_ice, 'strainer': True}))
+            acts.append(('strain', {'double': re.search(r'double(?!\s+(?:old|rocks))', s) is not None, 'over_ice': over_ice, 'strainer': True}))
             vessel = 'served'                                      # later "top with soda" goes into the glass
             acts.append(('use_vessel', 'served'))
             if re.search(r'\btop (up )?with (more )?(crushed |cracked )?ice\b', s):   # "Pour unstrained … top with crushed ice"
@@ -892,6 +901,8 @@ class Scene:
         self.s_liq_y.to(t0, t1, y)
         for fid, (tr, full) in self.s_fades.items():               # frozen dome, tints… appear with the first fill
             if tr.cur == 0 and fid not in self.s_late:
+                if fid in ('frozen-dome', 'frozen-texture') and y > (self.s_top + self.s_bottom) / 2:
+                    continue                                       # Lava Flow: purée first, the slush dome comes later
                 tr.to(t0 + (t1 - t0) * 0.5, t1, full)
         self.s_surface_op.to(t0, min(t0 + 0.2, t1), 1)
         if foam_k is not None:

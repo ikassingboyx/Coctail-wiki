@@ -1,0 +1,40 @@
+{
+  "id": "49323f5b-d8a8-52b6-9f0c-ecf726270e3b",
+  "name": "Caesar",
+  "slug": "caesar",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Celery-salt rim, celery stalk and lime wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Clamato",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "2 dashes"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka, Clamato, Worcestershire sauce and Tabasco.",
+    "Stir gently.",
+    "Garnish with a celery-salt rim, a celery stalk and a lime wedge."
+  ],
+  "tags": [
+    "vodka",
+    "savory",
+    "brunch",
+    "canada",
+    "spicy"
+  ]
+}

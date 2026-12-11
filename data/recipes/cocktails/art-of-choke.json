@@ -1,0 +1,50 @@
+{
+  "id": "e03a44b8-8f83-5d4d-a1c8-e3964e3d2d9e",
+  "name": "Art of Choke",
+  "slug": "art-of-choke",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Old Fashioned",
+  "garnish": "Mint sprig",
+  "ingredients": [
+    {
+      "name": "Mint",
+      "amount": "6 leaves"
+    },
+    {
+      "name": "Cynar",
+      "amount": "30 ml"
+    },
+    {
+      "name": "White Rum",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Green Chartreuse",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Gently muddle the mint in a mixing glass.",
+    "Add the remaining ingredients and ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a mint sprig."
+  ],
+  "tags": [
+    "amaro",
+    "rum",
+    "bitter",
+    "stirred",
+    "modern",
+    "mint"
+  ]
+}

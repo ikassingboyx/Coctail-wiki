@@ -1,0 +1,36 @@
+{
+  "id": "b52edded-47d5-5c48-92bc-149872ed6a31",
+  "name": "Horsefeather",
+  "slug": "horsefeather",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "3 dashes"
+    },
+    {
+      "name": "Ginger Beer",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the rye whiskey and Angostura bitters.",
+    "Top with the ginger beer and stir gently.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "whiskey",
+    "ginger",
+    "long",
+    "kansas",
+    "easy"
+  ]
+}

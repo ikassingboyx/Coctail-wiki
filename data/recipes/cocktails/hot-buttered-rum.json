@@ -1,0 +1,46 @@
+{
+  "id": "0e4e6489-cd2c-566e-9ade-7f1ed0f4da8a",
+  "name": "Hot Buttered Rum",
+  "slug": "hot-buttered-rum",
+  "difficulty": "medium",
+  "preparationMethod": "build",
+  "glassware": "Heatproof mug",
+  "garnish": "Cinnamon stick",
+  "ingredients": [
+    {
+      "name": "Butter",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Demerara Syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ground Cinnamon",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Dark Rum",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Hot Water",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Warm the mug with boiling water and discard.",
+    "Add the butter, demerara syrup and ground cinnamon to the mug.",
+    "Pour in the dark rum.",
+    "Top with the hot water and stir until the butter melts.",
+    "Garnish with a cinnamon stick."
+  ],
+  "tags": [
+    "hot",
+    "rum",
+    "winter",
+    "butter",
+    "spiced",
+    "vintage"
+  ]
+}

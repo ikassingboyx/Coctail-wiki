@@ -1,0 +1,36 @@
+{
+  "id": "e8c187e9-f524-520e-a86b-35b88533978e",
+  "name": "Stone Fence",
+  "slug": "stone-fence",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": null,
+  "ingredients": [
+    {
+      "name": "Rye Whiskey",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Angostura Bitters",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Dry Cider",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the rye whiskey and Angostura bitters.",
+    "Top with the dry cider and stir gently."
+  ],
+  "tags": [
+    "whiskey",
+    "cider",
+    "apple",
+    "long",
+    "colonial",
+    "easy"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "0cdd48b0-64f0-5707-a88f-937a1c9520f0",
+  "name": "Eastern Sour",
+  "slug": "eastern-sour",
+  "difficulty": "medium",
+  "preparationMethod": "shake",
+  "glassware": "Old Fashioned",
+  "garnish": "Orange slice",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Orange Juice",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "22.5 ml"
+    },
+    {
+      "name": "Orgeat Syrup",
+      "amount": "7.5 ml"
+    },
+    {
+      "name": "Sugar Syrup",
+      "amount": "7.5 ml"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a shaker filled with crushed ice.",
+    "Shake well.",
+    "Strain into an old fashioned glass filled with crushed ice.",
+    "Garnish with an orange slice."
+  ],
+  "tags": [
+    "tiki",
+    "bourbon",
+    "trader-vic",
+    "sour",
+    "citrus",
+    "vintage"
+  ]
+}

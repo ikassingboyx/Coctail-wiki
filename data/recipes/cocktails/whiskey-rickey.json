@@ -1,0 +1,36 @@
+{
+  "id": "6204c9f2-6928-5738-bdfa-caddbae66075",
+  "name": "Whiskey Rickey",
+  "slug": "whiskey-rickey",
+  "difficulty": "easy",
+  "preparationMethod": "build",
+  "glassware": "Highball",
+  "garnish": "Lime wedge",
+  "ingredients": [
+    {
+      "name": "Bourbon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lime Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Soda Water",
+      "amount": "120 ml"
+    }
+  ],
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the bourbon and lime juice.",
+    "Top with the soda water and stir gently.",
+    "Garnish with a lime wedge."
+  ],
+  "tags": [
+    "whiskey",
+    "rickey",
+    "long",
+    "refreshing",
+    "washington-dc"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "020dcb5f-f7fa-54b4-9300-24394f42f6bc",
+  "name": "Bloody Bull",
+  "slug": "bloody-bull",
+  "difficulty": "medium",
+  "preparationMethod": "stir",
+  "glassware": "Highball",
+  "garnish": "Lemon wedge",
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Tomato Juice",
+      "amount": "90 ml"
+    },
+    {
+      "name": "Cold Beef Bouillon",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Lemon Juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Tabasco",
+      "amount": "2 dashes"
+    },
+    {
+      "name": "Celery Salt",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "1 pinch"
+    }
+  ],
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir gently to chill.",
+    "Strain into a highball glass over fresh ice.",
+    "Garnish with a lemon wedge."
+  ],
+  "tags": [
+    "vodka",
+    "savory",
+    "brunch",
+    "beef",
+    "spicy"
+  ]
+}
